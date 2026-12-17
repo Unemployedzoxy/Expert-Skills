@@ -1,0 +1,79 @@
+{
+  "rubric_id": "engineering-default",
+  "version": 1,
+  "min_reviews": 1,
+  "require_independent": false,
+  "quality_threshold": 75,
+  "criteria": [
+    {
+      "id": "correctness",
+      "question": "Does the candidate meet the concrete user-visible requirements and preserve mandatory invariants?",
+      "kind": "hard",
+      "weight": 5,
+      "min_score": 3,
+      "anchors": [
+        "Contradicts required behavior or invariant",
+        "Major required behavior missing",
+        "Partially meets required behavior",
+        "Required behavior observed within scope",
+        "Meets requirements plus demonstrated relevant robustness"
+      ]
+    },
+    {
+      "id": "evidence",
+      "question": "Does observed, candidate-matched test and artifact evidence support mandatory claims?",
+      "kind": "hard",
+      "weight": 5,
+      "min_score": 3,
+      "anchors": [
+        "Evidence contradicts claimed success",
+        "Required tests or artifacts missing",
+        "Some evidence present but mandatory coverage incomplete",
+        "Mandatory claims have observed scoped evidence",
+        "Required evidence plus meaningful relevant negative/regression checks"
+      ]
+    },
+    {
+      "id": "fit",
+      "question": "Does the solution fit the user constraints, supported tools, and actual target platform?",
+      "kind": "hard",
+      "weight": 4,
+      "min_score": 3,
+      "anchors": [
+        "Violates a mandatory constraint",
+        "Major target or constraint mismatch",
+        "Partial fit needing correction",
+        "Meets stated target and constraints",
+        "Verified fit across above-required relevant scenarios"
+      ]
+    },
+    {
+      "id": "quality",
+      "question": "Is the implementation or design coherent, maintainable and correctly scoped for the task?",
+      "kind": "quality",
+      "weight": 3,
+      "min_score": 0,
+      "anchors": [
+        "Unusable or incoherent",
+        "Major quality defects",
+        "Usable with material gaps",
+        "Coherent and suitable for requirements",
+        "Demonstrated exceptional relevant quality without unnecessary complexity"
+      ]
+    },
+    {
+      "id": "failure-handling",
+      "question": "Does behavior under relevant errors or interruptions meet the intended scope?",
+      "kind": "quality",
+      "weight": 3,
+      "min_score": 0,
+      "anchors": [
+        "Failure behavior destructive or unusable",
+        "Major recovery gaps",
+        "Partial recovery",
+        "Expected scoped failures handled",
+        "Additional relevant recovery demonstrated"
+      ]
+    }
+  ]
+}

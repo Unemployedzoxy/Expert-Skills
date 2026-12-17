@@ -24,6 +24,10 @@ Omit a check only with a reason; do not describe omission as pass. High-risk cha
 
 QA tests integrated behavior. Blind investigation challenges assumptions. Code review inspects actual diff and surrounding code. Verification Engineer checks invariants, provenance and certificate completeness. Findings are deduplicated and reproducible where possible.
 
+## Gate 4b — JEA semantic judgment
+
+Evaluate the frozen atomic rubric against directly observed artifacts, compare blinded alternatives if needed, and resolve disagreements without weakening gates. No numeric rating can override MCA/AURA. For substantial tasks a required JEA check is part of the contract and certificate; missing or inconclusive evidence is not a pass. Preserve the rubric and review artifacts, independence record, and route.
+
 ## Gate 5 — defect closure
 
 Blocking defects are fixed or explicitly unresolved. Add regression tests for confirmed failures where practical. Rerun affected checks. Environment/test failures are not product passes.

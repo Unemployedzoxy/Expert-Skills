@@ -1,8 +1,37 @@
 # Expert Skills
 
-A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, reference library, project records and evidence templates into independent skills.
+A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills.
 
-**37 skills, 407 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+**38 skills, 415 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+
+## Built-in engineering and judgment systems
+
+| System | Full name | Responsibility |
+|---|---|---|
+| **MCA** | Mathematical Correctness Architecture | Specify contracts, invariants, legal states and mandatory evidence; verify objective conditions. |
+| **AURA** | Adaptive Uncertainty & Reliability Assessment | Challenge implementations with property tests, fuzzing, mutation, state-machine and isolated fault tests; reproduce counterexamples. |
+| **JEA** | Judgment and Evidence Assessment | Evaluate individual semantic criteria against an anchored rubric; use evidence, blind comparison, abstention and deterministic routing. |
+
+```mermaid
+flowchart TD
+    A[User requirements] --> B[MCA: contract and gates]
+    B --> C[Specialist implementation]
+    C --> D[Deterministic tests and AURA challenges]
+    D --> E[JEA: atomic evidence-based review]
+    E --> F{Required checks and review resolved?}
+    F -->|No| C
+    F -->|Yes| G[Scoped verification certificate]
+```
+
+JEA takes inspiration from [TypeSafe Jev's structured decisions](https://docs.typesafe.ai/introduction), [MT-Bench judge research](https://arxiv.org/abs/2306.05685), [position-bias research](https://arxiv.org/abs/2406.07791) and [JudgeBench](https://arxiv.org/abs/2410.12784). It is an original skill and local Python decision utility, **not the Jev model or vendor integration**. No remote API, paid service, credentials, or extra dependencies are needed. The active model or authorized reviewer supplies judgments; deterministic code validates identity and input structure, handles abstention and conflicting review, and calculates conservative weighted scores. An eligible decision is advisory and cannot override MCA/AURA failures or authorize release.
+
+Example: a visually polished app with broken persistence fails its correctness/evidence gate instead of gaining acceptance through a high aesthetics score. A preference that reverses when alternatives change order needs review. A small model can judge one criterion at a time; for high-consequence decisions use actual independent review if required and available. No claim of improved judgment accuracy, calibrated confidence or one-shot success is made until model evaluations are performed.
+
+- [Judgment specialist](skills/judgment/SKILL.md)
+- [JEA design and protocol](skills/judgment/references/implementation.md)
+- [Judge calibration](skills/judgment/references/calibration.md)
+
+The workflow includes JEA's rubric, schemas and script, so installing workflow alone retains judgment support.
 
 ## Install and update
 
@@ -24,7 +53,7 @@ Check and update existing installs using `npx skills check` and `npx skills upda
 
 Example prompt:
 
-> Use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Load the full specialist guidance and version-appropriate reference libraries for consequential decisions. Create a task contract, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially.
+> Use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Load the full specialist guidance and version-appropriate reference libraries for consequential decisions. Create a task contract, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
 
 For UI/game work, inspect several references for distinct design/implementation principles, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
@@ -34,7 +63,7 @@ For UI/game work, inspect several references for distinct design/implementation 
 |---|---|
 | Compact (small local models) | One skill, one slice, core procedure and short notes; use deterministic tools between steps. |
 | Full (substantial tasks) | Core + execution playbook + specialist role (where available) + task-relevant source library; load extra references on demand. |
-| Complete-project | Start with workflow; use MCA contracts, role packets, AURA challenges, verification evidence and project records. Delegate only if actually supported and authorized. |
+| Complete-project | Start with workflow; use MCA contracts, role packets, AURA challenges, JEA judging, verification evidence and project records. Delegate only if actually supported and authorized. |
 
 Every skill owns its required local resources. No plugin, permission grant, runtime subagent or dependency installation is implicit. The workflow's candidate digest and consistency checker use Python 3.9+; they do not run tests, validate JSON Schemas or establish correctness. See [evaluation](docs/EVALUATION.md) for model benchmarking plans. Compatibility with particular models/clients and actual one-shot success remain unmeasured.
 
@@ -78,12 +107,14 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [embedded](skills/embedded/SKILL.md) | Develop embedded firmware and safe low-voltage microcontroller prototypes with sensors and testability. | 11 |
 | [accessibility](skills/accessibility/SKILL.md) | Audit and implement accessible web, mobile and game interfaces for diverse users. | 11 |
 | [data-engineering](skills/data-engineering/SKILL.md) | Build reliable data pipelines, parsing, validation, ETL and reproducible datasets. | 12 |
+| [judgment](skills/judgment/SKILL.md) | Judge candidates and alternatives with atomic rubrics, evidence, bias checks and deterministic routing. | 8 |
 | [technical-writing](skills/technical-writing/SKILL.md) | Write useful README files, API guides, architecture records and troubleshooting documentation. | 8 |
 
 ## Documentation
 
 - [Reference library](docs/REFERENCE_SOURCES.md): original UI components, motions, open-source apps and games; additional reference discovery by specialist.
-- [Workflow](skills/workflow/SKILL.md): complete delivery, smart delegation, MCA, AURA, evidence and project memory.
+- [Workflow](skills/workflow/SKILL.md): complete delivery, smart delegation, MCA, AURA, JEA, evidence and project memory.
+- [Judgment](skills/judgment/SKILL.md): standalone rubric-based evaluator and local scoring utility.
 - [Verification](skills/verification/SKILL.md): contract and certificate schemas, templates and deterministic evidence consistency.
 - [Catalog validation](docs/VALIDATION.md) and [model evaluation](docs/EVALUATION.md).
 - [Origins and adaptation](docs/ORIGINS.md). LGPL-3.0-only; see [LICENSE](LICENSE). Verify third-party code and asset licenses separately.

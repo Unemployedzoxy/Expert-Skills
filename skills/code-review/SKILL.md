@@ -13,7 +13,8 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 2. Trace changed behavior for realistic inputs, error paths, concurrency and data lifecycle.
 3. Prioritize concrete defects; distinguish speculative risks from reproducible findings.
 4. Check whether tests actually exercise intended behavior, and run safe focused checks when available.
-5. Report file/line, severity, impact, supporting evidence and minimal fix direction; state review scope.
+5. For material assessments use JEA from workflow or judgment: score distinct criteria against frozen anchors, require candidate-matched evidence, abstain if unknown, compare blind if appropriate, and preserve disagreements. Do not average away blocking issues.
+6. Report file/line, severity, impact, supporting evidence and minimal fix direction; state review scope.
 
 ## Guardrails
 

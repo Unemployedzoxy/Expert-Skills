@@ -5,14 +5,15 @@ description: Coordinate an engineering task, select specialist skills, plan chan
 
 # workflow
 
-For multi-file, greenfield, cross-platform, architecture or complete-project tasks, read the full specialist role, the architecture and quality-gate guidance, and the task-contract template before coding. Read MCA/AURA when selecting integrity checks. Choose applicable installed specialist skills; if unavailable, perform their responsibilities using local evidence. Use the project contract and memory templates for long tasks. Do not demand separate role installation.
+For multi-file, greenfield, cross-platform, architecture or complete-project tasks, read the full specialist role, the architecture and quality-gate guidance, and the task-contract template before coding. Read MCA/AURA when selecting integrity checks, and JEA when making material decisions or judging delivery. Choose applicable installed specialist skills; if unavailable, perform their responsibilities using local evidence. Use the project contract and memory templates for long tasks. Do not demand separate role installation.
 
 ## Complete-project execution
 1. Inventory target, tools and existing work. Map requested features to concrete deliverables and dependencies. Specify requirements and success checks, including run/build instructions and real core flows.
 2. Research critical architecture and visual decisions using the relevant specialists' sources. Select a stack and direction; resolve only blocking ambiguity. Create contracts for shared interfaces before parallel implementation.
 3. Build a working vertical slice, then complete remaining features in coherent increments. Preserve user changes, resolve integration issues and avoid demo-only behavior.
 4. Run deterministic checks, real UI/device tests where possible, and isolated AURA challenges. Fix confirmed failures and retest integration. If actual child agents are available and allowed, use bounded assignments and independent verification; otherwise perform sequential passes and disclose the limitation.
-5. Bind verification to exact candidate, map evidence to requirements, report gaps and update project records. Continue until all authorized work is done or an exact blocker remains.
+5. Apply JEA judgment to the integrated candidate: use atomic rubric criteria bound to evidence, review disagreements and hard gates, then fix and re-evaluate as needed. A favorable judgment cannot override MCA or AURA checks.
+6. Bind verification to exact candidate, map evidence to requirements, report gaps and update project records. Continue until all authorized work is done or an exact blocker remains.
 
 
 ## Core procedure
@@ -20,7 +21,7 @@ For multi-file, greenfield, cross-platform, architecture or complete-project tas
 1. Inspect the repo, user goal, constraints and available tools; record baseline status.
 2. Define one small observable acceptance contract with tests and non-goals.
 3. Select at most 2–3 specialist skills for the next slice. If real delegation exists, assign disjoint files, explicit inputs and deliverables; otherwise execute sequentially.
-4. Implement one slice, run the relevant checks, then review against the contract.
+4. Implement one slice, run relevant checks, then apply the contract and JEA judgment to the candidate where meaningful.
 5. Report exact changes, results, missing evidence and next scope.
 
 ## Guardrails
@@ -56,6 +57,14 @@ A request to add an offline setting: architect defines persistence, mobile imple
 - [shared agent contract](references/project-contract.md)
 
 - [short domain notes](references/guide.md) (quick refresher)
+
+## JEA — Judgment and Evidence Assessment
+
+For substantial work, define a task-specific rubric before implementation. Include a required JEA review check with ID `jea-review` in the MCA contract and evaluate the exact integrated candidate after AURA. Use directly inspected evidence and separate mandatory gates from qualitative criteria. Ask atomic questions; admit unknown results. Obtain independent blind review where required and available; if it isn't available, document the limitation and do not claim independence. For a material alternative comparison, inspect both orders with anonymous labels; unresolved differences call for additional evidence. Keep tests and formal proof separate from ratings.
+
+The workflow installation includes JEA locally, so no additional skill or external service is required. Use [full JEA playbook](references/jea/implementation.md), [default rubric](references/jea/default-rubric.json), [domain rubrics](references/jea/domain-rubrics.md), [quick guide](references/jea/guide.md), [research](references/jea/sources.md), [calibration](references/jea/calibration.md), [rubric schema](references/jea/rubric.schema.json), [review schema](references/jea/review.schema.json), [pairwise schema](references/jea/pairwise.schema.json), [example](references/jea/example-review.json) and [comparison example](references/jea/example-pairwise.json). The [local utility](scripts/judge.py) computes and routes the decision from records, not the truth of the underlying observations. Python 3.9+.
+
+Run `python scripts/judge.py digest references/jea/default-rubric.json` then `python scripts/judge.py evaluate <rubric.json> <review.json> --candidate <independent-candidate-identity> --contract <contract-id>`. A successful result only makes the candidate eligible for review. Record judgment artifacts, exact rubric digest, route, independence and limitations in the certificate. Never use JEA to bypass a failed or unrun mandatory check.
 
 ## Evidence utility
 

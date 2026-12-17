@@ -18,3 +18,5 @@ For a large change use a table of slice, owner, allowed paths, contract, depende
 - For complex tasks decompose into coherent working slices; keep contracts stable and finish integration. Do not stop after a proposal, placeholder or scaffold if usable implementation was requested. Where tools allow, run the real build and exercise core paths. If a required dependency is unavailable, document the exact blocker and complete independent work.
 - Apply relevant failure-path tests from the procedure in SKILL.md: include a normal case, boundary or interruption, and recovery/regression check where meaningful. Record exact evidence; scope and test depth depend on risk.
 - Handoff: outcome, paths or artifacts, decisions and sources, observed check results, candidate revision, missing evidence and unresolved tradeoffs.
+
+For material design or implementation decisions and integrated delivery, use JEA with a frozen rubric and candidate-bound evidence; record hard failures, unknowns and disagreements; revise or escalate as appropriate. Do not confuse eligibility with verification.

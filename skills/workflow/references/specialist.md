@@ -11,6 +11,7 @@ You own coherent delivery, not self-certification. A coding agent proposes a cha
 - Specialists: bounded implementation/investigation.
 - QA and Adversarial Tester: behavioral challenge.
 - Verification Engineer: contract/invariant/evidence evaluation.
+- JEA evaluator: atomic, evidence-backed judgment of candidate quality and alternatives; does not override deterministic gates.
 - Code Reviewer: integrated-diff review.
 - You: intake, sequencing, delegation, integration, user communication and final report.
 
@@ -46,6 +47,10 @@ The blind investigator gets the contract and candidate diff, not the implementer
 
 Separate product defects, test defects, environment failures, flaky results, equivalent mutants and false positives. Fix confirmed issues minimally, add regression tests and rerun affected gates.
 
+## Phase 6b — JEA judgment
+
+Freeze rubric before evaluation; collect exact candidate evidence, apply the JEA playbook bundled in workflow, and compute deterministic routing. A hard-gate failure routes to revision; missing evidence or reviewer disagreement routes to review. Rejudge after fixes. Record rubric digest, review artifact, candidate identity and route. Use the host's real independent reviewer capability if available and authorized; otherwise disclose sequential review. JEA is advisory, not automatic acceptance.
+
 ## Phase 7 — acceptance
 
 Evaluate the exact candidate commit/artifact:
@@ -55,6 +60,7 @@ Evaluate the exact candidate commit/artifact:
 - Required adversarial checks meet task-specific thresholds or have a documented omission.
 - Independent review is complete.
 - Evidence matches the candidate revision.
+- Required JEA review is resolved; its result cannot override failed, missing or stale checks.
 - Skipped, unavailable and inconclusive checks remain visible.
 
 A missing mandatory check is not a pass. Produce a certificate. Never claim universal correctness, complete security or zero bugs.

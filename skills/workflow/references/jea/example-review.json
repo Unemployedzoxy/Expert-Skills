@@ -1,0 +1,70 @@
+{
+  "candidate": "demo-candidate-v1",
+  "contract": "demo-contract",
+  "rubric_digest": "sha256:5f34d77a0a3ec845986f5840a619e365e95da4f95e165a62ff008934faa55814",
+  "evidence": [
+    {
+      "id": "E1",
+      "candidate": "demo-candidate-v1",
+      "locator": "synthetic test output",
+      "observation": "Example fixture describes required behavior and successful checks; not an actual project test.",
+      "status": "observed"
+    },
+    {
+      "id": "E2",
+      "candidate": "demo-candidate-v1",
+      "locator": "synthetic diff and UI observation",
+      "observation": "Example fixture describes design fit and interruption behavior.",
+      "status": "observed"
+    }
+  ],
+  "reviews": [
+    {
+      "reviewer": "fixture-reviewer",
+      "session": "synthetic-example-1",
+      "method": "sequential",
+      "ratings": [
+        {
+          "id": "correctness",
+          "score": 3,
+          "reason": "Synthetic example meets anchor 3; not real verification.",
+          "evidence_ids": [
+            "E1"
+          ]
+        },
+        {
+          "id": "evidence",
+          "score": 3,
+          "reason": "Synthetic example meets anchor 3; not real verification.",
+          "evidence_ids": [
+            "E1"
+          ]
+        },
+        {
+          "id": "fit",
+          "score": 3,
+          "reason": "Synthetic example meets anchor 3; not real verification.",
+          "evidence_ids": [
+            "E2"
+          ]
+        },
+        {
+          "id": "quality",
+          "score": 3,
+          "reason": "Synthetic example meets anchor 3; not real verification.",
+          "evidence_ids": [
+            "E2"
+          ]
+        },
+        {
+          "id": "failure-handling",
+          "score": 3,
+          "reason": "Synthetic example meets anchor 3; not real verification.",
+          "evidence_ids": [
+            "E2"
+          ]
+        }
+      ]
+    }
+  ]
+}

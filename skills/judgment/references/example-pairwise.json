@@ -1,0 +1,51 @@
+{
+  "candidate_a": "demo-a",
+  "candidate_b": "demo-b",
+  "rubric_digest": "sha256:5f34d77a0a3ec845986f5840a619e365e95da4f95e165a62ff008934faa55814",
+  "evidence": [
+    {
+      "id": "A1",
+      "candidate": "demo-a",
+      "locator": "synthetic example A",
+      "observation": "Example A demonstrates the required flow.",
+      "status": "observed"
+    },
+    {
+      "id": "B1",
+      "candidate": "demo-b",
+      "locator": "synthetic example B",
+      "observation": "Example B lacks one recovery state.",
+      "status": "observed"
+    }
+  ],
+  "passes": [
+    {
+      "order": [
+        "demo-a",
+        "demo-b"
+      ],
+      "choice": "left",
+      "reason": "Synthetic A has the recovery state.",
+      "evidence_ids": [
+        "A1",
+        "B1"
+      ],
+      "judge": "fixture-configuration",
+      "session": "synthetic-1"
+    },
+    {
+      "order": [
+        "demo-b",
+        "demo-a"
+      ],
+      "choice": "right",
+      "reason": "Synthetic A has the recovery state.",
+      "evidence_ids": [
+        "A1",
+        "B1"
+      ],
+      "judge": "fixture-configuration",
+      "session": "synthetic-2"
+    }
+  ]
+}

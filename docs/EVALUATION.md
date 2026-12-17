@@ -12,3 +12,7 @@ Do not claim one-shot reliability without measurements. Run a fresh task with an
 | Implement native settings persistence | mobile, android/ios, qa | rotation/process restart, invalid read recovery, permission handling |
 
 Baseline vs skill runs must have comparable tooling. A test blocked by lack of editor/device/network is blocked, not failed implementation automatically. Record the scope honestly. Do not run destructive/production tests.
+
+## JEA evaluator benchmark
+
+Use the [judge calibration protocol](../skills/judgment/references/calibration.md) with independently labeled examples; compare baseline freeform judgments and JEA using hard-gate false-pass rates, agreement, abstention coverage and order consistency. The local script's tests verify decision logic, not real-world model judgment quality.

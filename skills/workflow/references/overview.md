@@ -31,3 +31,7 @@ The implementer is not the sole judge of its own output. QA and review inspect a
 ## Host capability boundary
 
 Subagents, parallel execution, worktrees, hooks, permissions and persistent storage depend on host capabilities. Adapters detect these capabilities and state fallback behavior. Markdown cannot create unavailable runtime features.
+
+## JEA
+
+Judgment and Evidence Assessment adds atomic semantic questions, anchored scoring, evidence-bound reviews, disagreement/abstention routing and deterministic decision aggregation. It is complementary to MCA and AURA, not a formal verifier or substitute for test execution.

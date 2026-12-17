@@ -37,6 +37,14 @@
 - Code review:
 - Verification review:
 
+## JEA judgment review (when applicable)
+- Frozen rubric digest:
+- Candidate identity (must match certificate):
+- Review and decision artifacts:
+- Route: revise / needs-review / eligible-for-review
+- Review method, unresolved questions and limitations:
+- This review does not waive mandatory tests or establish proof.
+
 ## Failures and limitations
 
 ## Skipped, blocked, not-run or inconclusive checks

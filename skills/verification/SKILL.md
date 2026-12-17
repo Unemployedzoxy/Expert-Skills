@@ -12,7 +12,7 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 1. Capture inputs, assumptions, legal transitions, observable outputs and exclusions before change.
 2. Turn each claim into a required check with expected result; identify whether deterministic, empirical or formal.
 3. Run tools against an exact candidate snapshot and record version, output, exit status and candidate identity.
-4. Map each requirement to evidence; unresolved or stale evidence is not acceptance.
+4. Map each requirement to evidence; unresolved or stale evidence is not acceptance. For substantial work, inspect JEA review records from workflow or judgment (rubric digest, candidate, directly observed evidence, conflict resolution and route). A required missing judgment is not a pass, and a favorable judgment cannot bypass MCA or AURA.
 5. Publish scoped verification result with limitations; recompute after any relevant change.
 
 ## Guardrails
@@ -42,6 +42,10 @@ A board move preserves tile inventory and changes state only on valid moves; tes
 ## Evidence utility
 
 Python 3.9+: use `python scripts/check_evidence.py digest --root <project> <explicit-file-paths...>` from the installed skill directory (or use the absolute script path). The digest is SHA-256 of compact UTF-8 JSON containing sorted [normalized POSIX path, SHA-256 of bytes] pairs for the explicitly named candidate files. Include all files affecting the claim, not just one convenient file. For a clean commit use an exact commit SHA as identity instead. Run `python scripts/check_evidence.py check <contract.json> <certificate.json> --candidate <independently-computed-identity>` to check required results and identity consistency. This is not a schema validator or test runner; validate both JSON objects against the bundled schemas using an available JSON Schema validator and inspect the actual artifacts/reviews separately.
+
+## Judgment handoff
+
+If JEA is required in the task contract, map its review and deterministic routing artifact to a required check with ID `jea-review` and include the judgment review record in the certificate. Verify actual evidence and independence separately. A rating is not test or proof evidence.
 
 ## Completion
 

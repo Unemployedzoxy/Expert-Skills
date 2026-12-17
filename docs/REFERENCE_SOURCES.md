@@ -150,3 +150,5 @@ When adding future sources, include a short description of the intended research
 - [accessibility](../skills/accessibility/references/sources.md)
 - [data-engineering](../skills/data-engineering/references/sources.md)
 - [technical-writing](../skills/technical-writing/references/sources.md)
+
+- [judgment](../skills/judgment/references/sources.md): structured decisions, judge reliability, bias and evaluation.

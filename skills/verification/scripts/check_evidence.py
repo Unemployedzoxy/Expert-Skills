@@ -47,6 +47,21 @@ def check(contract, cert, expected):
                 errors.append("mandatory check not passed: " + str(ident))
             if not evidence.get("evidence") or not evidence.get("tool") or not (evidence.get("command") or evidence.get("limitations")):
                 errors.append("mandatory evidence incomplete: " + str(ident))
+    judgment = cert.get("judgment_review")
+    judgment_required = any(r.get("id") == "jea-review" and r.get("required") is True for r in requirements)
+    if judgment_required or judgment is not None:
+        if not isinstance(judgment, dict):
+            errors.append("required JEA judgment record missing or invalid")
+        else:
+            if judgment.get("candidate_digest") != expected:
+                errors.append("JEA candidate mismatch")
+            if judgment.get("route") != "eligible-for-review":
+                errors.append("JEA judgment unresolved or requires revision")
+            digest_value = judgment.get("rubric_digest", "")
+            if not isinstance(digest_value, str) or not digest_value.startswith("sha256:") or len(digest_value) != 71 or any(c not in "0123456789abcdef" for c in digest_value[7:]):
+                errors.append("JEA rubric identity invalid")
+            if not judgment.get("review_artifact") or not judgment.get("decision_artifact"):
+                errors.append("JEA artifact paths missing")
     if cert.get("overall_status") != "passed":
         errors.append("certificate is not marked passed")
     return errors
