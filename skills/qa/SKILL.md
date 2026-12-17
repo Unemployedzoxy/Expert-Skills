@@ -1,11 +1,13 @@
 ---
 name: qa
-description: Create risk-based test plans, reproduce defects and verify changes across unit, integration and UI tests. Use when this work is requested.
+description: Create risk-based test plans, reproduce defects and verify changes across unit, integration and UI tests.
 ---
 
 # qa
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Translate acceptance criteria into observable test cases and prioritize data loss, security and core functionality.
 2. Record environment and baseline; reproduce known issues before editing where practical.
@@ -21,6 +23,16 @@ A screenshot alone does not prove persistence or interaction. Never turn missing
 
 A save bug test creates content, restarts, reads it back and checks no unrelated data was lost.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+- [full specialist role](references/specialist.md)
+- [quality-gates](references/quality-gates.md)
+- [adversarial-testing](references/adversarial-testing.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.

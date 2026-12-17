@@ -1,11 +1,13 @@
 ---
 name: flutter
-description: Build Flutter and Dart apps with responsive widgets, state and platform integration. Use when this work is requested.
+description: Build Flutter and Dart apps with responsive widgets, state and platform integration.
 ---
 
 # flutter
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; choose relevant examples, inspect exact sources and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Inspect Flutter/Dart versions, pubspec and existing state management.
 2. Split view state from business rules; keep widgets small and avoid expensive work in build.
@@ -21,6 +23,15 @@ Do not add an alternative state framework without reason. Avoid unbounded scroll
 
 An offline list uses repository and widget tests for loading, empty, stale and updated data.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+- [original UI, game and application reference catalog](references/reference-catalog.md)
+- [visual quality workflow](references/visual-quality.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.

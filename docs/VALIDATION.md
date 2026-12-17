@@ -1,3 +1,3 @@
-# Validation and evaluation
+# Validation
 
-Validate frontmatter names against directory names, required descriptions, UTF-8 and linked references. Run the official Agent Skills validator where available: https://agentskills.io/specification. Test installer discovery in a disposable project and record CLI version and outputs. For model evaluation, run the same held-out tasks with and without a skill, compare pass rate and resource use, and report failures. Structural validation alone cannot establish model reliability.
+Run `python scripts/validate_catalog.py` from the repository root (Python 3.9+). It checks the subset of the Agent Skills format used here, expected resources, local Markdown links and schema JSON syntax. This is not equivalent to the official YAML/Agent Skills validator. See https://agentskills.io/specification for the normative format. Run the official validator and test installer discovery in a disposable project when tools are available. See [evaluation protocol](EVALUATION.md) for actual model and CLI testing.

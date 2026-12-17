@@ -1,11 +1,13 @@
 ---
 name: local-llm
-description: Run and evaluate local models, quantization, memory budgets, prompts and tool reliability. Use when this work is requested.
+description: Run and evaluate local models, quantization, memory budgets, prompts and tool reliability.
 ---
 
 # local-llm
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Identify CPU/GPU/VRAM/RAM, runtime version, context length and workload.
 2. Choose model and quantization based on measured fit and license; start small and record baseline.
@@ -21,6 +23,13 @@ Avoid assuming all layers fit in VRAM. Do not silently download large models or 
 
 A local code helper uses a narrow file task and checks build/test output instead of trusting generated patches.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.

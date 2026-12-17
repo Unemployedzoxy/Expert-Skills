@@ -1,11 +1,13 @@
 ---
 name: code-review
-description: Review diffs for correctness, regressions, maintainability, security and compatibility. Use when this work is requested.
+description: Review diffs for correctness, regressions, maintainability, security and compatibility.
 ---
 
 # code-review
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Read requirements, current diff and surrounding callers; inspect tests and configuration.
 2. Trace changed behavior for realistic inputs, error paths, concurrency and data lifecycle.
@@ -21,6 +23,14 @@ Do not manufacture defects to fill a review. Do not edit reviewed code unless as
 
 Review a cache change for stale results after writes, expiration and simultaneous misses.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+- [full specialist role](references/specialist.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.

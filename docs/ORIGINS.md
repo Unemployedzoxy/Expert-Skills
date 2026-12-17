@@ -1,0 +1,3 @@
+# Origin and adaptation
+
+This repository derives workflow ideas, role guidance, reference catalog, schemas and templates from the maintainer's [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow/tree/7f7609aec26ce3e441c697d6a7ff71adf45d59fc). The source is LGPL-3.0-only. Role frontmatter was removed for portable instructions, project record paths adapted, and host-specific plugin/installer instructions excluded. Detailed source catalogs and implementation playbooks are additional work. The inherited source links and new discovery links must be checked at task time. Nothing here installs a marketplace plugin or grants capabilities.

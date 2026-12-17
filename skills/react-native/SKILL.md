@@ -1,11 +1,13 @@
 ---
 name: react-native
-description: Build React Native or Expo apps, navigation, native modules and device UI. Use when this work is requested.
+description: Build React Native or Expo apps, navigation, native modules and device UI.
 ---
 
 # react-native
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; choose relevant examples, inspect exact sources and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Inspect React Native/Expo versions, package manager, native directories and workflow.
 2. Choose supported modules for the actual architecture; do not assume Expo Go supports native code.
@@ -21,6 +23,15 @@ Do not use web-only APIs without checking support; native dependency changes may
 
 A form handles keyboard visibility, interrupted request and validation on iOS and Android.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+- [original UI, game and application reference catalog](references/reference-catalog.md)
+- [visual quality workflow](references/visual-quality.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.

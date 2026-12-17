@@ -1,11 +1,13 @@
 ---
 name: systems
-description: Engineer OS, IPC, runtimes, drivers, processes, file systems and low-resource systems. Use when this work is requested.
+description: Engineer OS, IPC, runtimes, drivers, processes, file systems and low-resource systems.
 ---
 
 # systems
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Inspect OS/kernel/runtime, privileges, hardware, toolchain and platform compatibility.
 2. Map resource owners, lifecycle, IPC, failure and shutdown boundaries.
@@ -21,6 +23,14 @@ Do not modify boot, driver or privileged configuration without approval and reco
 
 An IPC service handles disconnection, duplicate requests and restart without orphaned resources.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+- [full specialist role](references/specialist.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.

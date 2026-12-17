@@ -1,11 +1,13 @@
 ---
 name: technical-writing
-description: Write useful README files, API guides, architecture records and troubleshooting documentation. Use when this work is requested.
+description: Write useful README files, API guides, architecture records and troubleshooting documentation.
 ---
 
 # technical-writing
 
-## Procedure
+For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the execution playbook and relevant source library **before** deciding on implementation. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Core procedure
 
 1. Identify reader, prerequisites, expected outcome and current project behavior.
 2. Inspect actual commands, configuration and outputs before documenting them.
@@ -21,6 +23,13 @@ Do not claim features or compatibilities not present. Keep one canonical install
 
 A README includes install, verify, update, uninstall and troubleshooting steps matched to actual tooling.
 
-## More detail
+## Bundled resources (load on demand)
 
-Read [domain guidance](references/guide.md) when the task requires deeper investigation. For limited context, follow the numbered procedure first and handle one step at a time. Report what was actually checked and what remains unverified.
+- [execution playbook](references/implementation.md)
+- [source library](references/sources.md)
+
+- [short domain notes](references/guide.md) (quick refresher)
+
+## Completion
+
+Report files/artifacts changed, decisions, sources used, checks actually executed, observed results and gaps. Do not claim a result, independent agent run or proof without evidence.
