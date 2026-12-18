@@ -13,6 +13,26 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 4. Preview representative frames and moving sequences, test readability and typography, render a short sample then full output.
 5. Verify actual media duration/size/fps/streams and playback; preserve editable project/configuration and render command.
 
+## Measured composition workflow
+
+Inspired by official Remotion skills and the Remotion–FFmpeg integration: FFmpeg measures actual source media and timing; a frame-driven renderer creates artwork; FFmpeg and playback inspection check the resulting master. Keep exact source timing separate from composition props; do not guess duration from script length.
+
+1. Measure width/height, frame rate, duration, rotation, source timestamps, audio and any caption/scene cues. Deliberately conform VFR/HDR when the chosen renderer requires fixed frame timing or SDR.
+2. Declare composition ID, exact width/height/fps/durationInFrames and validated input props. Build one stable component per scene with known frame boundaries; place text inside safe areas for the requested delivery aspect.
+3. Derive all animated values from frame number and real measurement data. Use deterministic timing, clamped interpolations, stable random seeds where relevant, local fonts/assets and explicit readiness for asynchronous media. Avoid wall-clock animation and arbitrary timers.
+4. Add a short sample render; inspect font loading, first/last frames, scene boundaries, cue sync and motion. For an interactive Player, also test UI and its actual exposed controls.
+5. Render the master with the installed renderer's documented command, save the project and exact command. For a transparent overlay use a codec/pixel format that supports alpha and composite a test over footage. Validate and actually watch the finished video.
+
+### Practical timeline example
+
+A 10-second composition at 30 fps has 300 frames. Define half-open intervals: introduction [0,60), main idea [60,240), conclusion [240,300). If a real recorded narration uses different cue times, **measure and adjust** the intervals instead of assuming these timings. For a source interval removed during editing, map surviving speech timestamps onto the output timeline before converting to frame numbers. Review round-off around cut boundaries; VFR source timestamps are not a fixed frame grid.
+
+### Visual design direction
+
+Use one hierarchy (headline, supporting evidence, labels), consistent typography, limited accent colors, deliberate motion, clear negative space and readable contrast. Choose purposeful shots or visual proof instead of a video full of decorative repeating widgets. Exact chart labels, screenshots or product controls should come from verified source data. Build generic original design, not a replica of third-party creative work.
+
+For local-only projects choose installed Remotion, Blender, or simpler FFmpeg overlays based on output need. Verify package/model licenses and actual APIs; don't buy a license, install dependencies or assume browser rendering is available without appropriate authorization.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

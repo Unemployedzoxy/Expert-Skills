@@ -4,6 +4,30 @@ A portable, reference-driven engineering workforce built on [Multiagent Workflow
 
 **48 skills, 512 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
 
+## What Expert Skills does
+
+Expert Skills is a portable library of engineering and creative production playbooks, not a single trained model or plugin. Skills contain actionable instructions, domain-specific decision rules, reference libraries, examples and (where applicable) local validators. The main entrypoints contain adapted methods from studied upstream projects; they are not merely lists of links.
+
+| Capability | Included |
+|---|---|
+| Complete software projects | Architecture, frontend, backend, native/mobile, embedded, AI/ML, systems, data, DevOps and security. |
+| Original games and visuals | Roblox, Unity, Godot, Unreal, mobile/web games, game design, Blender and rendering. |
+| Video and creative production | Film direction, shot/asset continuity, AI video generation, local FFmpeg editing, Remotion motion graphics, visual analysis and audio/captions. |
+| Execution discipline | Superpowers-inspired planning and test-first execution, real tool discovery, specialist routing and sequential fallback. |
+| Verification and judgment | MCA contracts, AURA challenges, JEA evidence-based review, and local verification/plan/media utilities. |
+
+For a large project start with `workflow`; select relevant specialists for each slice. For a small/local model, use one primary entrypoint and its compact procedure at a time. Installing skills does not automatically create a runtime subagent, install tools, or replace the model.
+
+## Disclaimer and licensing
+
+- **Original adaptation and attribution:** Expert Skills studies and adapts publicly available methods and workflows from upstream projects, including Superpowers and all eleven video references. Their ideas are expressed as original procedures directly within the core skill files, with pinned links and attribution in the documentation. This project is not an official fork, endorsement or integration of those tools. No upstream code, assets, model weights or plugins are bundled unless separately identified with applicable license notices.
+- **Licenses:** Expert Skills is LGPL-3.0-only (see [LICENSE](LICENSE)). Referenced projects, assets, model weights, fonts and services have their own conditions. A public repository or permissive license is not blanket permission to reuse every asset. Where a license could not be identified, the project is reference-only; users must verify applicable rights before reuse.
+- **Capabilities:** The host CLI and chosen model determine available tools, context, vision, delegation and actual generation capability. AI-generated video requires an available compatible generator; FFmpeg, Remotion, Blender and speech models require their own installed dependencies. Skills never imply automatic paid access, cloud calls or permission to upload or publish content.
+- **Reliability:** Structural checks and local utilities do not prove universal correctness, creative quality, runtime compatibility or one-shot success. Inspect artifacts, run actual tests, validate evidence against the final candidate, and review results before release. See [evaluation protocol](docs/EVALUATION.md) for model/host benchmarking.
+- **Responsible use:** Use original or authorized inputs, respect privacy, consent and intellectual property, and review generated content and outputs. Avoid destructive actions, external uploads, purchases and publication without the relevant permission.
+
+See [origins and adaptation](docs/ORIGINS.md) for provenance and [video production audit](docs/VIDEO_PRODUCTION.md) for the source-by-source mapping.
+
 ## Built-in engineering and judgment systems
 
 | System | Full name | Responsibility |
@@ -48,7 +72,7 @@ Workflow includes the corresponding local playbooks, so a workflow-only install 
 
 ## Video production suite
 
-Seven independent media specialists cover film direction, AI shot generation, video editing, motion graphics, footage analysis and timed captions, coordinated by video-production. They incorporate ideas from OpenVideo, Remotion skills, FFmpeg skills, WhisperX transcription, film-studio-skills and other user-supplied repositories. Local editing and verification do not require API keys; generative video requires an actual compatible model or service. No media provider, dependency installation or paid generation is implied.
+Seven independent media specialists cover film direction, AI shot generation, video editing, motion graphics, footage analysis and timed captions, coordinated by video-production. Each primary `SKILL.md` now directly contains the adapted production recipes, shot and asset records, measured edit decisions, frame-driven composition, timestamped video analysis, caption retiming and sound review. They remain usable without opening upstream repositories. They incorporate ideas from OpenVideo, Remotion skills, FFmpeg skills, WhisperX transcription, film-studio-skills and other user-supplied repositories. Local editing and verification do not require API keys; generative video requires an actual compatible model or service. No media provider, dependency installation or paid generation is implied.
 
 [Video production guide, upstream audit and usage](docs/VIDEO_PRODUCTION.md).
 

@@ -13,6 +13,25 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 4. Export plain SRT/VTT and optionally styled captions using licensed fonts; inspect on target aspect and contrast. Mix audio to target loudness/peak with measured checks.
 5. Listen to actual audio and review captions across edits. Report accuracy limits and artifacts, not fabricated transcripts or speaker identities.
 
+## Speech and timing workflow
+
+Inspired by WhisperX Transcribe, Claude Video and vargHQ's caption craft:
+1. Probe the input audio tracks; select the intended language and channel, record offsets and duration. Check whether a reliable existing SRT/VTT already covers the recording.
+2. If transcription is needed, confirm a working speech tool, actual accelerator/CPU support and available storage. Use an appropriate local model by default for private recordings; optionally use a cloud backend only with permission. Inspect current WhisperX requirements for transcription, forced alignment and optional diarization. Do not invent a model or silently guess timings when alignment fails.
+3. Preserve raw segment/word timings with uncertainty, language, optional anonymous speaker tags and source identity. Listen to proper names, numbers, unclear sections and overlaps; correct only what the recording supports.
+4. Segment readable phrases, keeping meaning, punctuation and necessary non-speech cues. Use phrase captions by default. For kinetic/word-highlight captions use actual aligned word timestamps, licensed fonts, high contrast and test on the smallest target screen. Offer plain SRT/VTT as an accessible alternative.
+5. Apply the source-to-output map after every edit, then check actual output audio against captions and cue boundaries.
+
+### Example timing remap
+
+A source clip keeps [00:00,00:04) and [00:07,00:12), removing three seconds. The second interval begins at 00:04 in the output. A source cue from 00:08 to 00:09 maps to 00:05–00:06. A cue spanning removed audio must be split, shortened or re-aligned from actual speech; simply subtracting a constant from all cues is wrong. Confirm cue timing against the exported recording before delivery.
+
+## Sound finish
+
+Keep narration, music and sound effects as separable tracks when possible. Prioritize intelligible narration and natural joins; use measured loudness/true peak targets for the actual delivery spec, not a single setting for every platform. Inspect clipping, channels, silence and sync; listen to joins, loud/quiet sections and final tail. Keep licensed/original assets and disclose relevant generated audio. Speaker diarization is an estimated grouping, not identification. Do not imitate a real person's voice without appropriate permission.
+
+Return the transcript, plain captions, optional styled render, mapping/adjustments, source and output duration, checked sections and any unresolved speech.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

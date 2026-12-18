@@ -13,6 +13,32 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 4. Render a low-cost test where authorized; inspect actual playback, record failure categories, revise only the failing constraints, and bound retries.
 5. Save takes with model/settings, reference version, observed outputs and rights metadata. Hand selected takes to the editor; if no generator exists, deliver a labeled prompt package, not fake media.
 
+## Select the cheapest reliable shot technique
+
+| Technique | Prefer when |
+|---|---|
+| Text-to-video | Rapid concept exploration or independent background shots |
+| Image-to-video | A locked character/prop/reference composition must remain recognizable |
+| Start/end conditioning | The chosen model actually supports it and a transition between two states matters |
+| Native animation / Blender | Camera, physics, repeatable geometry or exact object movement must be controlled |
+| Remotion / FFmpeg | Exact text, charts, UI demonstration, overlays, reframing or simple edits are required |
+| Existing authorized footage | The real place, product state or observable event must be represented accurately |
+
+Do not ask a generative model to reproduce exact UI, readable numbers or complex scene transitions when a deterministic tool is more reliable. Keep actual video providers optional; choose using version-specific documentation, capabilities and cost. For local models inspect GPU/RAM, supported acceleration, weights and license; test a short low-resolution preview and fall back when resources are insufficient.
+
+## Generation packet
+
+For each shot write: shot ID and take number; locked asset revision/reference file; model and supported input mode; single primary action; subject framing; start/end pose; lighting, texture, background; camera trajectory; requested length and aspect; motion and continuity constraints; intended audio handling; rejection criteria. Use supported seed/conditioning/negative prompt fields only. Example: a paper robot turns its head toward a desk lamp; stable triangular eyes and cardboard body, warm lamp from left, fixed medium framing, one gentle movement, no generated text. Use an approved reference image, then add accurate titles in post.
+
+## Take loop
+
+1. Preflight input and approved references. Verify duration and output format. Do not pay, upload private media or trigger repeated paid generations without permission.
+2. Generate a representative frame or short take; watch actual output. Check identity drift, limb/object consistency, spatial motion, lighting/color, temporal flicker, unintended cuts and exact beginning/end states.
+3. Record failure cause and revise one relevant choice: reference, camera, complexity, action, duration, or selected technique. Keep accepted takes; never overwrite them. If repeated failures persist, split the shot, use a deterministic alternative or expose the actual blocker.
+4. Send selected takes and real metadata to editor. Include model/version, documented settings, source/reference revision, generated-content disclosure where appropriate, rights and what remains unverified.
+
+This measured take loop adapts OpenVideo's multi-stage asset generation, film-studio-skills' version-locked prompts, and Open Film Skills' shot/control contracts. Respect real-person consent and use original/authorized visual material.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

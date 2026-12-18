@@ -13,6 +13,38 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 4. Review actual picture and audio, timeline, captions and delivery specifications. Decode/check output and compare duration, dimensions, fps and streams.
 5. Deliver non-destructive output plus reusable commands/project record. Do not claim visual quality from metadata alone.
 
+## Measure → choose operation → render → verify
+
+The local-first execution pattern adapts both FFmpeg repositories in the source library. Use one measured operation for ordinary edits; for multi-step deliveries establish a reusable edit plan with input metadata, operation, source range, target dimensions/fps/color, selected streams, output path and check. Prefer exact documented flags and save the executed command.
+
+| Request | Decision and checks |
+|---|---|
+| Trim / join | Stream copy only where keyframe and stream compatibility permit; decode/re-encode for precise cuts. Check actual duration, A/V starts and join playback. |
+| Crop / vertical reframe | Choose actual subject-safe crops per shot; sample motion at edges, preserve important text/subjects, pad if crop loses necessary content. |
+| Silence removal | Confirm detected intervals by listening; preserve pauses/word edges, maintain source-to-output time mapping, retime captions. |
+| Overlay / style / subtitle | Map streams explicitly; filtering needs re-encoding of affected streams. Check text, fonts, alpha, safe zones and render color. |
+| Normalize / mix | Measure loudness and peak, select actual delivery target, keep dialogue clear, verify transitions/channels. |
+| Convert / compress | Check codec/container compatibility, pixel format, color/HDR, rotation, audio layout, target playback and real size/quality. |
+
+### Example recipes (inspect actual inputs)
+
+Probe local streams:
+```sh
+ffprobe -v error -show_streams -show_format -of json "input.mp4"
+```
+
+H.264/AAC SDR trim, assuming the build supports these encoders and target is SDR:
+```sh
+ffmpeg -n -i "input.mp4" -ss 2 -t 5 -map 0:v:0 -map "0:a:0?" -c:v libx264 -crf 20 -preset medium -pix_fmt yuv420p -c:a aac -movflags +faststart "trimmed.mp4"
+```
+Use a fresh output and a safe argument array for programmatic execution; adapt actual paths, properties and checks. Do not use a universal H.264 command to silently discard HDR, transparency or required streams. Audio-only input requires an appropriate audio path. Unknown encoders, unsupported formats or invalid rate conversion need investigation, not guessed flags.
+
+## Edit source recordings into short-form clips
+
+Inspired by vargHQ's editing guide: inspect transcript and footage together; select self-contained intervals with meaningful context, cut only actual dead space, preserve natural breath and dialogue edges, reframe around the real subject with safe areas, and re-align captions. For each clip record source in/out and output in/out; split cues when material is removed. Export separate master and target-specific versions, never modify the recording in place.
+
+Verify actual output with ffprobe/decode and watch all joints plus beginning/end. Check audio sync, legibility, content accuracy and playback; a passing exit code is not an edit review. Use the production verifier when installed or equivalent native checks.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

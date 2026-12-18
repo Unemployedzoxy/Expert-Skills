@@ -19,7 +19,7 @@ These are instructions and optional local Python utilities, not integrated model
 
 ## Upstream research audit
 
-The maintainer supplied eleven repositories; the links below pin the inspected revisions. License column reflects GitHub-reported metadata, not a legal clearance. Where no top-level license was identified, no copying permission is assumed. The new skill prose, helpers and fixtures are original; upstream instructions are referenced rather than vendored, and no upstream assets, models, hooks, plugins or API integrations are distributed.
+The maintainer supplied eleven repositories; the links below pin the inspected revisions. License column reflects GitHub-reported metadata, not a legal clearance. Where no top-level license was identified, no copying permission is assumed. The new skill prose, helpers and fixtures are original. The methods are adapted directly into the core SKILL.md entrypoints, not merely listed as links. Upstream instructions are not vendored, and no upstream assets, models, hooks, plugins or API integrations are distributed.
 
 | Reference | Repository license metadata | Useful concepts |
 |---|---|---|
@@ -34,6 +34,24 @@ The maintainer supplied eleven repositories; the links below pin the inspected r
 | [Bomx/OpenVideo](https://github.com/Bomx/OpenVideo/tree/3fec4aa66a1d4f8b249746eabc372547f67bba5c) | not identified | production recipes and editorial sequencing |
 | [kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill/tree/2ef3c9fa1e3f95d5ce3ffc7175b12fea5a429954) | MIT | measurement-first local editing and output checks |
 | [fabriqaai/ffmpeg-analyse-video-skill](https://github.com/fabriqaai/ffmpeg-analyse-video-skill/tree/8d2e377419e34cece9b11213a711d57fdf109f06) | not identified | timestamped visual batching |
+
+## Techniques embedded in the primary skill files
+
+| Upstream | Adapted behavior in Expert Skills |
+|---|---|
+| OpenVideo | [video-production](../skills/video-production/SKILL.md): recipe selection, evidence-driven explainer structure, shot/take/assembly gates; [ai-video-generation](../skills/ai-video-generation/SKILL.md): preview and take loop. |
+| claude-video | [video-analysis](../skills/video-analysis/SKILL.md): actual capability routing and visual versus transcript evidence; [audio-captions](../skills/audio-captions/SKILL.md): existing caption fallback. |
+| kajisho5/ffmpeg-skill | [video-editing](../skills/video-editing/SKILL.md): measured operation, explicit streams, safe render and output verification. |
+| remotion-dev/skills | [motion-graphics](../skills/motion-graphics/SKILL.md): composition props, frame boundaries, asset readiness, preview and render. |
+| remotion-ffmpeg-skill | [motion-graphics](../skills/motion-graphics/SKILL.md): measured cues, explicit conform, fixed-grid rendering and downstream validation. |
+| whisperx-transcribe | [audio-captions](../skills/audio-captions/SKILL.md): environment checks, alignment, uncertainty and timed transcript deliverables. |
+| n0an/ffmpeg-skill | [video-editing](../skills/video-editing/SKILL.md): recipe routing, codec decisions, command/stream validation. |
+| vargHQ/skills | [video-editing](../skills/video-editing/SKILL.md): long recording extraction, deliberate reframing and edit mapping; [audio-captions](../skills/audio-captions/SKILL.md): readable phrase captions and measured styling. |
+| ffmpeg-analyse-video-skill | [video-analysis](../skills/video-analysis/SKILL.md): bounded frame batches, scene coverage and timestamped observations. |
+| film-studio-skills | [film-direction](../skills/film-direction/SKILL.md): shot card, versioned reference register and continuity stress tests; [ai-video-generation](../skills/ai-video-generation/SKILL.md): locked references and take review. |
+| ai-film-skills | [film-direction](../skills/film-direction/SKILL.md): staging, camera, visual continuity and scene contracts; [video-production](../skills/video-production/SKILL.md): integrated production gates. |
+
+The [main workflow](../skills/workflow/SKILL.md) also contains a self-contained procedure integrating these ideas with MCA, AURA and JEA, including a clear fallback when specialist or model capabilities are unavailable.
 
 ## Verification
 - [Production manifest](../skills/video-production/references/production.example.json) records approved asset versions and primary shot intervals.

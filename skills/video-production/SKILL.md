@@ -13,6 +13,39 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 4. Assemble original assets on a measured timeline; review real output and fix failures.
 5. Verify media structure and decoding, inspect actual visuals/audio, apply MCA/AURA/JEA where appropriate, and deliver editable source plus master.
 
+## Production recipes — choose before drafting
+
+| Request | Build sequence |
+|---|---|
+| Product walkthrough | Capture real product states and interactions → edit to the message → overlay verified labels, highlights and captions. |
+| Narrated educational explainer | Script and evidence map → record/align narration → create original illustrations, diagrams or short clips → cut to measured speech beats. |
+| Original short film | Script → scene breakdown → visual asset tests → storyboard/animatic → approved shot takes → picture edit, sound and finishing. |
+| Long recording to short clips | Probe → transcript and scene analysis → select self-contained intervals → reframe around actual subject → remap captions → verify variants. |
+| Animated announcement | Composition/data props → reusable scene components → frame-driven typography/motion → sample render → final encode. |
+
+Choose a format that serves the viewer, not whichever generator is fashionable. Use reference works for techniques and structure; make an original design and verify factual/product claims. These recipes adapt OpenVideo's recipe-based production and vargHQ's recording-to-short editing workflow.
+
+## Production records and gates
+
+Keep a production folder (respect an existing project layout):
+- `brief.md`: audience, one viewer outcome, runtime, aspect, language, acceptance conditions, local/cloud restrictions and budget.
+- `storyboard.md`: beat-by-beat shot, spoken content, visual evidence, cut/transition and sound purpose. The spoken and visual tracks should complement each other rather than repeat the same sentence.
+- `assets/`: original/authorized references with asset ID, revision, approval, source/rights and actual path. Never mark an untested draft reference as approved.
+- `production.json`: primary shot intervals, fps, frame dimensions, approved asset references; use the included manifest validator. Keep transitions and other tracks in separate edit records.
+- `takes/`: candidate files named by shot ID and take, with tool/model/version, actual settings, start/end states and accepted/rejected reason.
+- `edit/`: source-to-output time map, editable project, audio stems, timed captions and rendering settings. Preserve originals.
+- `exports/`: new output paths with probe/decode result and visual/audio review. Publish only when authorized.
+
+Gate A: a complete brief and observable acceptance criteria. Gate B: camera/asset continuity and storyboard ready. Gate C: sample clip or animatic checked. Gate D: integrated master conforms to technical and editorial criteria. Gate E: actual playback, audio and captions checked. An unavailable generator blocks generated shots but not independent local edits; provide clearly marked pending shot prompts rather than false finished files.
+
+## Use MCA, AURA and JEA on media
+
+- MCA: freeze frame count, intended runtime, dimensions, required streams, asset version constraints, source rights and exact acceptance checks. Record output identity and structural check results.
+- AURA: try a missing reference, wrong asset revision, gap/overlap, absent audio, bad aspect ratio, edit near a word boundary, or representative difficult lighting/motion. Use isolated fixtures, not destructive edits.
+- JEA: independently judge clarity, pacing, visual hierarchy, continuity, caption readability, audio intelligibility and any brief-specific qualitative criteria against actual frames and playback. Use atomic criteria; no favorable score bypasses required media checks.
+
+For compact mode, keep only the current recipe row, current shot and essential asset IDs in context; checkpoint before the next shot. For full jobs use the production manifest, helper scripts and specialist playbooks. The gate structure combines film-studio-skills, Open Film Skills, FFmpeg measurement workflows and Expert-Skills' existing verification systems.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

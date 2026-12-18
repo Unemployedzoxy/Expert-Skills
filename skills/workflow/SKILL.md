@@ -22,7 +22,16 @@ Read [host capability map](references/cli-platforms.md) when starting on a new h
 
 ## Video and media projects
 
-Read [video production](references/video-production.md) for filmmaking, generated shots, media edits and programmatic video. Route to video-production, film-direction, ai-video-generation, video-editing, motion-graphics, video-analysis and audio-captions as needed. If not installed, use the bundled production playbook and actual host media tools. Use measurable media contracts and inspect real render/audio evidence. No automatic cloud uploads, generation cost or publishing.
+Read [video production](references/video-production.md) for filmmaking, generated shots, media edits and programmatic video. Route to video-production, film-direction, ai-video-generation, video-editing, motion-graphics, video-analysis and audio-captions as needed. If not installed, the following procedure and bundled playbook are enough to start with actual host tools:
+
+1. Choose production recipe before stack: original film, narrated explainer, real product capture, programmatic motion graphic, clip editing, or footage analysis. Decide what the picture must show and what the audio conveys; avoid redundant text and use real evidence for product and factual claims.
+2. Freeze an MCA media contract: deliverable/aspect/frame rate/duration, required streams, rights, budget, artifact identity and actual checks. Map story beats to timed shot cards; register character/location/prop revision and reference. Test continuity across actual angles, lighting and motion before approving assets.
+3. Use the least complex reliable technique for each shot: actual authorized footage, image/video generation with locked references, deterministic Remotion/Blender for motion and exact visuals, or simple FFmpeg edits. Render a representative low-cost sample, watch it, repair confirmed errors, record selected takes; do not spend or upload without authorization.
+4. Measure media before assembling: probe source streams and timing; use source-to-output edit intervals, measured ASR/alignment, plain captions plus optional styled overlays, frame-driven scene composition. Handle VFR, rotation, color/alpha, audio and caption remapping explicitly. Preserve originals and editable project/timeline.
+5. AURA challenge actual failure cases (missing asset revision, shot gap, invalid stream, altered ratio, captions near a cut). Review final playback and audio as well as decoding, metadata and output identity. Use JEA atomic criteria for clarity, continuity, craft, pacing and intelligibility; no aesthetic score waives a hard technical gate.
+6. Deliver the real master and necessary editable artifacts, variants and verification records. If a required generator, vision or speech tool is unavailable, separate completed local work from pending assets; do not fabricate generation, inspection or runtime success.
+
+These executable steps adapt OpenVideo production recipes, film-studio-skills and Open Film Skills continuity methods, FFmpeg and Remotion measurement/render methods, WhisperX and frame-analysis pipelines. Review pinned references in the relevant skill source libraries when deeper details or version-specific behavior is needed. No automatic cloud uploads, generation cost or publishing.
 
 ## Core procedure
 
