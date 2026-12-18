@@ -6,3 +6,5 @@ Run `python -m unittest discover -s skills/judgment/tests -v` for JEA routing an
 Run `python -m unittest discover -s skills/delivery-planning/tests -v` for dependency, requirement coverage and path overlap checks. Run `python skills/delivery-planning/scripts/validate_plan.py skills/delivery-planning/references/example-plan.json` to exercise the sample. The utility does not run commands, inspect symlinks, verify real file ownership or prove project behavior.
 
 [CLI setup](CLI_SETUP.md) describes native discovery and real host smoke tests. Documentation-derived compatibility is not tested runtime compatibility.
+
+Run `python -m unittest discover -s skills/video-production/tests -v` for the primary-picture manifest and media checks, and the local synthetic FFmpeg smoke test (skips if binaries are missing). See [media verification](../skills/video-production/references/verification.md) for real-file commands and manual review boundaries.

@@ -20,6 +20,10 @@ Read [host capability map](references/cli-platforms.md) when starting on a new h
 6. Bind verification to exact candidate, map evidence to requirements, report gaps and update project records. Continue until all authorized work is done or an exact blocker remains.
 
 
+## Video and media projects
+
+Read [video production](references/video-production.md) for filmmaking, generated shots, media edits and programmatic video. Route to video-production, film-direction, ai-video-generation, video-editing, motion-graphics, video-analysis and audio-captions as needed. If not installed, use the bundled production playbook and actual host media tools. Use measurable media contracts and inspect real render/audio evidence. No automatic cloud uploads, generation cost or publishing.
+
 ## Core procedure
 
 1. Inspect the repo, user goal, constraints and available tools; record baseline status.

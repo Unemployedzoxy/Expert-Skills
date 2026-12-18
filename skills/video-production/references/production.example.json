@@ -1,0 +1,13 @@
+{
+  "fps": "24/1",
+  "width": 1920,
+  "height": 1080,
+  "duration_frames": 120,
+  "assets": [
+    {"id": "lamp", "revision": "v1", "status": "approved", "reference": "assets/lamp-v1.png", "provenance": "original reference; example only"}
+  ],
+  "shots": [
+    {"id": "S01", "start_frame": 0, "end_frame": 48, "asset_refs": [{"id": "lamp", "revision": "v1"}], "action": "A light switches on in an original room."},
+    {"id": "S02", "start_frame": 48, "end_frame": 120, "asset_refs": [{"id": "lamp", "revision": "v1"}], "action": "Move closer as the light illuminates a desk."}
+  ]
+}

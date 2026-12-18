@@ -1,0 +1,16 @@
+# Source library
+
+Verify exact revision, current API, license, terms for media/models, and tool availability before reuse. Reference links are not installation commands.
+
+| Source | Use |
+|---|---|
+| https://github.com/abubakarsiddik31/whisperx-transcribe/tree/118a1ac825c314d1c3859b033f177f8821c45585 | local transcription workflow and environment checks |
+| https://github.com/bradautomates/claude-video/tree/03ceb42f7fa2c4439aca01752118044baabffb8f | caption-first fallback and timestamp evidence |
+| https://github.com/vargHQ/skills/tree/75f4575491fefad0afcc718e1d042ea3c2af160c/caption-styles | caption layout and word-alignment principles |
+| https://github.com/kajisho5/remotion-ffmpeg-skill/tree/104fdd1f62d122d4decba8759fc7e56c475af1f5 | caption retiming after measured cuts |
+| https://github.com/m-bain/whisperX | official alignment and diarization implementation |
+| https://github.com/openai/whisper | speech recognition source and model guidance |
+| https://www.w3.org/WAI/media/av/captions/ | accessible captions |
+| https://www.w3.org/TR/webvtt1/ | WebVTT syntax |
+| https://ffmpeg.org/ffmpeg-filters.html | audio mix, loudness and silence filters |
+| https://www.ebu.ch/publications/recommendations | delivery loudness recommendations; select the actual standard |

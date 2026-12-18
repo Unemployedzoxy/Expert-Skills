@@ -2,7 +2,7 @@
 
 A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills. It adds Superpowers-inspired staged delivery, test-first engineering and CLI capability adapters without requiring a plugin.
 
-**41 skills, 446 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+**48 skills, 512 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
 
 ## Built-in engineering and judgment systems
 
@@ -45,6 +45,12 @@ The original MCA/AURA/JEA integrity and judgment systems remain in place. The ne
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects and demonstrate meaningful pre/post-change checks. |
 
 Workflow includes the corresponding local playbooks, so a workflow-only install keeps the core behavior. See [CLI setup](docs/CLI_SETUP.md) for host-specific installation and activation, and [origins](docs/ORIGINS.md) for pinned Superpowers attribution. No Superpowers plugin, hooks or runtime code is installed. Native auto-activation and actual runtime delegation depend on the host.
+
+## Video production suite
+
+Seven independent media specialists cover film direction, AI shot generation, video editing, motion graphics, footage analysis and timed captions, coordinated by video-production. They incorporate ideas from OpenVideo, Remotion skills, FFmpeg skills, WhisperX transcription, film-studio-skills and other user-supplied repositories. Local editing and verification do not require API keys; generative video requires an actual compatible model or service. No media provider, dependency installation or paid generation is implied.
+
+[Video production guide, upstream audit and usage](docs/VIDEO_PRODUCTION.md).
 
 ## Install and update
 
@@ -125,9 +131,17 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [data-engineering](skills/data-engineering/SKILL.md) | Build reliable data pipelines, parsing, validation, ETL and reproducible datasets. | 12 |
 | [judgment](skills/judgment/SKILL.md) | Judge candidates and alternatives with atomic rubrics, evidence, bias checks and deterministic routing. | 8 |
 | [technical-writing](skills/technical-writing/SKILL.md) | Write useful README files, API guides, architecture records and troubleshooting documentation. | 8 |
+| [video-production](skills/video-production/SKILL.md) | Coordinate original video generation, filmmaking, editing, motion graphics, transcription and final media verification; route full productions from brief through master export. | 9 |
+| [film-direction](skills/film-direction/SKILL.md) | Develop original film scripts, narrative beats, shot lists, cinematography, storyboards, continuity passports and production-ready shot specifications. | 8 |
+| [ai-video-generation](skills/ai-video-generation/SKILL.md) | Plan and generate original video shots using available text-to-video, image-to-video, local video models or mixed production; manage character consistency, prompt versions, cost and take review. | 12 |
+| [video-editing](skills/video-editing/SKILL.md) | Edit, cut, join, reframe, convert, overlay, mix, optimize and export local video/audio with FFmpeg and measurable output checks; preserve original media. | 10 |
+| [motion-graphics](skills/motion-graphics/SKILL.md) | Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably. | 10 |
+| [video-analysis](skills/video-analysis/SKILL.md) | Inspect authorized video recordings with real timestamped visual evidence, frame sampling, scene detection and transcripts; summarize content, compare takes and verify render quality. | 7 |
+| [audio-captions](skills/audio-captions/SKILL.md) | Transcribe authorized audio/video, align word and phrase captions, edit voice/music levels, produce SRT/VTT subtitles and synchronized accessibility-ready audio deliverables. | 10 |
 
 ## Documentation
 
+- [Video production suite](docs/VIDEO_PRODUCTION.md): pipeline, installation and eleven source revisions.
 - [CLI setup and host capability guidance](docs/CLI_SETUP.md).
 - [Reference library](docs/REFERENCE_SOURCES.md): original UI components, motions, open-source apps and games; additional reference discovery by specialist.
 - [Workflow](skills/workflow/SKILL.md): complete delivery, smart delegation, MCA, AURA, JEA, evidence and project memory.

@@ -158,3 +158,13 @@ When adding future sources, include a short description of the intended research
 - [Delivery planning](../skills/delivery-planning/references/sources.md): structured design, dependency-aware tasks and integration.
 - [Test-first](../skills/test-first/references/sources.md): defect reproduction, implementation checks and evidence.
 - [Superpowers](https://github.com/obra/superpowers): upstream workflow reference; exact revision and attribution in [Origins](ORIGINS.md).
+
+## Video production research
+See [video suite and upstream audit](VIDEO_PRODUCTION.md). Domain libraries:
+- [video-production](../skills/video-production/references/sources.md)
+- [film-direction](../skills/film-direction/references/sources.md)
+- [ai-video-generation](../skills/ai-video-generation/references/sources.md)
+- [video-editing](../skills/video-editing/references/sources.md)
+- [motion-graphics](../skills/motion-graphics/references/sources.md)
+- [video-analysis](../skills/video-analysis/references/sources.md)
+- [audio-captions](../skills/audio-captions/references/sources.md)
