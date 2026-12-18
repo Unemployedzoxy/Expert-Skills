@@ -7,10 +7,14 @@ description: Coordinate an engineering task, select specialist skills, plan chan
 
 For multi-file, greenfield, cross-platform, architecture or complete-project tasks, read the full specialist role, the architecture and quality-gate guidance, and the task-contract template before coding. Read MCA/AURA when selecting integrity checks, and JEA when making material decisions or judging delivery. Choose applicable installed specialist skills; if unavailable, perform their responsibilities using local evidence. Use the project contract and memory templates for long tasks. Do not demand separate role installation.
 
+## Startup and delivery discipline
+
+Read [host capability map](references/cli-platforms.md) when starting on a new host or when tool availability is unclear. Use the native loader and actual exposed tools; no plugin, hook or runtime agent is implied. For substantial tasks apply [staged delivery](references/staged-delivery.md) and [test-first engineering](references/test-first.md), bundled here so a single workflow install suffices. If installed, expert-bootstrap, delivery-planning and test-first provide standalone versions. A small model can execute one plan row and one test loop at a time.
+
 ## Complete-project execution
 1. Inventory target, tools and existing work. Map requested features to concrete deliverables and dependencies. Specify requirements and success checks, including run/build instructions and real core flows.
 2. Research critical architecture and visual decisions using the relevant specialists' sources. Select a stack and direction; resolve only blocking ambiguity. Create contracts for shared interfaces before parallel implementation.
-3. Build a working vertical slice, then complete remaining features in coherent increments. Preserve user changes, resolve integration issues and avoid demo-only behavior.
+3. Map requirements to dependency-ordered slices with exact write paths, owner, checks and expected results. For changes with executable behavior, confirm a meaningful pre-change failure where practical; implement, rerun, then refactor. Build a working vertical slice, then complete remaining features in coherent increments. Preserve user changes, resolve integration issues and avoid demo-only behavior.
 4. Run deterministic checks, real UI/device tests where possible, and isolated AURA challenges. Fix confirmed failures and retest integration. If actual child agents are available and allowed, use bounded assignments and independent verification; otherwise perform sequential passes and disclose the limitation.
 5. Apply JEA judgment to the integrated candidate: use atomic rubric criteria bound to evidence, review disagreements and hard gates, then fix and re-evaluate as needed. A favorable judgment cannot override MCA or AURA checks.
 6. Bind verification to exact candidate, map evidence to requirements, report gaps and update project records. Continue until all authorized work is done or an exact blocker remains.

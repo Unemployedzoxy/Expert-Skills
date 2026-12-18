@@ -152,3 +152,9 @@ When adding future sources, include a short description of the intended research
 - [technical-writing](../skills/technical-writing/references/sources.md)
 
 - [judgment](../skills/judgment/references/sources.md): structured decisions, judge reliability, bias and evaluation.
+
+## Workflow portability and execution
+- [Expert bootstrap](../skills/expert-bootstrap/references/sources.md): native skill discovery and host portability.
+- [Delivery planning](../skills/delivery-planning/references/sources.md): structured design, dependency-aware tasks and integration.
+- [Test-first](../skills/test-first/references/sources.md): defect reproduction, implementation checks and evidence.
+- [Superpowers](https://github.com/obra/superpowers): upstream workflow reference; exact revision and attribution in [Origins](ORIGINS.md).

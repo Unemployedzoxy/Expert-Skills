@@ -3,3 +3,6 @@
 Run `python scripts/validate_catalog.py` from the repository root (Python 3.9+). It checks the subset of the Agent Skills format used here, expected resources, local Markdown links and schema JSON syntax. This is not equivalent to the official YAML/Agent Skills validator. See https://agentskills.io/specification for the normative format. Run the official validator and test installer discovery in a disposable project when tools are available. See [evaluation protocol](EVALUATION.md) for actual model and CLI testing.
 
 Run `python -m unittest discover -s skills/judgment/tests -v` for JEA routing and evidence validation. These unit tests exercise synthetic cases and do not measure model-level judgment accuracy.
+Run `python -m unittest discover -s skills/delivery-planning/tests -v` for dependency, requirement coverage and path overlap checks. Run `python skills/delivery-planning/scripts/validate_plan.py skills/delivery-planning/references/example-plan.json` to exercise the sample. The utility does not run commands, inspect symlinks, verify real file ownership or prove project behavior.
+
+[CLI setup](CLI_SETUP.md) describes native discovery and real host smoke tests. Documentation-derived compatibility is not tested runtime compatibility.

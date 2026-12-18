@@ -1,0 +1,7 @@
+{
+  "requirements": ["R-save", "R-reopen"],
+  "tasks": [
+    {"id":"storage","owner":"backend","requirements":["R-save"],"depends_on":[],"writes":["src/storage.py","tests/test_storage.py"],"check":"python -m unittest tests.test_storage","expected":"Save and invalid input checks pass"},
+    {"id":"reopen","owner":"integration","requirements":["R-reopen"],"depends_on":["storage"],"writes":["src/app.py","tests/test_restart.py"],"check":"python -m unittest tests.test_restart","expected":"New process reads the saved value"}
+  ]
+}

@@ -20,3 +20,5 @@ For a large change use a table of slice, owner, allowed paths, contract, depende
 - Handoff: outcome, paths or artifacts, decisions and sources, observed check results, candidate revision, missing evidence and unresolved tradeoffs.
 
 For material design or implementation decisions and integrated delivery, use JEA with a frozen rubric and candidate-bound evidence; record hard failures, unknowns and disagreements; revise or escalate as appropriate. Do not confuse eligibility with verification.
+
+For multi-file work, use [staged delivery](staged-delivery.md) for requirement-linked planning and scope/quality review, [test-first](test-first.md) for the pre/post-change check cycle and [host capabilities](cli-platforms.md) for actual runtime actions. These are local to workflow; installing other skills is optional.

@@ -10,7 +10,7 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 ## Core procedure
 
 1. Translate acceptance criteria into observable test cases and prioritize data loss, security and core functionality.
-2. Record environment and baseline; reproduce known issues before editing where practical.
+2. Record environment and baseline; reproduce known issues before editing where practical. Inspect pre-change failures for the intended reason; distinguish harness errors and pre-existing failures. Do not weaken tests after implementation.
 3. Cover normal, boundary, invalid, interruption and regression paths with deterministic fixtures.
 4. Run tests and record exact command, exit code and relevant log; distinguish skipped, blocked and not run.
 5. Report severity, reproducibility, expected/actual behavior and release blockers.

@@ -1,8 +1,8 @@
 # Expert Skills
 
-A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills.
+A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills. It adds Superpowers-inspired staged delivery, test-first engineering and CLI capability adapters without requiring a plugin.
 
-**38 skills, 415 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+**41 skills, 446 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
 
 ## Built-in engineering and judgment systems
 
@@ -15,7 +15,8 @@ A portable, reference-driven engineering workforce built on [Multiagent Workflow
 ```mermaid
 flowchart TD
     A[User requirements] --> B[MCA: contract and gates]
-    B --> C[Specialist implementation]
+    B --> P[Dependency-ordered plan and test-first checks]
+    P --> C[Specialist implementation]
     C --> D[Deterministic tests and AURA challenges]
     D --> E[JEA: atomic evidence-based review]
     E --> F{Required checks and review resolved?}
@@ -33,6 +34,18 @@ Example: a visually polished app with broken persistence fails its correctness/e
 
 The workflow includes JEA's rubric, schemas and script, so installing workflow alone retains judgment support.
 
+## Superpowers-inspired engineering discipline
+
+The original MCA/AURA/JEA integrity and judgment systems remain in place. The new process layer adds capability-aware session startup, design clarification, executable dependency-ordered planning, test-first feedback, bounded implementation and separate requirement/quality reviews. These practices complement the existing evidence gates rather than replacing them.
+
+| Skill | Purpose |
+|---|---|
+| [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Detect actual CLI capabilities, safely discover skills and choose execution mode. |
+| [delivery-planning](skills/delivery-planning/SKILL.md) | Cover requirements with executable slices and validate dependencies/write ownership. |
+| [test-first](skills/test-first/SKILL.md) | Reproduce defects and demonstrate meaningful pre/post-change checks. |
+
+Workflow includes the corresponding local playbooks, so a workflow-only install keeps the core behavior. See [CLI setup](docs/CLI_SETUP.md) for host-specific installation and activation, and [origins](docs/ORIGINS.md) for pinned Superpowers attribution. No Superpowers plugin, hooks or runtime code is installed. Native auto-activation and actual runtime delegation depend on the host.
+
 ## Install and update
 
 From the intended project directory, with Node.js installed:
@@ -41,19 +54,19 @@ From the intended project directory, with Node.js installed:
 npx skills add Unemployedzoxy/Expert-Skills
 ```
 
-Choose your skills and supported host when prompted. To install selected skills:
+Choose your skills and supported host when prompted. For explicit commands across 15 clients, see the [CLI setup and portability guide](docs/CLI_SETUP.md). To install selected skills:
 
 ```sh
 npx skills add Unemployedzoxy/Expert-Skills --skill workflow --skill mobile-game
 ```
 
-Check and update existing installs using `npx skills check` and `npx skills update`; inspect local modifications and verify installed files afterward. Refer to the [installer documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags. If the host lacks installation support, copy the complete skill directory to its documented location, including references and scripts. Project-local scope is recommended. Do not replace unrelated settings.
+Check and update existing installs using `npx skills check` and `npx skills update` after checking scope and changes; these can affect unrelated installed skills. Do not update unrelated skills or overwrite local modifications without authorization. Verify installed files and discovery afterward. Refer to the [installer documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags. If the host lacks installation support, copy the complete skill directory to its documented location, including references and scripts. Project-local scope is recommended. Do not replace unrelated settings.
 
 ## Start a complete project
 
 Example prompt:
 
-> Use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Load the full specialist guidance and version-appropriate reference libraries for consequential decisions. Create a task contract, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
+> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Load the full specialist guidance and version-appropriate reference libraries for consequential decisions. Create a task contract and dependency-ordered plan, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
 
 For UI/game work, inspect several references for distinct design/implementation principles, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
@@ -71,7 +84,10 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 | Skill | Domain | Source entries |
 |---|---|---:|
-| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | 6 |
+| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | 10 |
+| [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | 11 |
+| [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | 8 |
+| [test-first](skills/test-first/SKILL.md) | Reproduce defects, test behavior first, refactor and verify. | 8 |
 | [architecture](skills/architecture/SKILL.md) | Design software boundaries, interfaces, data ownership, migration and system architecture. | 9 |
 | [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | 14 |
 | [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | 16 |
@@ -112,6 +128,7 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 ## Documentation
 
+- [CLI setup and host capability guidance](docs/CLI_SETUP.md).
 - [Reference library](docs/REFERENCE_SOURCES.md): original UI components, motions, open-source apps and games; additional reference discovery by specialist.
 - [Workflow](skills/workflow/SKILL.md): complete delivery, smart delegation, MCA, AURA, JEA, evidence and project memory.
 - [Judgment](skills/judgment/SKILL.md): standalone rubric-based evaluator and local scoring utility.

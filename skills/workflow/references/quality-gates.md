@@ -46,3 +46,6 @@ Certificate validates against schema and ties to candidate digest. Required chec
 - Accepted with risk: authorized exception; not equivalent to verified.
 
 A risk exception records risk, impact, mitigation, approver and revisit date. It cannot be relabelled as pass.
+
+## Process evidence
+For substantial implementation, preserve the plan-to-requirement mapping and intended pre-change failure where practical. Distinguish a failure caused by the defect from a broken test harness. Review feature compliance before code quality; run final checks again after integration. Missing process evidence is not fabricated or silently labeled verified.

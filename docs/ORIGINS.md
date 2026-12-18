@@ -1,3 +1,7 @@
 # Origin and adaptation
 
 This repository derives workflow ideas, role guidance, reference catalog, schemas and templates from the maintainer's [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow/tree/7f7609aec26ce3e441c697d6a7ff71adf45d59fc). The source is LGPL-3.0-only. Role frontmatter was removed for portable instructions, project record paths adapted, and host-specific plugin/installer instructions excluded. Detailed source catalogs and implementation playbooks are additional work. The inherited source links and new discovery links must be checked at task time. Nothing here installs a marketplace plugin or grants capabilities.
+
+## Superpowers reference
+
+Inspired by [Superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195) by Jesse Vincent (MIT, copyright 2025 Jesse Vincent; [upstream license](https://github.com/obra/superpowers/blob/522986dabe61efd8bee711a6ffe30df679cf6195/LICENSE)). The inspected revision is `522986dabe61efd8bee711a6ffe30df679cf6195`. The planning, test-first, staged review and host adapter guidance here is newly written; no upstream plugin runtime, hooks, agent definitions or verbatim skill files are distributed. This repository retains its existing LGPL-3.0-only license. Preserve the applicable MIT notices if actual upstream code or substantial text is incorporated in future.

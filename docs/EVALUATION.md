@@ -16,3 +16,7 @@ Baseline vs skill runs must have comparable tooling. A test blocked by lack of e
 ## JEA evaluator benchmark
 
 Use the [judge calibration protocol](../skills/judgment/references/calibration.md) with independently labeled examples; compare baseline freeform judgments and JEA using hard-gate false-pass rates, agreement, abstention coverage and order consistency. The local script's tests verify decision logic, not real-world model judgment quality.
+
+## CLI portability and workflow evaluation
+
+Use a disposable project for each host/version; install workflow and bootstrap, record discovery paths, explicitly activate, load a bundled reference and execute a safe baseline check. Record whether actual delegation is exposed; test the sequential fallback either way. Test one intentionally failing behavior before implementation, then a passing regression and integrated build. Verify plan coverage, command output and exact final candidate; compare completion quality against baseline on the same tool/model budget. Include a context-limited run and report whether the model follows the next slice without repeating previous work. Record native activation, runtime tools and end-to-end task completion separately. Documentation review is not a runtime compatibility test.
