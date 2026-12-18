@@ -76,21 +76,116 @@ Seven independent media specialists cover film direction, AI shot generation, vi
 
 [Video production guide, upstream audit and usage](docs/VIDEO_PRODUCTION.md).
 
-## Install and update
+## Install and download
 
-From the intended project directory, with Node.js installed:
+**[Download ZIP](https://github.com/Unemployedzoxy/Expert-Skills/archive/refs/heads/main.zip)** · **[Browse all skills](skills/)** · **[CLI setup guide](docs/CLI_SETUP.md)**
+
+Use a supported Node.js version and run commands in your intended project folder. The installer can discover supported clients and let you select skills:
 
 ```sh
 npx skills add Unemployedzoxy/Expert-Skills
 ```
 
-Choose your skills and supported host when prompted. For explicit commands across 15 clients, see the [CLI setup and portability guide](docs/CLI_SETUP.md). To install selected skills:
+### Choose your CLI
 
+Choose one of these commands to target your actual CLI/editor and select the skills you want. Project-local installation is the default; prompts are intentionally retained so you can review changes.
+
+| CLI / agent | Installation command |
+|---|---|
+| OpenCode (V1/V2) | `npx skills add Unemployedzoxy/Expert-Skills --agent opencode` |
+| Claude Code | `npx skills add Unemployedzoxy/Expert-Skills --agent claude-code` |
+| Codex CLI | `npx skills add Unemployedzoxy/Expert-Skills --agent codex` |
+| Cursor | `npx skills add Unemployedzoxy/Expert-Skills --agent cursor` |
+| Gemini CLI | `npx skills add Unemployedzoxy/Expert-Skills --agent gemini-cli` |
+| GitHub Copilot | `npx skills add Unemployedzoxy/Expert-Skills --agent github-copilot` |
+| Antigravity CLI | `npx skills add Unemployedzoxy/Expert-Skills --agent antigravity-cli` |
+| Antigravity | `npx skills add Unemployedzoxy/Expert-Skills --agent antigravity` |
+| Qwen Code | `npx skills add Unemployedzoxy/Expert-Skills --agent qwen-code` |
+| Kimi Code CLI | `npx skills add Unemployedzoxy/Expert-Skills --agent kimi-code-cli` |
+| Grok Build | `npx skills add Unemployedzoxy/Expert-Skills --agent grok` |
+| Pi | `npx skills add Unemployedzoxy/Expert-Skills --agent pi` |
+| Hermes Agent | `npx skills add Unemployedzoxy/Expert-Skills --agent hermes-agent` |
+| Cline | `npx skills add Unemployedzoxy/Expert-Skills --agent cline` |
+| Roo Code | `npx skills add Unemployedzoxy/Expert-Skills --agent roo` |
+| Windsurf | `npx skills add Unemployedzoxy/Expert-Skills --agent windsurf` |
+| Droid | `npx skills add Unemployedzoxy/Expert-Skills --agent droid` |
+| Amp | `npx skills add Unemployedzoxy/Expert-Skills --agent amp` |
+| OpenHands | `npx skills add Unemployedzoxy/Expert-Skills --agent openhands` |
+| OpenClaw | `npx skills add Unemployedzoxy/Expert-Skills --agent openclaw` |
+| Kiro CLI | `npx skills add Unemployedzoxy/Expert-Skills --agent kiro-cli` |
+| Goose | `npx skills add Unemployedzoxy/Expert-Skills --agent goose` |
+| Mistral Vibe | `npx skills add Unemployedzoxy/Expert-Skills --agent mistral-vibe` |
+| Zed | `npx skills add Unemployedzoxy/Expert-Skills --agent zed` |
+| Universal / shared layout | `npx skills add Unemployedzoxy/Expert-Skills --agent universal` |
+
+These IDs are from the [upstream installer host list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md), not an assertion that every runtime or tool combination has been tested. For other supported agents refer to that list. For activation, native discovery and local model fallback see [CLI setup](docs/CLI_SETUP.md).
+
+### Choose installation size
+
+The following PowerShell/bash-compatible examples use OpenCode. Replace `opencode` with any ID from the table above.
+
+**Complete library — all 48 skills (one selected CLI):**
 ```sh
-npx skills add Unemployedzoxy/Expert-Skills --skill workflow --skill mobile-game
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill "*"
 ```
 
-Check and update existing installs using `npx skills check` and `npx skills update` after checking scope and changes; these can affect unrelated installed skills. Do not update unrelated skills or overwrite local modifications without authorization. Verify installed files and discovery afterward. Refer to the [installer documentation](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags. If the host lacks installation support, copy the complete skill directory to its documented location, including references and scripts. Project-local scope is recommended. Do not replace unrelated settings.
+**Lightweight / local-model setup:**
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill expert-bootstrap
+```
+
+**Software development core:**
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill expert-bootstrap --skill architecture --skill delivery-planning --skill test-first --skill code-review --skill qa --skill verification --skill judgment
+```
+
+**Game development:**
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill game-design --skill mobile-game --skill roblox --skill unity --skill godot --skill unreal --skill web-game --skill blender-3d --skill graphics-rendering
+```
+
+**Video production:**
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill video-production --skill film-direction --skill ai-video-generation --skill video-editing --skill motion-graphics --skill video-analysis --skill audio-captions
+```
+
+These are skill selections, not model variants or dependency installers. Choose only the specialists relevant to your task; model context is managed through selective loading rather than reading the complete catalog at once.
+
+### Global or multi-CLI install
+
+Install across projects for **one** supported CLI (example OpenCode):
+
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --global --agent opencode --skill "*"
+```
+
+Target two clients in the same project (example OpenCode and Codex):
+
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode codex --skill workflow --skill expert-bootstrap
+```
+
+Review existing same-name skills and installation locations before confirming, especially for a global installation. Do not use `--all` for a single CLI: that option targets all supported agents and skips confirmation.
+
+### Manual download / custom local harness
+
+- [Download the source ZIP](https://github.com/Unemployedzoxy/Expert-Skills/archive/refs/heads/main.zip), extract it and copy the complete selected skill directory (including references, scripts and assets) to your client's documented skills location.
+- Or clone with Git:
+  ```sh
+  git clone https://github.com/Unemployedzoxy/Expert-Skills.git
+  ```
+- If your CLI lacks a native skill loader, explicitly ask the model to read the chosen local `SKILL.md` and relevant linked resources. Do not assume a universal install directory or automatic startup hook.
+
+### Check and update
+
+For recent installer versions supporting `--source`, check and update only this repository's tracked project skills (review local edits and scope first):
+
+```sh
+npx skills check --source Unemployedzoxy/Expert-Skills
+npx skills update --project --source Unemployedzoxy/Expert-Skills
+```
+
+For global scope use `--global` with update, and for older installer releases inspect `npx skills update --help` before using a scoped command. If a scoped update is unsupported, reinstall only the selected Expert-Skills entries after reviewing existing files and authorizing replacements. Use the repo's actual recorded lock source if a source filter does not match. Avoid updating unrelated skills, overwriting locally customized skills or replacing provider/plugin/global settings. After installation/update, verify discovered skills and bundled references and restart/reload the client where required. See the [installer command reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags.
 
 ## Start a complete project
 

@@ -24,7 +24,7 @@ These project-scope examples use documented installer identifiers. Commands are 
 | Droid | `npx skills add Unemployedzoxy/Expert-Skills --agent droid` |
 | Amp | `npx skills add Unemployedzoxy/Expert-Skills --agent amp` |
 
-For compact install, append `--skill workflow --skill expert-bootstrap`. A full project can also install `delivery-planning`, `test-first` and specific specialists if desired. Workflow already contains the core planning, test-first, host map and judgment resources.
+For all 48 skills on one selected host, append `--skill "*"`. For compact install, append `--skill workflow --skill expert-bootstrap`. See the [README installation section](../README.md#install-and-download) for software, games, video, global, multi-client and manual-download options. A full project can also install `delivery-planning`, `test-first` and specific specialists if desired. Workflow already contains the core planning, test-first, host map and judgment resources.
 
 See the [maintained installer host table](https://github.com/vercel-labs/skills/blob/main/docs/agents.md) for exact project/global paths and additional clients. For unsupported clients (including custom local harnesses), copy the complete skill directory, including references/scripts, into the documented skill directory, or ask the model to read its SKILL.md explicitly. Do not guess a global directory. Avoid copying skill content into context all at once.
 
@@ -47,7 +47,7 @@ Optional persistent guidance: manually append the same short prompt to the exist
 
 ## Update safely
 
-Use `npx skills check` and `npx skills update` after reviewing the version-specific help, scope and local edits. These are installer-wide commands; do not run an update affecting unrelated skills without permission. If a scoped update is unsupported, reinstall the selected Expert-Skills entries from the reviewed repo/revision, with consent for replacements. Restart/reload when the host requires it. Confirm discovered name, path and bundled reference access.
+On installer versions supporting source filters, use `npx skills check --source Unemployedzoxy/Expert-Skills` and `npx skills update --project --source Unemployedzoxy/Expert-Skills` after reviewing scope and local edits. For global installations use `--global` on update. Confirm against the lock's actual source and installed help; older versions may not support scoped filters. Unfiltered commands can affect unrelated skills. If a scoped update is unsupported, reinstall the selected Expert-Skills entries from the reviewed repo/revision, with consent for replacements. Restart/reload when the host requires it. Confirm discovered name, path and bundled reference access.
 
 ## Runtime smoke test
 
