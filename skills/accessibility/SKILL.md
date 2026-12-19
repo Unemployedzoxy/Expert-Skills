@@ -15,6 +15,10 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Test with platform accessibility tools and manual keyboard/assistive workflow where available.
 5. Record issue, affected task, expected behavior, fix and evidence.
 
+## Usability-aware component review
+
+Audit actual reachable states and complete tasks, not just a single screenshot. Check visible labels, semantic roles, reading order, focus restoration, errors, keyboard and non-drag alternatives, large text, contrast and reduced motion. For selected registry components verify accessibility in the integrated app: a catalog claim or stock primitive is not proof. Do not remove essential instructions, choices or consent in the name of simplicity. For AI UI ensure action status, confirmation, cancellation, uncertainty and errors are perceivable. Document the criterion, observation, affected task, fix and actual retest; mark unsupported assistive checks unrun.
+
 ## Guardrails
 
 Automated scanners cannot certify full accessibility. Do not force motion or tiny gestures for essential actions.

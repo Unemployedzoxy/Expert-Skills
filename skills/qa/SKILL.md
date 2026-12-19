@@ -15,6 +15,10 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Run tests and record exact command, exit code and relevant log; distinguish skipped, blocked and not run.
 5. Report severity, reproducibility, expected/actual behavior and release blockers.
 
+## UI and UX regression
+
+For visible product changes freeze screen/route/state, viewport/device, meaningful input fixtures and actual acceptance criteria. Exercise happy/error/empty/loading states, rapid input, narrow layout, long labels, focus/keyboard, reduced motion, offline or permission failure if relevant. Compare actual screenshots or native renders only when available, and confirm real interactions separately. Record exact candidate, expected/observed behavior, issue severity and retest. Route to ui-audit for design critique, not as a substitute for functional tests.
+
 ## Guardrails
 
 A screenshot alone does not prove persistence or interaction. Never turn missing evidence into pass.

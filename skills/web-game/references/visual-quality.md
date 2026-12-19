@@ -14,3 +14,7 @@
 
 ## Evidence
 Return references and observed principles, design decisions, screen/viewport evidence or missing tools, interactions exercised, accessibility checks and performance observations. A screenshot is not proof of working functionality.
+
+## UI discovery and review gate
+
+For substantial interface work use a real task journey and compare contrasting accessible references; record observed principles, fit, rights and original adaptation. Search existing and official compatible primitives before third-party components; verify exact source and changes before use. Review composition at actual target sizes with loading, empty, error, focus and interruption states. Check semantic tokens, useful content, interaction, responsive behavior and motion fallback separately. Do not claim unseen gallery examples, user research, actual render or usability findings. Use the bundled reference catalog for task-specific source routing.

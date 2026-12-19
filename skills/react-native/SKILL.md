@@ -15,6 +15,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Implement keyboard, safe areas, touch targets, accessibility and platform differences.
 5. Run type/lint/test and supported native builds; exercise real device behavior where required.
 
+## Native architecture and reference selection
+
+Use installed Expo/React Native version, actual native dependencies and navigation setup. Separate route/screen composition, reusable primitives, domain logic and platform services without needless restructuring. Model auth/startup as resolving/authorized/unauthorized and avoid showing protected screens before resolution; enforce authorization at the service boundary. Keep remote cache, durable offline data and transient UI state separate; define queued writes, conflicts, retries and reconnection. Use secure platform storage for secrets, not public build variables or arbitrary persistent stores.
+
+Research Mobbin iOS patterns and compatible native components such as beUI Native only when relevant; interpret flow/pacing rather than copy exact interfaces. Keep system navigation, safe areas, keyboard, text scaling, accessibility and Android/iOS differences. Measure list and animation performance on representative devices; don't assume a particular virtualization library or memoization always helps. Verify gesture interruption, background/relaunch, offline recovery and real device builds. Use native alternatives to hover and drag-only interactions.
+
 ## Guardrails
 
 Do not use web-only APIs without checking support; native dependency changes may require a rebuild.

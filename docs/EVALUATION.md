@@ -23,3 +23,7 @@ Use a disposable project for each host/version; install workflow and bootstrap, 
 
 ## Media production evaluation
 Use an authorized original 20–60 second fixture, record baseline and skills run, tools/model versions and actual costs. Tasks: a local trim with caption remap, a repeatable motion graphic, a short original shot sequence with asset continuity, a timestamped visual/transcript summary. Record actual output decode, dimensions/fps/duration/audio, playback review of edit boundaries, factual and caption accuracy, JEA creative rubric and limitations. Test prompt-only fallback when no generator is available. A valid manifest or passing metadata check does not establish visual quality or a successful generation model run.
+
+## UX and design-system evaluation
+
+Use the same original screen brief and test constraints with and without the UX skills. Capture candidate renders at representative sizes, normal/loading/error/empty states, keyboard or native accessibility behavior, actual task completion, reduced motion and long-label behavior. Record component/library additions and license evidence. Evaluate visual hierarchy, consistency, original synthesis and interaction separately using frozen JEA criteria; fail mandatory MCA checks independently of style. Include a blocked-gallery or no-vision run to test honest fallback. A model-generated critique is not a usability test with humans.

@@ -9,3 +9,7 @@ Inspired by [Superpowers](https://github.com/obra/superpowers/tree/522986dabe61e
 ## Video production references
 
 The video suite is an original adaptation of production methods studied across eleven user-supplied repositories. Pinned links, GitHub-reported licenses and the scope of inspiration appear in [video production audit](VIDEO_PRODUCTION.md). Sources with unknown license metadata are reference-only. No third-party code/assets or model weights were imported, and no plugin/vendor integration was added.
+
+## UX and frontend references
+
+The expanded UI suite adapts engineering concepts from wshobson/agents and mattbx/shadcn-skills (MIT), and research/critique concepts from awesome-ux-skills (no top-level license identified). The new prose is original; no upstream skill files or third-party components/assets are distributed. See [UX frontend audit](UX_FRONTEND.md) for pinned source revisions, website references, access limitations and scope of adaptation. The repository license remains unchanged.

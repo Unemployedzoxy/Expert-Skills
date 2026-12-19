@@ -15,6 +15,16 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Use responsive layout, keyboard navigation, focus management, accessible labels and reduced-motion behavior.
 5. Run build, interaction tests and inspect rendered narrow and wide screens.
 
+## Frontend architecture and component workflow
+
+For React inspect the installed framework and router; keep transient state in its owning component, share only when necessary, use URL state for navigable filters, a server-data cache for remote data and durable storage for user preferences. Calculate derived values rather than duplicating them. For async edits handle cancellation, stale results, optimistic rollback and retry. Add a state library only for actual complexity; preserve an established stack.
+
+For Next.js App Router verify actual version and configuration. Prefer server-rendered data/markup where appropriate; isolate client interactivity, ensure serialized props cross boundaries safely, keep secrets on the server, verify mutation authorization and input validation. Define cache/invalidation according to installed version (not universal defaults); test per-user data isolation, streaming/loading, navigation and error boundaries. Do not migrate a functioning Pages Router project just to follow examples.
+
+Before custom UI, inspect project components and official primitives. When shadcn is present, inspect components.json, local modifications, selected base and version; use current registry documentation, preview actual additions and dependencies before installation. Search official/project registries first, then the targeted community sources listed below. Compose stock primitives; use semantic design tokens and relevant variants, avoid hardcoded theme drift. Audit spacing, focus, long labels, zoom, keyboard and state transitions after implementation. No automatic registry changes, new MCP server or dependency installs without authorization.
+
+For a substantial user-facing screen, compare an original flow and visual direction using Mobbin and component galleries where accessible; document observed principles, not copies of proprietary screens. Inspect actual narrow/wide rendering and a complete core interaction. Prefer clear content, functional inputs and restrained motion over decorative cards and effects. Use design-system and ui-audit if installed.
+
 ## Guardrails
 
 Do not replace existing design systems without need. Avoid inaccessible div buttons, excessive animation and cosmetic filler. Verify keyboard and mobile interaction.

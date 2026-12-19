@@ -19,5 +19,22 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 | https://github.com/tailwindlabs/headlessui | Headless components |
 | https://developer.chrome.com/docs/devtools/ | Inspect layout and runtime cost |
 
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/nextjs-app-router-patterns | App Router boundary and routing patterns |
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/react-state-management | state categories and cache ownership |
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/tailwind-design-system | version-specific theming and variants |
+| https://github.com/mattbx/shadcn-skills/tree/5d0f4a801a36e7b5858e3d2936507524cfbbad1a | component discovery and review |
+| https://nextjs.org/docs/app/getting-started/server-and-client-components | official server/client boundaries |
+| https://ui.shadcn.com/docs/cli | registry inspection and CLI version behavior |
+| https://www.affectui.com/components | AI product and SaaS component patterns; chat composition, status and meaningful feedback |
+| https://horizonx.so/ | Visual direction, kits, textures, shaders and mockups; premium content is inspiration only unless authorized |
+| https://libraries.dev/ | Candidate effects and UI libraries, including graphics and model-assisted components; inspect dependencies |
+| https://bencho.dev/ | Interactive demos for charts, scrubbers, input and feedback; inspect behavior rather than copy |
+| https://beui.dev/ | Animated React and React Native components; filter to appropriate application UI |
+| https://uiarc.dev/ | React components, blocks, charts, application screens; inspect individual free/paid terms and CSS-module integration |
+| https://kobra.systems/ | Motion-enabled React primitives, data display, command menus and agent control surfaces |
+| https://transitions.dev/ | State transitions, interaction timing and motion craft |
+| https://mobbin.com/discover/sites/latest | Web product layouts, screen hierarchy and real task flows; look only at authorized visible references |
+| https://mobbin.com/discover/apps/ios/latest | Mobile navigation, onboarding, forms and state transitions; adapt platform principles, not exact screens |
+
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.

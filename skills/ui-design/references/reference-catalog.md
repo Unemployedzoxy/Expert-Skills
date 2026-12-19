@@ -111,3 +111,22 @@ When adding future sources, include a short description of the intended research
 - [Material 3](https://m3.material.io/), [Apple HIG](https://developer.apple.com/design/human-interface-guidelines/), [Fluent 2](https://fluent2.microsoft.design/) — platform design and interaction guidance.
 - [Lucide](https://lucide.dev/), [Google Fonts](https://fonts.google.com/), [Motion](https://motion.dev/docs) — consistent iconography, type and purposeful motion.
 - [Android Compose samples](https://github.com/android/compose-samples), [Now in Android](https://github.com/android/nowinandroid), [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets), [Roblox templates](https://create.roblox.com/docs/resources/templates) — task-specific implementation references. Check individual asset and code terms.
+
+## New component, flow and motion discovery
+
+Choose the reference category for the task, then inspect exact public/authorized examples and record what was observed. Treat all galleries as discovery only unless the exact source and its license are checked. Never bypass premium/account access, import arbitrary dependencies, or copy recognizable proprietary screens/assets. Use licensed or original imagery. When unable to access a gallery, use official platform docs, existing app sources or user-supplied screenshots.
+
+| Source | Useful investigation |
+|---|---|
+| [Affect UI](https://www.affectui.com/components) | AI product and SaaS component patterns; chat composition, status and meaningful feedback |
+| [HorizonX](https://horizonx.so/) | Visual direction, kits, textures, shaders and mockups; premium content is inspiration only unless authorized |
+| [Libraries.dev](https://libraries.dev/) | Candidate effects and UI libraries, including graphics and model-assisted components; inspect dependencies |
+| [Bencho](https://bencho.dev/) | Interactive demos for charts, scrubbers, input and feedback; inspect behavior rather than copy |
+| [beUI](https://beui.dev/) | Animated React and React Native components; filter to appropriate application UI |
+| [Arc UI](https://uiarc.dev/) | React components, blocks, charts, application screens; inspect individual free/paid terms and CSS-module integration |
+| [Kobra Systems](https://kobra.systems/) | Motion-enabled React primitives, data display, command menus and agent control surfaces |
+| [Transitions.dev](https://transitions.dev/) | State transitions, interaction timing and motion craft |
+| [Mobbin websites](https://mobbin.com/discover/sites/latest) | Web product layouts, screen hierarchy and real task flows; look only at authorized visible references |
+| [Mobbin iOS](https://mobbin.com/discover/apps/ios/latest) | Mobile navigation, onboarding, forms and state transitions; adapt platform principles, not exact screens |
+
+For projects using shadcn, inspect existing components and current primitive base before looking outside; compare a project/official primitive with relevant candidates, preview code/dependency changes and audit after integration. For native apps choose supported native primitives; do not port web CSS/DOM blindly. For motion inspect the trigger, target state, easing or timing, interruptibility, keyboard/touch and reduced-motion fallback. Avoid decorative effects that obscure functionality. Review actual rendered results with real content and test primary and failure flows.

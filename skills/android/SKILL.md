@@ -15,6 +15,10 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Implement adaptive layouts, accessibility semantics, back navigation and system insets.
 5. Run appropriate Gradle unit/build checks, then emulator/device tests for rotation, process death and target API.
 
+## Native UX delivery
+
+Study relevant real user flows from Mobbin iOS or authorized platform examples, then adapt the underlying task and hierarchy into an original interface. Use Compose/Material or the existing native design system; account for edge-to-edge, predictive/back behavior where supported, density and font scaling. Do not assume a React registry component is portable to native. Map primary task, navigation, loading, error, offline, denied permissions and recovery. Review actual screens for safe areas, long labels, text scaling, accessible hit areas and keyboard behavior; handle lifecycle transitions without losing user state. Test core flow on representative device/emulator, including interruption and reopen. If no device is available, record verification limits. Use ux-research, design-system and ui-audit as appropriate.
+
 ## Guardrails
 
 Avoid blocking the main thread and retaining Activity references. Use WorkManager only for suitable deferrable work; verify API behavior against target SDK.

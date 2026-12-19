@@ -21,5 +21,18 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 | https://lucide.dev/ | Icon system |
 | https://21st.dev/ | UI composition inspiration |
 
+| https://github.com/tommyjepsen/awesome-ux-skills/tree/4e5d0925e1a0d34894734611b225205aa10e5a2f | research, design critique and AI UX methods |
+| https://github.com/mattbx/shadcn-skills/tree/5d0f4a801a36e7b5858e3d2936507524cfbbad1a | component discovery/review |
+| https://www.affectui.com/components | AI product and SaaS component patterns; chat composition, status and meaningful feedback |
+| https://horizonx.so/ | Visual direction, kits, textures, shaders and mockups; premium content is inspiration only unless authorized |
+| https://libraries.dev/ | Candidate effects and UI libraries, including graphics and model-assisted components; inspect dependencies |
+| https://bencho.dev/ | Interactive demos for charts, scrubbers, input and feedback; inspect behavior rather than copy |
+| https://beui.dev/ | Animated React and React Native components; filter to appropriate application UI |
+| https://uiarc.dev/ | React components, blocks, charts, application screens; inspect individual free/paid terms and CSS-module integration |
+| https://kobra.systems/ | Motion-enabled React primitives, data display, command menus and agent control surfaces |
+| https://transitions.dev/ | State transitions, interaction timing and motion craft |
+| https://mobbin.com/discover/sites/latest | Web product layouts, screen hierarchy and real task flows; look only at authorized visible references |
+| https://mobbin.com/discover/apps/ios/latest | Mobile navigation, onboarding, forms and state transitions; adapt platform principles, not exact screens |
+
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.

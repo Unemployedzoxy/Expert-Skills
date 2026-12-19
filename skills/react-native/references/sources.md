@@ -15,5 +15,10 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 | https://callstack.github.io/react-native-testing-library/ | Interaction tests |
 | https://wix.github.io/Detox/ | End-to-end tests |
 
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/react-native-architecture | native architecture and offline patterns |
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/react-state-management | client/server state ownership |
+| https://mobbin.com/discover/apps/ios/latest | native flow observation |
+| https://beui.dev/ | candidate native animation/component references; verify compatibility |
+
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.

@@ -15,6 +15,10 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Implement accessibility labels, Dynamic Type, safe areas and system appearance.
 5. Build with Xcode when available; test simulator/device and report unavailable signing capabilities.
 
+## Native UX delivery
+
+Study relevant real user flows from Mobbin iOS or authorized platform examples, then adapt the underlying task and hierarchy into an original interface. Use the existing SwiftUI/UIKit patterns; adapt Apple conventions, Dynamic Type, safe areas and native navigation. Do not assume a React registry component is portable to native. Map primary task, navigation, loading, error, offline, denied permissions and recovery. Review actual screens for safe areas, long labels, text scaling, accessible hit areas and keyboard behavior; handle lifecycle transitions without losing user state. Test core flow on representative device/emulator, including interruption and reopen. If no device is available, record verification limits. Use ux-research, design-system and ui-audit as appropriate.
+
 ## Guardrails
 
 Do not assume simulator proves camera, notifications or background behavior on hardware.

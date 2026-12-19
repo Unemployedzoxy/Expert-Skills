@@ -1,0 +1,49 @@
+# UX, frontend and component research suite
+
+Three standalone specialists add research, design system/component discovery and evidence-based audit. The main workflow, frontend, UI design, mobile, native platform, accessibility, QA and research entrypoints directly carry adapted procedures. The UI catalogs bundled with all visual specialists include the new reference families.
+
+## Upstream methods and provenance
+
+| Source | License metadata | Adapted methods |
+|---|---|---|
+| [wshobson/agents](https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills) | MIT | Version-aware App Router, state ownership, design system and native architecture patterns. |
+| [mattbx/shadcn-skills](https://github.com/mattbx/shadcn-skills/tree/5d0f4a801a36e7b5858e3d2936507524cfbbad1a) | MIT | Discover existing primitives before building; compare registry fit and audit token/composition drift after implementation. |
+| [tommyjepsen/awesome-ux-skills](https://github.com/tommyjepsen/awesome-ux-skills/tree/4e5d0925e1a0d34894734611b225205aa10e5a2f) | No top-level license identified | Research method selection, journey mapping, measured design review, usability critique and responsible AI interaction patterns. Reference only; original procedures, no upstream files copied. |
+
+## Public discovery sources
+
+| Source | Useful investigation |
+|---|---|
+| [Affect UI](https://www.affectui.com/components) | AI product and SaaS component patterns; chat composition, status and meaningful feedback |
+| [HorizonX](https://horizonx.so/) | Visual direction, kits, textures, shaders and mockups; premium content is inspiration only unless authorized |
+| [Libraries.dev](https://libraries.dev/) | Candidate effects and UI libraries, including graphics and model-assisted components; inspect dependencies |
+| [Bencho](https://bencho.dev/) | Interactive demos for charts, scrubbers, input and feedback; inspect behavior rather than copy |
+| [beUI](https://beui.dev/) | Animated React and React Native components; filter to appropriate application UI |
+| [Arc UI](https://uiarc.dev/) | React components, blocks, charts, application screens; inspect individual free/paid terms and CSS-module integration |
+| [Kobra Systems](https://kobra.systems/) | Motion-enabled React primitives, data display, command menus and agent control surfaces |
+| [Transitions.dev](https://transitions.dev/) | State transitions, interaction timing and motion craft |
+| [Mobbin websites](https://mobbin.com/discover/sites/latest) | Web product layouts, screen hierarchy and real task flows; look only at authorized visible references |
+| [Mobbin iOS](https://mobbin.com/discover/apps/ios/latest) | Mobile navigation, onboarding, forms and state transitions; adapt platform principles, not exact screens |
+
+Public pages are not blanket reuse permission. Some offer both free and premium content; use only explicitly licensed/authorized items, and inspect actual source before any integration. Gallery observations are not implementation, accessibility, user-research or performance evidence. Mobbin discovery links were reachable as page shells on 2026-12-19; actual gallery entries were not inspected. Use accessible alternatives or supplied references when unavailable. Do not bypass paywalls, sign-in requirements or usage restrictions.
+
+## Integrate with workflow
+
+1. Define task, device, states and acceptance criteria; gather evidence or label assumptions.
+2. Inspect user journeys, relevant platform conventions and implementation patterns. Record observed principles and make an original composition.
+3. Select a component solution by functionality, rights, accessibility, dependencies and fit. Search project/official primitives first.
+4. Build one real flow with semantic tokens, meaningful motion, state ownership and recovery. Test at actual target sizes and inspect rendered states.
+5. Apply MCA functional/visual requirements, AURA interaction challenges and JEA evidence-backed craft assessment; record missing tests. Do not claim measured quality without actual renders or user testing.
+
+## Install
+
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --skill workflow --skill frontend --skill ui-design --skill ux-research --skill design-system --skill ui-audit --skill accessibility
+```
+
+For mobile select the appropriate native specialist. The reference list does not automatically install components or connect services.
+
+- [UX research](../skills/ux-research/SKILL.md)
+- [Design system](../skills/design-system/SKILL.md)
+- [UI audit](../skills/ui-audit/SKILL.md)
+- [Workflow](../skills/workflow/SKILL.md)

@@ -1,0 +1,21 @@
+# Source discovery
+
+Inspect the exact version, permissions, licenses and compatibility. Gallery examples are observations, not verified reusable code.
+
+| Source | Use |
+|---|---|
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills/tailwind-design-system | versioned theming, tokens and reusable variants |
+| https://github.com/mattbx/shadcn-skills/tree/5d0f4a801a36e7b5858e3d2936507524cfbbad1a | discovery-before-build and review-after-build |
+| https://ui.shadcn.com/docs/cli | CLI version-specific discovery and preview |
+| https://ui.shadcn.com/docs/registry | registry structure and permissions |
+| https://tailwindcss.com/docs/theme | Tailwind theme documentation |
+| https://base-ui.com/ | Base UI behavior |
+| https://www.radix-ui.com/primitives | Radix primitives |
+| https://www.affectui.com/components | AI product and SaaS component patterns; chat composition, status and meaningful feedback |
+| https://horizonx.so/ | Visual direction, kits, textures, shaders and mockups; premium content is inspiration only unless authorized |
+| https://libraries.dev/ | Candidate effects and UI libraries, including graphics and model-assisted components; inspect dependencies |
+| https://bencho.dev/ | Interactive demos for charts, scrubbers, input and feedback; inspect behavior rather than copy |
+| https://beui.dev/ | Animated React and React Native components; filter to appropriate application UI |
+| https://uiarc.dev/ | React components, blocks, charts, application screens; inspect individual free/paid terms and CSS-module integration |
+| https://kobra.systems/ | Motion-enabled React primitives, data display, command menus and agent control surfaces |
+| https://transitions.dev/ | State transitions, interaction timing and motion craft |

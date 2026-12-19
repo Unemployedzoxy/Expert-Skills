@@ -168,3 +168,20 @@ See [video suite and upstream audit](VIDEO_PRODUCTION.md). Domain libraries:
 - [motion-graphics](../skills/motion-graphics/references/sources.md)
 - [video-analysis](../skills/video-analysis/references/sources.md)
 - [audio-captions](../skills/audio-captions/references/sources.md)
+
+## Expanded frontend and UX discovery
+
+See [UX frontend guide and audit](UX_FRONTEND.md) for framework, registry, journey and motion references. Use each source for a defined design question; inspect exact current items rather than claiming availability from the gallery index.
+
+| Source | Useful investigation |
+|---|---|
+| [Affect UI](https://www.affectui.com/components) | AI product and SaaS component patterns; chat composition, status and meaningful feedback |
+| [HorizonX](https://horizonx.so/) | Visual direction, kits, textures, shaders and mockups; premium content is inspiration only unless authorized |
+| [Libraries.dev](https://libraries.dev/) | Candidate effects and UI libraries, including graphics and model-assisted components; inspect dependencies |
+| [Bencho](https://bencho.dev/) | Interactive demos for charts, scrubbers, input and feedback; inspect behavior rather than copy |
+| [beUI](https://beui.dev/) | Animated React and React Native components; filter to appropriate application UI |
+| [Arc UI](https://uiarc.dev/) | React components, blocks, charts, application screens; inspect individual free/paid terms and CSS-module integration |
+| [Kobra Systems](https://kobra.systems/) | Motion-enabled React primitives, data display, command menus and agent control surfaces |
+| [Transitions.dev](https://transitions.dev/) | State transitions, interaction timing and motion craft |
+| [Mobbin websites](https://mobbin.com/discover/sites/latest) | Web product layouts, screen hierarchy and real task flows; look only at authorized visible references |
+| [Mobbin iOS](https://mobbin.com/discover/apps/ios/latest) | Mobile navigation, onboarding, forms and state transitions; adapt platform principles, not exact screens |

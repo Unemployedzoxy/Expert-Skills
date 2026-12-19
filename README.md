@@ -2,7 +2,7 @@
 
 A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills. It adds Superpowers-inspired staged delivery, test-first engineering and CLI capability adapters without requiring a plugin.
 
-**48 skills, 512 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+**51 skills, 592 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
 
 ## What Expert Skills does
 
@@ -12,6 +12,7 @@ Expert Skills is a portable library of engineering and creative production playb
 |---|---|
 | Complete software projects | Architecture, frontend, backend, native/mobile, embedded, AI/ML, systems, data, DevOps and security. |
 | Original games and visuals | Roblox, Unity, Godot, Unreal, mobile/web games, game design, Blender and rendering. |
+| UX and design engineering | Research-driven journeys, component and design-system discovery, original visual directions, motion and actual interface audits. |
 | Video and creative production | Film direction, shot/asset continuity, AI video generation, local FFmpeg editing, Remotion motion graphics, visual analysis and audio/captions. |
 | Execution discipline | Superpowers-inspired planning and test-first execution, real tool discovery, specialist routing and sequential fallback. |
 | Verification and judgment | MCA contracts, AURA challenges, JEA evidence-based review, and local verification/plan/media utilities. |
@@ -20,7 +21,7 @@ For a large project start with `workflow`; select relevant specialists for each 
 
 ## Disclaimer and licensing
 
-- **Original adaptation and attribution:** Expert Skills studies and adapts publicly available methods and workflows from upstream projects, including Superpowers and all eleven video references. Their ideas are expressed as original procedures directly within the core skill files, with pinned links and attribution in the documentation. This project is not an official fork, endorsement or integration of those tools. No upstream code, assets, model weights or plugins are bundled unless separately identified with applicable license notices.
+- **Original adaptation and attribution:** Expert Skills studies and adapts publicly available methods and workflows from upstream projects, including Superpowers, the frontend and UX repositories, and all eleven video references. Their ideas are expressed as original procedures directly within the core skill files, with pinned links and attribution in the documentation. This project is not an official fork, endorsement or integration of those tools. No upstream code, assets, model weights or plugins are bundled unless separately identified with applicable license notices.
 - **Licenses:** Expert Skills is LGPL-3.0-only (see [LICENSE](LICENSE)). Referenced projects, assets, model weights, fonts and services have their own conditions. A public repository or permissive license is not blanket permission to reuse every asset. Where a license could not be identified, the project is reference-only; users must verify applicable rights before reuse.
 - **Capabilities:** The host CLI and chosen model determine available tools, context, vision, delegation and actual generation capability. AI-generated video requires an available compatible generator; FFmpeg, Remotion, Blender and speech models require their own installed dependencies. Skills never imply automatic paid access, cloud calls or permission to upload or publish content.
 - **Reliability:** Structural checks and local utilities do not prove universal correctness, creative quality, runtime compatibility or one-shot success. Inspect artifacts, run actual tests, validate evidence against the final candidate, and review results before release. See [evaluation protocol](docs/EVALUATION.md) for model/host benchmarking.
@@ -69,6 +70,12 @@ The original MCA/AURA/JEA integrity and judgment systems remain in place. The ne
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects and demonstrate meaningful pre/post-change checks. |
 
 Workflow includes the corresponding local playbooks, so a workflow-only install keeps the core behavior. See [CLI setup](docs/CLI_SETUP.md) for host-specific installation and activation, and [origins](docs/ORIGINS.md) for pinned Superpowers attribution. No Superpowers plugin, hooks or runtime code is installed. Native auto-activation and actual runtime delegation depend on the host.
+
+## Frontend and UX suite
+
+Three dedicated skills (`ux-research`, `design-system`, `ui-audit`) complement the upgraded frontend, ui-design and native platform skills. The core instructions now cover real user journeys, React/Next.js state and rendering boundaries, safe shadcn/registry discovery, semantic tokens, accessible motion, actual component review and evidence-based UI assessment. Mobbin, Affect UI, HorizonX, Libraries.dev, Bencho, beUI, Arc UI, Kobra Systems and Transitions.dev are discovery references, not automatic dependencies or permission to copy premium content.
+
+[UX frontend guide and source audit](docs/UX_FRONTEND.md).
 
 ## Video production suite
 
@@ -124,7 +131,7 @@ These IDs are from the [upstream installer host list](https://github.com/vercel-
 
 The following PowerShell/bash-compatible examples use OpenCode. Replace `opencode` with any ID from the table above.
 
-**Complete library — all 48 skills (one selected CLI):**
+**Complete library — all 51 skills (one selected CLI):**
 ```sh
 npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill "*"
 ```
@@ -137,6 +144,11 @@ npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --
 **Software development core:**
 ```sh
 npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill expert-bootstrap --skill architecture --skill delivery-planning --skill test-first --skill code-review --skill qa --skill verification --skill judgment
+```
+
+**Frontend and UX:**
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill frontend --skill ui-design --skill ux-research --skill design-system --skill ui-audit --skill accessibility
 ```
 
 **Game development:**
@@ -209,20 +221,20 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 | Skill | Domain | Source entries |
 |---|---|---:|
-| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | 10 |
+| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | 15 |
 | [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | 11 |
 | [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | 8 |
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects, test behavior first, refactor and verify. | 8 |
 | [architecture](skills/architecture/SKILL.md) | Design software boundaries, interfaces, data ownership, migration and system architecture. | 9 |
-| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | 14 |
-| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | 16 |
+| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | 30 |
+| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | 28 |
 | [backend](skills/backend/SKILL.md) | Implement APIs, server-side logic, authentication, data consistency and resilient services. | 13 |
 | [database](skills/database/SKILL.md) | Design schemas, queries, indexes, migrations, backups and persistence. | 12 |
-| [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | 12 |
-| [android](skills/android/SKILL.md) | Build native Android Kotlin/Java, Compose, Gradle, lifecycle and platform integrations. | 12 |
-| [ios](skills/ios/SKILL.md) | Build Swift and SwiftUI iOS apps, lifecycle, persistence and platform UI. | 10 |
-| [flutter](skills/flutter/SKILL.md) | Build Flutter and Dart apps with responsive widgets, state and platform integration. | 10 |
-| [react-native](skills/react-native/SKILL.md) | Build React Native or Expo apps, navigation, native modules and device UI. | 10 |
+| [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | 14 |
+| [android](skills/android/SKILL.md) | Build native Android Kotlin/Java, Compose, Gradle, lifecycle and platform integrations. | 14 |
+| [ios](skills/ios/SKILL.md) | Build Swift and SwiftUI iOS apps, lifecycle, persistence and platform UI. | 12 |
+| [flutter](skills/flutter/SKILL.md) | Build Flutter and Dart apps with responsive widgets, state and platform integration. | 12 |
+| [react-native](skills/react-native/SKILL.md) | Build React Native or Expo apps, navigation, native modules and device UI. | 14 |
 | [game-design](skills/game-design/SKILL.md) | Design original 2D/3D games, core loops, mechanics, levels and player progression. | 9 |
 | [mobile-game](skills/mobile-game/SKILL.md) | Develop original Android or iOS casual games, touch controls, scalable puzzles and saved progression. | 13 |
 | [roblox](skills/roblox/SKILL.md) | Build original Roblox experiences using Luau, Studio, server/client replication, UI and persistence. | 13 |
@@ -242,11 +254,11 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [security](skills/security/SKILL.md) | Perform authorized defensive code review, threat modeling, privacy and secure implementation. | 11 |
 | [verification](skills/verification/SKILL.md) | Specify verifiable task contracts, invariants, preconditions, postconditions and evidence. | 9 |
 | [adversarial-testing](skills/adversarial-testing/SKILL.md) | Challenge software correctness with property tests, fuzzing, mutation and state-machine tests in isolated fixtures. | 10 |
-| [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | 11 |
+| [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | 13 |
 | [debugging](skills/debugging/SKILL.md) | Diagnose build failures, runtime bugs, broken tests and unexpected behavior systematically. | 9 |
 | [performance](skills/performance/SKILL.md) | Profile and optimize CPU, GPU, memory, latency, startup and resource use. | 10 |
 | [embedded](skills/embedded/SKILL.md) | Develop embedded firmware and safe low-voltage microcontroller prototypes with sensors and testability. | 11 |
-| [accessibility](skills/accessibility/SKILL.md) | Audit and implement accessible web, mobile and game interfaces for diverse users. | 11 |
+| [accessibility](skills/accessibility/SKILL.md) | Audit and implement accessible web, mobile and game interfaces for diverse users. | 13 |
 | [data-engineering](skills/data-engineering/SKILL.md) | Build reliable data pipelines, parsing, validation, ETL and reproducible datasets. | 12 |
 | [judgment](skills/judgment/SKILL.md) | Judge candidates and alternatives with atomic rubrics, evidence, bias checks and deterministic routing. | 8 |
 | [technical-writing](skills/technical-writing/SKILL.md) | Write useful README files, API guides, architecture records and troubleshooting documentation. | 8 |
@@ -257,9 +269,13 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [motion-graphics](skills/motion-graphics/SKILL.md) | Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably. | 10 |
 | [video-analysis](skills/video-analysis/SKILL.md) | Inspect authorized video recordings with real timestamped visual evidence, frame sampling, scene detection and transcripts; summarize content, compare takes and verify render quality. | 7 |
 | [audio-captions](skills/audio-captions/SKILL.md) | Transcribe authorized audio/video, align word and phrase captions, edit voice/music levels, produce SRT/VTT subtitles and synchronized accessibility-ready audio deliverables. | 10 |
+| [ux-research](skills/ux-research/SKILL.md) | Investigate UX problems, compare real web/mobile flows, select research methods and derive evidence-backed original product directions, journeys and usability tests. | 7 |
+| [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | 15 |
+| [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | 9 |
 
 ## Documentation
 
+- [UX frontend suite](docs/UX_FRONTEND.md): component, research and motion methods; upstream audit.
 - [Video production suite](docs/VIDEO_PRODUCTION.md): pipeline, installation and eleven source revisions.
 - [CLI setup and host capability guidance](docs/CLI_SETUP.md).
 - [Reference library](docs/REFERENCE_SOURCES.md): original UI components, motions, open-source apps and games; additional reference discovery by specialist.

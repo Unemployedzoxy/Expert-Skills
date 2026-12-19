@@ -16,5 +16,11 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 | https://github.com/vercel-labs/skills/blob/main/docs/agents.md | current installer host IDs and paths |
 | https://martinfowler.com/bliki/TestDrivenDevelopment.html | test-driven implementation |
 
+| https://github.com/wshobson/agents/tree/ec7a90c03fcb6a453bf79e14de611b23d04c1c53/plugins/frontend-mobile-development/skills | frontend and native framework patterns |
+| https://github.com/mattbx/shadcn-skills/tree/5d0f4a801a36e7b5858e3d2936507524cfbbad1a | component research and review |
+| https://github.com/tommyjepsen/awesome-ux-skills/tree/4e5d0925e1a0d34894734611b225205aa10e5a2f | UX methods and critique |
+| https://mobbin.com/discover/sites/latest | web flow study |
+| https://mobbin.com/discover/apps/ios/latest | native flow study |
+
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.

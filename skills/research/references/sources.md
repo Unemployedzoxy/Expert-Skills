@@ -16,5 +16,8 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 | https://github.com/topics | Repository discovery |
 | https://osv.dev/ | Dependency advisory research |
 
+| https://github.com/tommyjepsen/awesome-ux-skills/tree/4e5d0925e1a0d34894734611b225205aa10e5a2f | journey research and evaluation |
+| https://mobbin.com/discover/apps/ios/latest | authorized mobile pattern observation |
+
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.

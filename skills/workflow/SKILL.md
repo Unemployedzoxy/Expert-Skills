@@ -20,6 +20,18 @@ Read [host capability map](references/cli-platforms.md) when starting on a new h
 6. Bind verification to exact candidate, map evidence to requirements, report gaps and update project records. Continue until all authorized work is done or an exact blocker remains.
 
 
+## Frontend, UX and mobile design delivery
+
+For UI work, route to ui-design, frontend or the actual native specialist; use ux-research, design-system and ui-audit when useful, or execute this procedure directly. For important screens do not immediately scaffold a generic template.
+
+1. Define a real task, platform, target sizes, user states and acceptance criteria. Research a product flow (Mobbin sites/iOS), an applicable platform pattern, and suitable component/motion examples when available. Record observed principles and original adaptations; gallery access, screenshots and source availability are not guaranteed.
+2. Inspect the existing framework and component inventory. Search project/official registries before community options; select for semantic behavior, accessibility, original visual fit, license, dependencies and actual platform. Review a registry item and its changes before integrating; never overwrite customized components or bypass paid access.
+3. Set semantic color/typography/spacing tokens, appropriate control density, reusable variants and state ownership. For Next.js check actual server/client boundaries and cache semantics; for native apps preserve supported navigation, local state, permissions and lifecycle. Use real data and useful controls, not decorative text or fake states.
+4. Build a functional vertical slice with loading/empty/error/recovery and keyboard/touch behavior. Use original design and targeted motion, test narrow/wide or representative devices, respect reduced motion and low-resource constraints.
+5. MCA: specify tasks, states, visual/accessibility/functional gates. AURA: challenge slow network, repeated input, long labels, narrow/large text, denied permissions and interruption. JEA: assess hierarchy, clarity, consistency, craft and task fit against actual render/evidence; no visual score overrides a blocking defect. Fix and rerun. If visual tools are missing, disclose unevaluated screens.
+
+Read [UX and component workflow](references/ux-component-workflow.md) for reference routing and review examples; source and implementation playbooks remain optional for small tasks.
+
 ## Video and media projects
 
 Read [video production](references/video-production.md) for filmmaking, generated shots, media edits and programmatic video. Route to video-production, film-direction, ai-video-generation, video-editing, motion-graphics, video-analysis and audio-captions as needed. If not installed, the following procedure and bundled playbook are enough to start with actual host tools:
