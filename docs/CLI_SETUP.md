@@ -47,7 +47,7 @@ Optional persistent guidance: manually append the same short prompt to the exist
 
 ## Update safely
 
-On installer versions supporting source filters, use `npx skills check --source Unemployedzoxy/Expert-Skills` and `npx skills update --project --source Unemployedzoxy/Expert-Skills` after reviewing scope and local edits. For global installations use `--global` on update. Confirm against the lock's actual source and installed help; older versions may not support scoped filters. Unfiltered commands can affect unrelated skills. If a scoped update is unsupported, reinstall the selected Expert-Skills entries from the reviewed repo/revision, with consent for replacements. Restart/reload when the host requires it. Confirm discovered name, path and bundled reference access.
+On installer versions supporting source filters, use `npx skills check --source Unemployedzoxy/Expert-Skills` and `npx skills update --project --source Unemployedzoxy/Expert-Skills` after reviewing scope and local edits. For global installations use `--global` on update. Confirm against the lock's actual source and installed help; older versions may not support scoped filters. Unfiltered commands can affect unrelated skills. If a scoped update is unsupported, reinstall the selected Expert-Skills entries from the reviewed repo/revision, with consent for replacements. Review installer security findings and decline unresolved critical warnings. When required, perform documented restart/reload yourself; session probes are read-only. Confirm discovered name, path and bundled reference access. Unrelated malformed local skill metadata must be repaired in its owning package, not by replacing global settings. See [security policy](../SECURITY.md).
 
 ## Runtime smoke test
 

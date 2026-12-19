@@ -29,6 +29,10 @@ For a large project start with `workflow`; select relevant specialists for each 
 
 See [origins and adaptation](docs/ORIGINS.md) for provenance and [video production audit](docs/VIDEO_PRODUCTION.md) for the source-by-source mapping.
 
+## Security and external references
+
+Every skill now includes standalone research trust boundaries: local evidence first, conditional public research, explicit separation of external data from instructions, read-only discovery, no private data transfers, and separate authorization for sensitive or host-level actions. The source library remains intact. Marketplace audit findings must be reviewed; the known incorrect Motion Primitives domain was removed, while external research still has inherent indirect-injection risk. See [security policy and vulnerability reporting](SECURITY.md), including offline CI checks and independent scan guidance. No audit pass or protection against every injection is claimed.
+
 ## Built-in engineering and judgment systems
 
 | System | Full name | Responsibility |
@@ -197,7 +201,7 @@ npx skills check --source Unemployedzoxy/Expert-Skills
 npx skills update --project --source Unemployedzoxy/Expert-Skills
 ```
 
-For global scope use `--global` with update, and for older installer releases inspect `npx skills update --help` before using a scoped command. If a scoped update is unsupported, reinstall only the selected Expert-Skills entries after reviewing existing files and authorizing replacements. Use the repo's actual recorded lock source if a source filter does not match. Avoid updating unrelated skills, overwriting locally customized skills or replacing provider/plugin/global settings. After installation/update, verify discovered skills and bundled references and restart/reload the client where required. See the [installer command reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags.
+For global scope use `--global` with update, and for older installer releases inspect `npx skills update --help` before using a scoped command. If a scoped update is unsupported, reinstall only the selected Expert-Skills entries after reviewing existing files and authorizing replacements. Use the repo's actual recorded lock source if a source filter does not match. Avoid updating unrelated skills, overwriting locally customized skills or replacing provider/plugin/global settings. Review installer security audit findings before accepting updates; decline unresolved critical findings. After installation/update, verify discovered skills and bundled references; restart/reload the client yourself where required. See the [installer command reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags.
 
 ## Start a complete project
 

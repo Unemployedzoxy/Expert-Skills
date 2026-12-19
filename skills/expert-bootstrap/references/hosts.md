@@ -35,6 +35,6 @@ The OpenCode/Codex/Claude/Gemini/Antigravity/Pi/Hermes/Muse mappings are informe
 2. Load workflow or expert-bootstrap. Ask it to name its first mandatory step, the actual files loaded and the available delegation/verification capabilities.
 3. Ask it to read one local reference from the loaded directory. For a smoke test, use a disposable project and a non-destructive read-only task.
 4. Record version, scope, skill path, whether local resources resolve, actual tool results and limitations. A response that merely repeats a skill name is not proof of loading.
-5. If installed but invisible, restart/reload using documented host procedure, check project versus global scope and duplicate names. Do not overwrite a pre-existing same-name skill or change unrelated provider configuration. Explicitly read the intended file if native discovery is unavailable.
+5. If installed but invisible, report the discovered project/global paths and name collisions. Explicitly read the intended local file if native discovery is unavailable. If a host restart or installation is necessary, explain the documented procedure for the user to perform; the read-only probe never applies changes, installs software, restarts processes, edits configuration or alters services.
 
 For exact installation flags and current paths consult the installer and native docs; compatibility must be checked with the installed CLI version.
