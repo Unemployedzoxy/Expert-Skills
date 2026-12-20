@@ -12,8 +12,8 @@
 <p align="center">
   <a href="https://github.com/Unemployedzoxy/Expert-Skills/actions/workflows/skill-security.yml"><img alt="Security checks" src="https://github.com/Unemployedzoxy/Expert-Skills/actions/workflows/skill-security.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: LGPL-3.0-only" src="https://img.shields.io/badge/license-LGPL--3.0--only-7c8cff?style=flat-square"></a>
-  <img alt="51 skills" src="https://img.shields.io/badge/skills-51-18b6a4?style=flat-square">
-  <img alt="590+ source entries" src="https://img.shields.io/badge/source%20entries-590%2B-f3a952?style=flat-square">
+  <img alt="52 skills" src="https://img.shields.io/badge/skills-52-18b6a4?style=flat-square">
+  <img alt="690+ source entries" src="https://img.shields.io/badge/source%20entries-690%2B-f3a952?style=flat-square">
 </p>
 
 <p align="center">
@@ -27,7 +27,7 @@
 
 > **Research before scaffolding. Port mechanisms instead of tracing appearances. Treat evidence as a deliverable.**
 
-| **51** portable skills | **590+** source entries | **25** installer targets listed | **3** assurance systems |
+| **52** portable skills | **690+** source entries | **25** installer targets listed | **3** assurance systems |
 |:---:|:---:|:---:|:---:|
 | Engineering, design, games and media | Pinned, routed and rights-aware | Project, global and multi-client options | MCA · AURA · JEA |
 
@@ -50,6 +50,7 @@ Expert Skills is a portable library of engineering and creative production playb
 | Complete software projects | Architecture, frontend, backend, native/mobile, embedded, AI/ML, systems, data, DevOps and security. |
 | Original games and visuals | Roblox, Unity, Godot, Unreal, mobile/web games, game design, Blender and rendering. |
 | UX and design engineering | Research-driven journeys, component and design-system discovery, original visual directions, motion and actual interface audits. |
+| Image generation and editing | Provider-neutral text-to-image, inpainting, outpainting, structural/identity control, fine-tuning plans, restoration, evaluation and provenance with 100+ routed references. |
 | Video and creative production | Film direction, shot/asset continuity, AI video generation, local FFmpeg editing, Remotion motion graphics, visual analysis and audio/captions. |
 | Execution discipline | Superpowers-inspired planning and test-first execution, real tool discovery, specialist routing and sequential fallback. |
 | Verification and judgment | MCA contracts, AURA challenges, JEA evidence-based review, and local verification/plan/media utilities. |
@@ -147,6 +148,10 @@ Three dedicated skills (`ux-research`, `design-system`, `ui-audit`) complement t
 
 [UX frontend guide and source audit](docs/UX_FRONTEND.md).
 
+## Image generation suite
+
+The standalone [image-generation skill](skills/image-generation/SKILL.md) routes text-to-image, image-to-image, inpainting, outpainting, variations, structural control, authorized identity workflows, LoRA planning, restoration, upscaling, evaluation and provenance. Its **102-source library** separates hosted providers, local runtimes, model architectures, editing/control methods, preprocessing, restoration, training, benchmarks and rights/provenance standards. A bundled JSON schema and dependency-free validator check generation plans without pretending to generate or judge pixels.
+
 ## Video production suite
 
 Seven independent media specialists cover film direction, AI shot generation, video editing, motion graphics, footage analysis and timed captions, coordinated by video-production. Each primary `SKILL.md` now directly contains the adapted production recipes, shot and asset records, measured edit decisions, frame-driven composition, timestamped video analysis, caption retiming and sound review. They remain usable without opening upstream repositories. They incorporate ideas from OpenVideo, Remotion skills, FFmpeg skills, WhisperX transcription, film-studio-skills and other user-supplied repositories. Local editing and verification do not require API keys; generative video requires an actual compatible model or service. No media provider, dependency installation or paid generation is implied.
@@ -208,7 +213,7 @@ These IDs are from the [upstream installer host list](https://github.com/vercel-
 
 The following PowerShell/bash-compatible examples use OpenCode. Replace `opencode` with any ID from the table above.
 
-**Complete library — all 51 skills (one selected CLI):**
+**Complete library — all 52 skills (one selected CLI):**
 ```sh
 npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill "*"
 ```
@@ -231,6 +236,11 @@ npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --
 **Game development:**
 ```sh
 npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill game-design --skill mobile-game --skill roblox --skill unity --skill godot --skill unreal --skill web-game --skill blender-3d --skill graphics-rendering
+```
+
+**Image generation and editing:**
+```sh
+npx skills add Unemployedzoxy/Expert-Skills --agent opencode --skill workflow --skill image-generation --skill graphics-rendering --skill ui-design
 ```
 
 **Video production:**
@@ -325,6 +335,7 @@ Every skill is independently installable and carries its own task-relevant refer
 | [web-game](skills/web-game/SKILL.md) | Build browser 2D or 3D games with Canvas, WebGL, WebGPU or game frameworks. | 11 |
 | [blender-3d](skills/blender-3d/SKILL.md) | Create original Blender 3D models, scenes, materials, lighting, UVs and exports. | 11 |
 | [graphics-rendering](skills/graphics-rendering/SKILL.md) | Implement rendering, shaders, material systems, graphics pipelines and GPU performance. | 13 |
+| [image-generation](skills/image-generation/SKILL.md) | Plan, generate, edit, control, restore and evaluate AI-assisted images across local and hosted models. | 102 |
 | [ai-ml](skills/ai-ml/SKILL.md) | Design machine learning, LLM inference, RAG, evaluation and model selection. | 13 |
 | [local-llm](skills/local-llm/SKILL.md) | Run and evaluate local models, quantization, memory budgets, prompts and tool reliability. | 11 |
 | [systems](skills/systems/SKILL.md) | Engineer OS, IPC, runtimes, drivers, processes, file systems and low-resource systems. | 12 |
@@ -362,6 +373,7 @@ Use these guides when you need the full protocol rather than the compact README 
 
 - [Research-first delivery](docs/RESEARCH_FIRST.md): five-stage process, Mobbin-first visual discovery, reference implementation review and researcher handoff.
 - [UX frontend suite](docs/UX_FRONTEND.md): component, research and motion methods; upstream audit.
+- [Image generation](skills/image-generation/SKILL.md): provider-neutral generation/editing workflow, 102 routed sources, plan schema and validator.
 - [Video production suite](docs/VIDEO_PRODUCTION.md): pipeline, installation and eleven source revisions.
 - [CLI setup and host capability guidance](docs/CLI_SETUP.md).
 - [Reference library](docs/REFERENCE_SOURCES.md): original UI components, motions, open-source apps and games; additional reference discovery by specialist.

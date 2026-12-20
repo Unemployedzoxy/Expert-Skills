@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Image generation plan",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "task", "brief", "output", "rights", "route", "prompt", "inputs", "controls", "evaluation", "provenance"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "task": {"enum": ["text-to-image", "image-to-image", "inpaint", "outpaint", "variation", "upscale", "restore", "composite"]},
+    "brief": {"type": "string", "minLength": 1},
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["width", "height", "format", "quantity"],
+      "properties": {
+        "width": {"type": "integer", "minimum": 1},
+        "height": {"type": "integer", "minimum": 1},
+        "format": {"enum": ["png", "jpeg", "webp", "tiff"]},
+        "quantity": {"type": "integer", "minimum": 1, "maximum": 100},
+        "alpha": {"type": "boolean"},
+        "color_profile": {"type": "string"}
+      }
+    },
+    "rights": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["inputs_authorized", "identity_consent", "intended_use"],
+      "properties": {
+        "inputs_authorized": {"type": "boolean"},
+        "identity_consent": {"type": "boolean"},
+        "intended_use": {"type": "string", "minLength": 1},
+        "restrictions": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "route": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["mode", "model"],
+      "properties": {
+        "mode": {"enum": ["local", "hosted", "hybrid", "plan-only"]},
+        "provider": {"type": ["string", "null"]},
+        "model": {"type": "string", "minLength": 1},
+        "revision": {"type": ["string", "null"]},
+        "cost_limit": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "prompt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["positive", "locked_constraints", "allowed_changes"],
+      "properties": {
+        "positive": {"type": "string", "minLength": 1},
+        "negative": {"type": ["string", "null"]},
+        "locked_constraints": {"type": "array", "items": {"type": "string", "minLength": 1}},
+        "allowed_changes": {"type": "array", "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "inputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "type", "path"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "type": {"enum": ["image", "mask", "depth", "edge", "pose", "segmentation", "identity", "style", "product"]},
+          "path": {"type": "string", "minLength": 1},
+          "sha256": {"type": ["string", "null"], "pattern": "^[a-fA-F0-9]{64}$"}
+        }
+      }
+    },
+    "controls": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["type", "source_id", "strength"],
+        "properties": {
+          "type": {"enum": ["mask", "depth", "edge", "pose", "segmentation", "reference", "identity", "lighting", "lora"]},
+          "source_id": {"type": "string", "minLength": 1},
+          "strength": {"type": "number", "minimum": 0, "maximum": 2}
+        }
+      }
+    },
+    "reproducibility": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "seed": {"type": ["integer", "null"]},
+        "sampler": {"type": ["string", "null"]},
+        "steps": {"type": ["integer", "null"], "minimum": 1},
+        "guidance": {"type": ["number", "null"], "minimum": 0}
+      }
+    },
+    "evaluation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["hard_gates", "criteria"],
+      "properties": {
+        "hard_gates": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}},
+        "criteria": {"type": "array", "minItems": 1, "items": {"type": "string", "minLength": 1}}
+      }
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["disclosure_required", "metadata_plan"],
+      "properties": {
+        "disclosure_required": {"type": "boolean"},
+        "metadata_plan": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

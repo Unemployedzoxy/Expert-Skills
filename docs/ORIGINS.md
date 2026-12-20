@@ -33,3 +33,9 @@ Expert Skills remains LGPL-3.0-only. If a future change copies third-party code 
 - [collidingScopes/liquid-logo](https://github.com/collidingScopes/liquid-logo/tree/c733c38a043009b873cb9a6062c0defa9c70ee7d), pinned at `c733c38a043009b873cb9a6062c0defa9c70ee7d`, MIT: WebGL/GLSL mask, contour, liquid-metal animation and client-side export techniques. Inspect its documented upstream shader inspiration and asset rights before reuse.
 
 No upstream code, shaders, assets or packages are bundled by this update. The adapted reference-to-target procedure is original prose. Exact third-party code reuse still requires applicable notices and transitive provenance review.
+
+## Image generation references
+
+The `image-generation` skill uses an original provider-neutral workflow and a routed catalog of 102 primary or maintained references spanning official hosted APIs, Diffusers, ComfyUI, InvokeAI, open model repositories/model cards, ControlNet/T2I-Adapter/IP-Adapter, consent-sensitive identity methods, segmentation and depth preprocessors, restoration, LoRA training, compositional benchmarks, C2PA and provenance guidance. No model weights, provider SDKs, checkpoints, training data or third-party code are bundled.
+
+References are research starting points, not automatic dependencies or endorsements. Code, model weights, adapters, datasets, example media and hosted outputs can carry different licenses and terms. The skill requires exact model-card, rights, privacy, cost and provenance review before execution.
