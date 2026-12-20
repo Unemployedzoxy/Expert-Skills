@@ -57,6 +57,10 @@ Keep the sources separate by purpose:
 
 Before implementation, record the exact observed screen/flow, the principle being adapted, the official rule that constrains it, and the device checks required. Then produce an original design rather than tracing a source.
 
+## Web-to-native reference adaptation
+
+A web reference is not a native component specification. Extract its behavior, state, animation/material mechanism and accessibility intent, then map them to platform-native controls, lifecycle, layout, graphics APIs and input conventions. Use a web implementation directly only when the target is actually a compatible web surface. For native Android/iOS, rebuild with native semantics and test on hardware; disclose visual or physical effects that cannot be reproduced safely or efficiently.
+
 ## Core procedure
 
 1. Identify OS, SDK, framework and supported devices; inspect navigation and app state.

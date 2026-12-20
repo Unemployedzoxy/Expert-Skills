@@ -58,6 +58,19 @@ Scale as compact, standard or critical using the system playbooks. For substanti
 6. Bind verification to exact candidate, map evidence to requirements, report gaps and update project records. Continue until all authorized work is done or an exact blocker remains.
 
 
+## Reference-to-target adaptation protocol
+
+When the user supplies a site, repository, component or effect and asks for “something like this,” do not imitate only the screenshot and do not blindly translate syntax.
+
+1. **Inspect the real source.** Resolve the exact page/file/revision; identify language, framework, dependencies, assets, rendering model, license and upstream provenance. If source or reuse rights are unavailable, use visual/behavioral principles only.
+2. **Recover the behavior contract.** Record inputs, state, geometry, events, animation timeline, shader uniforms, accessibility semantics, responsive rules, failure states and performance characteristics. Separate the reusable mechanism from the example’s branding and composition.
+3. **Choose a port route.** Reuse with attribution when stack and rights fit; semantically port when source/target primitives correspond; reimplement the technique with target-native primitives when runtimes differ; or use inspiration only when exact reuse is unsafe or unauthorized. Literal transpilation is not a goal.
+4. **Map source to target.** Write a short table from source primitive to target equivalent, including lifecycle, coordinate/color spaces, event model, GPU/API differences and expected losses. Preserve behavior, not accidental implementation details.
+5. **Prove the mechanism first.** Build the smallest working target-native slice, compare it with the reference under controlled inputs, then apply the requested transformation—color, shape, control type, content or interaction—through explicit parameters and tokens.
+6. **Verify the transformed result.** Test target-platform behavior, accessibility, reduced motion, responsive/device states, visual parity where intended, performance and fallback behavior. Record what was reused, ported, reimplemented or intentionally changed.
+
+Example: for a black liquid-glass slider, inspect whether the reference uses CSS backdrop filtering, DOM capture plus WebGL refraction, or a GLSL shader. Rebuild that mechanism in the target stack, implement native slider semantics and input behavior, then apply black tint/material parameters. Do not recolor a screenshot or wrap an incompatible demo.
+
 ## Frontend, UX and mobile design delivery
 
 For UI work, route to ui-design, frontend or the actual native specialist; use ux-research, design-system and ui-audit when useful, or execute this procedure directly. For important screens do not immediately scaffold a generic template.

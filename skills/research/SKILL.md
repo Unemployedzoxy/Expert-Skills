@@ -33,6 +33,20 @@ The researcher should compare at least three relevant real products or flows whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Reference reverse-engineering brief
+
+For every user-supplied or catalog reference intended for adaptation, produce a compact manifest before recommending implementation:
+
+- exact origin, path, revision/date and access result;
+- source language/framework, runtime, rendering primitives and dependencies;
+- license, asset rights and transitive provenance;
+- behavior contract: inputs, state, events, geometry, animation/shader parameters, accessibility and performance;
+- source-to-target primitive mapping;
+- recommended route: reuse, semantic port, target-native reimplementation or inspiration only;
+- incompatibilities, expected losses, validation plan and attribution obligations.
+
+Research explains the mechanism; it does not treat a screenshot as source code or assume that translating syntax preserves lifecycle, rendering or performance.
+
 ## Core procedure
 
 1. Write the question, constraints and comparison criteria before searching.

@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Cross-renderer technique porting
+
+For a supplied WebGL, Three.js, React Three Fiber, GLSL, Canvas or native-rendering reference, identify the actual render pipeline before coding: scene graph, geometry, coordinate/color spaces, textures/framebuffers, uniforms, update loop, compositing, input and GPU feature requirements. Map these concepts to the target renderer. Reuse compatible licensed shader/math code only with required notices; otherwise rederive the technique from documented behavior. Validate representative frames, timing, resize/DPI, device loss, reduced motion, GPU/CPU cost and a lower-cost fallback. Framework syntax is replaceable; rendering invariants are the porting contract.
+
 ## Core procedure
 
 1. Identify graphics API, hardware floor, color space and rendering pipeline.

@@ -49,6 +49,10 @@ Use the procedure below for a compact model or task; read the linked playbook fo
 
 Do not add a primitive because a gallery makes it look current. Admit it only when a documented product need cannot be met cleanly by existing tokens/primitives. Define states, accessibility, responsive behavior, reduced motion, interruption, ownership and removal/migration cost. Preview and test the exact implementation; a screenshot is not evidence of component quality.
 
+## Reference component adaptation
+
+Before admitting a referenced component, identify its source stack, state machine, public API, accessibility semantics, styling tokens, motion/rendering mechanism, dependencies and license. Port behavior through target-native primitives rather than translating files line by line. Convert example constants into documented tokens/parameters, preserve native input semantics, and add the transformed component only if it fits the product’s existing system. Record attribution and any behavior lost in the port.
+
 ## Component discovery before implementation
 1. Inspect existing component tree, dependency manifest, lockfile, framework/version, token definitions, local registry settings and project conventions; preserve local modifications. Never assume React, Tailwind or shadcn is installed.
 2. Search for needed behaviors, not visual buzzwords: first project primitives, then official framework/design system, then compatible community libraries. Use a gallery for inspiration and inspect exact source for implementation. Compare native HTML/native platform controls, existing components and custom code before adding dependencies.

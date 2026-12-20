@@ -45,6 +45,10 @@ The researcher should compare at least three relevant real products or flows whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Reference transformation before styling
+
+When a user names a reference, inspect its real implementation when authorized. Separate product behavior, interaction semantics, visual mechanism and example-specific branding. Hand the implementer a source-to-target map and one of four routes: licensed reuse, semantic port, target-native reimplementation or inspiration only. Design the requested transformation after the mechanism is understood; never trace a screenshot, preserve distinctive branding, or assume that changing color alone makes a copied design original.
+
 ## Core procedure
 
 1. Identify audience, primary task, constraints and content hierarchy.

@@ -2,7 +2,7 @@
 
 A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills. It adds Superpowers-inspired staged delivery, test-first engineering and CLI capability adapters without requiring a plugin.
 
-**51 skills, 592 domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+**51 skills, 590+ domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
 
 ## What Expert Skills does
 
@@ -38,6 +38,8 @@ For new or meaningfully redesigned web and mobile UI, **Mobbin is the first prod
 The UI source stack is deliberately separated: **Mobbin and real products for flows; HorizonX, Craftwork, 21st.dev, Affect UI and UIArc for visual direction; shadcn/Base UI/Radix and targeted .dev component libraries for implementation; Motion Primitives, Transitions.dev and Bencho for purposeful motion; Libraries.dev and official docs for dependency and technical checks.** Do not mix showcase components before a design system exists, assume every gallery is open source, or let a fashionable effect replace product judgment.
 
 The source hierarchy is domain-specific. Backend work starts from official docs, protocol specifications and maintained source; Stack Overflow is only a version-checked diagnostic lead. Native work can use target-specific assembly when a profile or platform boundary proves the need, with declared ISA/ABI, a safe wrapper, reference behavior and measured verification. Mobile work uses Mobbin for flow evidence, official platform guidance for behavior, maintained samples for implementation and physical devices for final interaction evidence. Pinned MIT method references from Emil Kowalski, Jakub Krehel and Matt Pocock strengthen motion, UI critique, research and behavioral testing without copying their skills wholesale.
+
+When a user supplies a reference and asks for “something like this,” Expert Skills does not merely imitate the screenshot or mechanically translate files. It inspects the exact implementation and rights, recovers the behavior/rendering contract, maps source primitives to the target stack, chooses licensed reuse vs semantic port vs target-native reimplementation, proves the mechanism in a small slice, applies the requested transformation, and verifies target-native behavior and performance. React Three Fiber, liquid-glass WebGL, ShaderGradient and Liquid Logo are now pinned technique references for this workflow.
 
 The same five stages guide games, systems, backend, AI, media and other disciplines using their appropriate current-source evidence. Small bounded fixes use a concise relevant evidence pass; no unrelated trend search is required. See the [research-first guide](docs/RESEARCH_FIRST.md) and [research brief template](skills/research/references/RESEARCH_BRIEF.md). This is a prompt-level gate, not an automatic enforcement plugin.
 
@@ -274,7 +276,7 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [code-review](skills/code-review/SKILL.md) | Review diffs for correctness, regressions, maintainability, security and compatibility. | 9 |
 | [security](skills/security/SKILL.md) | Perform authorized defensive code review, threat modeling, privacy and secure implementation. | 11 |
 | [verification](skills/verification/SKILL.md) | Specify verifiable task contracts, invariants, preconditions, postconditions and evidence. | 10 |
-| [adversarial-testing](skills/adversarial-testing/SKILL.md) | Challenge software correctness with property tests, fuzzing, mutation and state-machine tests in isolated fixtures. | 10 |
+| [adversarial-testing](skills/adversarial-testing/SKILL.md) | Challenge software correctness with property tests, fuzzing, mutation and state-machine tests in isolated fixtures. | 11 |
 | [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | 13 |
 | [debugging](skills/debugging/SKILL.md) | Diagnose build failures, runtime bugs, broken tests and unexpected behavior systematically. | 9 |
 | [performance](skills/performance/SKILL.md) | Profile and optimize CPU, GPU, memory, latency, startup and resource use. | 10 |
