@@ -29,6 +29,19 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Backend evidence hierarchy
+
+Use sources in this order for consequential backend decisions:
+
+1. Version-matched official framework/runtime/database documentation, protocol RFCs and security standards.
+2. Maintained upstream source, tests, changelogs and reproducible minimal examples.
+3. High-quality engineering references with explicit assumptions and dates.
+4. Stack Overflow and similar Q&A only as diagnostic leads for error strings, historical failure modes and candidate reproductions.
+
+A Stack Overflow accepted or highly voted answer is not technical truth. Check its date, versions, edits, comments and security assumptions; reproduce the claim locally; then confirm it against current primary documentation or source. Never paste a command, migration, query, authentication pattern or production configuration directly from Q&A. If primary evidence conflicts, primary evidence wins and the discrepancy is recorded.
+
+For implementation, research the owner’s documentation, define contracts and public seams, test observable behavior at those seams, typecheck/build frequently, and run the full relevant suite before review. Avoid tests coupled only to internal call order.
+
 ## Core procedure
 
 1. Map request through routing, validation, authorization, storage and response.

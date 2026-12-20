@@ -33,6 +33,10 @@ The researcher should compare at least three relevant real products or flows whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Source and device discipline
+
+Use Mobbin for real-product flow evidence, then validate the chosen pattern against current official platform guidance and maintained samples. Apply purposeful-motion, evidence-based interface critique and viewport/device checks from the pinned MIT method references in the source library. Do not infer native behavior from a screenshot or port a web component unchanged. Verify the core flow on representative physical hardware when available; clearly label emulator-only results.
+
 ## Core procedure
 
 1. Inspect Xcode project, deployment target and Swift version.

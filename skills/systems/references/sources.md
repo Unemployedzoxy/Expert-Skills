@@ -21,3 +21,7 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Architecture-specific implementation
+
+Use the exact vendor ISA manual and platform ABI for the target. The assembly decision, proof obligations and tooling catalog live in [rust-c-cpp sources](../../rust-c-cpp/references/sources.md). Prefer kernel/platform source and official manuals over snippets.

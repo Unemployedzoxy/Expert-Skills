@@ -33,6 +33,10 @@ The researcher should compare at least three relevant real products or flows whe
 
 Use the procedure below for a compact model or task; read the linked playbook for substantial changes. Existing project requirements, actual evidence and user scope govern. Select only relevant references.
 
+## Evidence-over-taste audit
+
+Start from rendered evidence and the user’s goal. Separate defects, platform violations, accessibility failures and measurable friction from personal preference. When recommending motion, layout or copy changes, name the problem, affected state/viewport, evidence, proposed correction and verification method. Prefer removing purposeless motion and visual noise over adding novelty.
+
 ## Audit procedure
 1. Freeze candidate revision, required routes/screens, devices, themes, input modes and user tasks. Record available browser/device and assistive tools. If unable to render, label visual checks unverified.
 2. Inspect actual screen or component at meaningful widths and states. Distinguish computed or measured properties from visual estimates, and visible behavior from inferred code. Identify hierarchy, readable labels, spacing, contrast, motion, overflow and standardized token use; no screenshot copying.

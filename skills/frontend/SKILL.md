@@ -45,6 +45,10 @@ The researcher should compare at least three relevant real products or flows whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Interface craft method
+
+After the real-product research brief, decide whether motion or a new component is needed at all. Every animation must name its purpose, interaction frequency, interruption/exit behavior, reduced-motion behavior and cheapest suitable implementation. Review rendered evidence across viewports; prioritize observed usability and hierarchy problems over taste. Use primary framework/browser documentation for technical claims and test public behavior rather than implementation trivia.
+
 ## Core procedure
 
 1. Inspect framework, routing, design tokens, existing components and target viewports.

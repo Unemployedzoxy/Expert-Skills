@@ -22,3 +22,18 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Assembly, ABI and proof-oriented low-level work
+
+| Source | Use |
+|---|---|
+| [Intel 64 and IA-32 manuals](https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html) | x86/x86-64 architectural behavior; select the matching volume and CPU feature |
+| [AMD64 architecture manuals](https://www.amd.com/en/search/documentation/hub.html#q=AMD64%20Architecture%20Programmer%27s%20Manual) | AMD64 architecture and system programming |
+| [Arm architecture manuals](https://developer.arm.com/architectures/learn-the-architecture) | Arm/AArch64 architecture and learning material |
+| [RISC-V specifications](https://riscv.org/technical/specifications/) | Ratified ISA and extension specifications |
+| [x86-64 psABI](https://gitlab.com/x86-psABIs/x86-64-ABI) | System V calling convention and object ABI |
+| [Microsoft x64 calling convention](https://learn.microsoft.com/en-us/cpp/build/x64-calling-convention) | Windows x64 ABI requirements |
+| [NASM documentation](https://www.nasm.us/docs.php) and [GNU assembler manual](https://sourceware.org/binutils/docs/as/) | Syntax and assembler behavior |
+| [LLVM-MCA](https://llvm.org/docs/CommandGuide/llvm-mca.html), [Compiler Explorer](https://godbolt.org/) and [uops.info](https://uops.info/) | Inspect compiler output and estimate/measure instruction behavior; never substitute for workload benchmarks |
+| [Agner Fog optimization manuals](https://www.agner.org/optimize/) | Secondary microarchitecture and optimization guidance; verify on the target |
+| [Anthropic Rattle at pinned revision](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56) | Research inspiration for contracts, invariants and machine-code verification. Research preview; do not treat as production-ready or security-audited |

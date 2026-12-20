@@ -22,3 +22,16 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Protocol, security and diagnostic depth
+
+| Source | Use |
+|---|---|
+| [HTTP Semantics — RFC 9110](https://www.rfc-editor.org/rfc/rfc9110) and [HTTP/1.1 — RFC 9112](https://www.rfc-editor.org/rfc/rfc9112) | HTTP contracts and interoperability |
+| [OpenAPI 3.1 specification](https://spec.openapis.org/oas/v3.1.0) | Machine-readable API contracts |
+| [OAuth 2.0 Security Best Current Practice — RFC 9700](https://www.rfc-editor.org/rfc/rfc9700) and [OpenID Connect Core](https://openid.net/specs/openid-connect-core-1_0.html) | Authentication and authorization protocol evidence |
+| [gRPC documentation](https://grpc.io/docs/) | RPC semantics, deadlines and streaming |
+| [Redis documentation](https://redis.io/docs/latest/) | Version-matched data structure and persistence behavior |
+| [OWASP ASVS](https://owasp.org/www-project-application-security-verification-standard/) and [API Security Top 10](https://owasp.org/www-project-api-security/) | Security requirements and review prompts |
+| [Stack Overflow](https://stackoverflow.com/) | Secondary symptom search only. Verify date/version, reproduce, and confirm against current official docs/source before use |
+| [Matt Pocock skills at pinned revision](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | MIT-licensed inspiration for primary-source research, public-seam TDD, implementation and review sequencing |

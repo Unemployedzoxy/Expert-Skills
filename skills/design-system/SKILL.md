@@ -45,6 +45,10 @@ The researcher should compare at least three relevant real products or flows whe
 
 Use the procedure below for a compact model or task; read the linked playbook for substantial changes. Existing project requirements, actual evidence and user scope govern. Select only relevant references.
 
+## Component and motion admission gate
+
+Do not add a primitive because a gallery makes it look current. Admit it only when a documented product need cannot be met cleanly by existing tokens/primitives. Define states, accessibility, responsive behavior, reduced motion, interruption, ownership and removal/migration cost. Preview and test the exact implementation; a screenshot is not evidence of component quality.
+
 ## Component discovery before implementation
 1. Inspect existing component tree, dependency manifest, lockfile, framework/version, token definitions, local registry settings and project conventions; preserve local modifications. Never assume React, Tailwind or shadcn is installed.
 2. Search for needed behaviors, not visual buzzwords: first project primitives, then official framework/design system, then compatible community libraries. Use a gallery for inspiration and inspect exact source for implementation. Compare native HTML/native platform controls, existing components and custom code before adding dependencies.

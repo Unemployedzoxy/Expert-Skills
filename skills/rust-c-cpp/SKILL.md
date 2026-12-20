@@ -1,6 +1,6 @@
 ---
 name: rust-c-cpp
-description: Implement Rust, C and C++ native code, FFI, ABI, memory and performance.
+description: Implement Rust, C, C++ and bounded target-specific assembly with explicit ABI, memory-safety and measured-performance evidence.
 ---
 
 # rust-c-cpp
@@ -28,6 +28,18 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 **Domain evidence lens:** Current language standards, compiler/toolchain documentation, maintained libraries, ABI and memory-safety evidence.
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
+
+## Assembly decision and verification gate
+
+Assembly is an expert boundary tool, not a default language choice. Consider it for boot and interrupt stubs, ABI/FFI bridges, architecture features unavailable through stable intrinsics, tiny embedded kernels, reverse engineering, or a measured hot loop. For ordinary applications and services, begin with the safest maintainable language that satisfies the constraints; compare compiler output before replacing it.
+
+1. Prove the need with a profile, platform requirement or binary-level interoperability constraint. “Assembly is faster” is not evidence.
+2. Declare the exact ISA and extensions, CPU baseline, ABI/calling convention, assembler syntax, object format, OS, endianness, stack alignment, registers/clobbers and unwind/debug requirements.
+3. Prefer the narrowest sufficient layer: portable implementation, then compiler intrinsics/builtins, then a small isolated assembly routine with a typed wrapper and fallback where practical.
+4. State preconditions, postconditions, invariants and memory/aliasing obligations. Rattle’s contract-and-proof workflow is useful research inspiration for these obligations, but Rattle is a research preview—not a production dependency or proof of this code.
+5. Compare results with a clear reference implementation using boundary tests, property/differential tests and sanitizer or emulator checks where applicable. Inspect generated disassembly under supported compiler and optimization variants.
+6. Benchmark the real workload on representative hardware; include warm-up, sample count, variance, correctness checks and the non-assembly baseline. Use instruction/uop analysis only as supporting evidence.
+7. Keep the boundary documented and reviewable. Never place large product logic in assembly merely to maximize control.
 
 ## Core procedure
 

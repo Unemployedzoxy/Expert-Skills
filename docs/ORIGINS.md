@@ -13,3 +13,14 @@ The video suite is an original adaptation of production methods studied across e
 ## UX and frontend references
 
 The expanded UI suite adapts engineering concepts from wshobson/agents and mattbx/shadcn-skills (MIT), and research/critique concepts from awesome-ux-skills (no top-level license identified). The new prose is original; no upstream skill files or third-party components/assets are distributed. See [UX frontend audit](UX_FRONTEND.md) for pinned source revisions, website references, access limitations and scope of adaptation. The repository license remains unchanged.
+
+## December 2026 method and low-level references
+
+The following repositories were inspected as both sources and design-method inspiration. The repository uses original adapted prose; it does not redistribute their skill files.
+
+- [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95), pinned at `82d613b20ae1ef6e8c1951232d8f8edabf784f95`, MIT: animation purpose, interruption/reduced-motion decisions, real-device mobile checks and targeted UI-library selection.
+- [jakubkrehel/skills](https://github.com/jakubkrehel/skills/tree/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a), pinned at `2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a`, MIT: evidence-over-taste interface critique, motion restraint, layout, writing, accessibility and viewport review.
+- [mattpocock/skills](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb), pinned at `6634aff3416b6cd9cc6ac825ab68349096ff35eb`, MIT: primary-source research, public-seam behavioral tests and implementation/review sequencing.
+- [anthropics/rattle](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56), pinned at `3237c1496bb7566637d2bacf51c67d8c984d4e56`, Apache-2.0: research inspiration for contracts, invariants and low-level proof obligations. Rattle remains explicitly research-only in this repository; no Rattle code is imported and it is not presented as a production or security-audited dependency.
+
+Expert Skills remains LGPL-3.0-only. If a future change copies third-party code or substantial text instead of adapting ideas, its license and notice obligations must be reviewed separately before distribution.

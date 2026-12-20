@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Low-level language routing
+
+Use C, C++ or Rust for maintainable system logic. Route boot code, interrupt stubs, context switches, ABI bridges, architecture-specific instructions and proven hot loops through the assembly gate in `rust-c-cpp`. Require a declared target ISA/ABI, isolated boundary, reference behavior, disassembly inspection and real verification. Do not rewrite a subsystem in assembly simply for control or assumed speed.
+
 ## Core procedure
 
 1. Inspect OS/kernel/runtime, privileges, hardware, toolchain and platform compatibility.

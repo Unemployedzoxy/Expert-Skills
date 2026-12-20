@@ -37,6 +37,8 @@ For new or meaningfully redesigned web and mobile UI, **Mobbin is the first prod
 
 The UI source stack is deliberately separated: **Mobbin and real products for flows; HorizonX, Craftwork, 21st.dev, Affect UI and UIArc for visual direction; shadcn/Base UI/Radix and targeted .dev component libraries for implementation; Motion Primitives, Transitions.dev and Bencho for purposeful motion; Libraries.dev and official docs for dependency and technical checks.** Do not mix showcase components before a design system exists, assume every gallery is open source, or let a fashionable effect replace product judgment.
 
+The source hierarchy is domain-specific. Backend work starts from official docs, protocol specifications and maintained source; Stack Overflow is only a version-checked diagnostic lead. Native work can use target-specific assembly when a profile or platform boundary proves the need, with declared ISA/ABI, a safe wrapper, reference behavior and measured verification. Mobile work uses Mobbin for flow evidence, official platform guidance for behavior, maintained samples for implementation and physical devices for final interaction evidence. Pinned MIT method references from Emil Kowalski, Jakub Krehel and Matt Pocock strengthen motion, UI critique, research and behavioral testing without copying their skills wholesale.
+
 The same five stages guide games, systems, backend, AI, media and other disciplines using their appropriate current-source evidence. Small bounded fixes use a concise relevant evidence pass; no unrelated trend search is required. See the [research-first guide](docs/RESEARCH_FIRST.md) and [research brief template](skills/research/references/RESEARCH_BRIEF.md). This is a prompt-level gate, not an automatic enforcement plugin.
 
 ## Security and external references
@@ -263,7 +265,7 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [ai-ml](skills/ai-ml/SKILL.md) | Design machine learning, LLM inference, RAG, evaluation and model selection. | 13 |
 | [local-llm](skills/local-llm/SKILL.md) | Run and evaluate local models, quantization, memory budgets, prompts and tool reliability. | 11 |
 | [systems](skills/systems/SKILL.md) | Engineer OS, IPC, runtimes, drivers, processes, file systems and low-resource systems. | 12 |
-| [rust-c-cpp](skills/rust-c-cpp/SKILL.md) | Implement Rust, C and C++ native code, FFI, ABI, memory and performance. | 13 |
+| [rust-c-cpp](skills/rust-c-cpp/SKILL.md) | Implement Rust, C, C++ and bounded target-specific assembly with explicit ABI, memory-safety and measured-performance evidence. | 13 |
 | [devops](skills/devops/SKILL.md) | Build reproducible CI, packaging, release, deployment and rollback workflows. | 13 |
 | [qa](skills/qa/SKILL.md) | Create risk-based test plans, reproduce defects and verify changes across unit, integration and UI tests. | 12 |
 | [code-review](skills/code-review/SKILL.md) | Review diffs for correctness, regressions, maintainability, security and compatibility. | 9 |

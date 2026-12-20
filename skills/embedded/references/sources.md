@@ -20,3 +20,7 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Architecture-specific implementation
+
+Select the exact MCU reference manual, errata, compiler ABI and vendor startup source. Use the assembly decision and verification catalog in [rust-c-cpp sources](../../rust-c-cpp/references/sources.md); never generalize instruction timing or register behavior across chips.

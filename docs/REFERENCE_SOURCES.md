@@ -193,3 +193,13 @@ See [UX frontend guide and audit](UX_FRONTEND.md) for framework, registry, journ
 | [Transitions.dev](https://transitions.dev/) | State transitions, interaction timing and motion craft |
 | [Mobbin websites](https://mobbin.com/discover/sites/latest) | Web product layouts, screen hierarchy and real task flows; look only at authorized visible references |
 | [Mobbin iOS](https://mobbin.com/discover/apps/ios/latest) | Mobile navigation, onboarding, forms and state transitions; adapt platform principles, not exact screens |
+
+## Skill-method and low-level verification references
+
+| Source | Role in Expert Skills |
+|---|---|
+| [Emil Kowalski skills](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95) | Purposeful motion, animation review, native-device validation and component-choice method |
+| [Jakub Krehel skills](https://github.com/jakubkrehel/skills/tree/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a) | Evidence-based interface, layout, motion, writing, accessibility and viewport critique |
+| [Matt Pocock skills](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | Primary-source research and public-behavior implementation/test method |
+| [Anthropic Rattle](https://github.com/anthropics/rattle/tree/3237c1496bb7566637d2bacf51c67d8c984d4e56) | Research inspiration for low-level contracts, invariants and proof obligations; not a production dependency |
+| [Stack Overflow](https://stackoverflow.com/) | Backend diagnostic lead only; confirm date/version, reproduce, then verify against official current documentation/source |

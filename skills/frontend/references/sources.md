@@ -54,3 +54,11 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Pinned interface-method references
+
+| Source | Adapted use |
+|---|---|
+| [Emil Kowalski skills — pinned MIT revision](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95) | Purposeful motion, animation review, mobile-native checks and UI-library selection |
+| [Jakub Krehel skills — pinned MIT revision](https://github.com/jakubkrehel/skills/tree/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a) | Evidence-based interface, motion, layout, writing, accessibility and viewport review |
+| [Matt Pocock skills — pinned MIT revision](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | Primary-source research and behavioral implementation/testing discipline |

@@ -45,6 +45,18 @@ The researcher should compare at least three relevant real products or flows whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Mobile evidence and device gate
+
+Keep the sources separate by purpose:
+
+- **Mobbin:** first-pass evidence for journeys, hierarchy, navigation, density and state coverage. It does not define platform behavior or grant reuse rights.
+- **Official platform guidance and APIs:** source of truth for lifecycle, permissions, accessibility, safe areas, system UI and supported components.
+- **Maintained sample applications and source:** implementation evidence, including failure/loading/offline states.
+- **Emil Kowalski’s and Jakub Krehel’s MIT-licensed skills:** method inspiration for purposeful motion, layout, concise interface writing, evidence-based critique and viewport checks—not components to copy blindly.
+- **A physical device:** final source of truth for touch, keyboard, safe areas, status bars, reduced motion, performance and interruption behavior. An emulator is useful but does not prove hardware behavior.
+
+Before implementation, record the exact observed screen/flow, the principle being adapted, the official rule that constrains it, and the device checks required. Then produce an original design rather than tracing a source.
+
 ## Core procedure
 
 1. Identify OS, SDK, framework and supported devices; inspect navigation and app state.
