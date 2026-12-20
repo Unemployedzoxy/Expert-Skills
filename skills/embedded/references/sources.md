@@ -23,4 +23,4 @@ For substantial work, use official version-matched documentation first, then con
 
 ## Architecture-specific implementation
 
-Select the exact MCU reference manual, errata, compiler ABI and vendor startup source. Use the assembly decision and verification catalog in [rust-c-cpp sources](../../rust-c-cpp/references/sources.md); never generalize instruction timing or register behavior across chips.
+Select the exact MCU reference manual, errata, compiler ABI and vendor startup source. Use the assembly decision and verification catalog in [rust-c-cpp sources](https://github.com/Unemployedzoxy/Expert-Skills/blob/main/skills/rust-c-cpp/references/sources.md); never generalize instruction timing or register behavior across chips.

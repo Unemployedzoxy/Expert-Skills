@@ -24,4 +24,4 @@ For substantial work, use official version-matched documentation first, then con
 
 ## Architecture-specific implementation
 
-Use the exact vendor ISA manual and platform ABI for the target. The assembly decision, proof obligations and tooling catalog live in [rust-c-cpp sources](../../rust-c-cpp/references/sources.md). Prefer kernel/platform source and official manuals over snippets.
+Use the exact vendor ISA manual and platform ABI for the target. The assembly decision, proof obligations and tooling catalog live in [rust-c-cpp sources](https://github.com/Unemployedzoxy/Expert-Skills/blob/main/skills/rust-c-cpp/references/sources.md). Prefer kernel/platform source and official manuals over snippets.
