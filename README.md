@@ -49,9 +49,12 @@ Every skill now includes standalone research trust boundaries: local evidence fi
 
 | System | Full name | Responsibility |
 |---|---|---|
-| **MCA** | Mathematical Correctness Architecture | Specify contracts, invariants, legal states and mandatory evidence; verify objective conditions. |
-| **AURA** | Adaptive Uncertainty & Reliability Assessment | Challenge implementations with property tests, fuzzing, mutation, state-machine and isolated fault tests; reproduce counterexamples. |
-| **JEA** | Judgment and Evidence Assessment | Evaluate individual semantic criteria against an anchored rubric; use evidence, blind comparison, abstention and deterministic routing. |
+| **MCA** | Mathematical Correctness Architecture | Convert intent into typed requirements, hard gates, invariants, legal states, trustworthy oracles and candidate-bound evidence. Detect vacuous checks and preserve requirement-to-proof traceability. |
+| **AURA** | Adaptive Uncertainty & Reliability Assessment | Rank uncertainty and attack the highest-risk weakly observed behavior with property, fuzz, mutation, state-machine, concurrency and isolated fault tests. Minimize replayable counterexamples. |
+| **JEA** | Judgment and Evidence Assessment | Evaluate non-objective semantic criteria against a frozen atomic rubric using direct evidence, blind comparison, criterion independence, abstention and deterministic routing. |
+The systems form one non-compensating assurance lifecycle: **MCA contracts → implementation → AURA challenge → JEA judgment when required → certificate**. Every stage uses the same candidate identity and contract. A failed hard gate, confirmed counterexample, missing evidence or required abstention cannot be averaged away by a high score. Candidate changes invalidate affected downstream evidence. Substantial work can record the complete route with the bundled assurance-record schema; schema validity checks bookkeeping, not truth.
+
+Use **compact** mode for bounded low-risk changes, **standard** mode for normal multi-file delivery and **critical** mode for security-, safety-, privacy- or data-integrity-sensitive work. The risk tier changes depth, never honesty about what was not run.
 
 ```mermaid
 flowchart TD
@@ -239,7 +242,7 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 | Skill | Domain | Source entries |
 |---|---|---:|
-| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | 15 |
+| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | 16 |
 | [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | 11 |
 | [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | 8 |
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects, test behavior first, refactor and verify. | 8 |
@@ -270,7 +273,7 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [qa](skills/qa/SKILL.md) | Create risk-based test plans, reproduce defects and verify changes across unit, integration and UI tests. | 12 |
 | [code-review](skills/code-review/SKILL.md) | Review diffs for correctness, regressions, maintainability, security and compatibility. | 9 |
 | [security](skills/security/SKILL.md) | Perform authorized defensive code review, threat modeling, privacy and secure implementation. | 11 |
-| [verification](skills/verification/SKILL.md) | Specify verifiable task contracts, invariants, preconditions, postconditions and evidence. | 9 |
+| [verification](skills/verification/SKILL.md) | Specify verifiable task contracts, invariants, preconditions, postconditions and evidence. | 10 |
 | [adversarial-testing](skills/adversarial-testing/SKILL.md) | Challenge software correctness with property tests, fuzzing, mutation and state-machine tests in isolated fixtures. | 10 |
 | [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | 13 |
 | [debugging](skills/debugging/SKILL.md) | Diagnose build failures, runtime bugs, broken tests and unexpected behavior systematically. | 9 |

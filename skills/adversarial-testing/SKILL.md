@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Adaptive campaign rule
+
+Do not run every adversarial technique mechanically. Build an uncertainty map from changed boundaries, MCA invariants, dependency failures and defect history. Rank uncertainty by impact, likelihood, observability and existing-check weakness; spend the next bounded test on the highest expected information gain. Preserve seed, environment and minimal replay data for every confirmed counterexample. Surviving a campaign reduces uncertainty only within its tested scope.
+
 ## Core procedure
 
 1. Choose observable invariant and risk; create isolated non-production fixture and reproducible seed.

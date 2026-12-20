@@ -7,3 +7,17 @@ Anchors: 0 = contradicted or broken; 1 = major gaps; 2 = partially meets require
 A hard gate below its minimum is a revision request; ambiguity, disagreement, insufficient provenance and incomplete coverage require review. Aggregate scores help compare only fully evaluated, compatible candidates. Do not conflate subjective rating with factual correctness. Scores are not probabilities. Never interpret a model's stated confidence as calibrated confidence unless independently measured on this task distribution.
 
 Compact: one judge, one criterion at a time, direct evidence, deterministic scoring. Full: blind independently sourced review for consequential tasks, reversed-order comparisons, retained rubric, held-out labels, and error/abstention measurement. Report whether independent review actually occurred. High-risk work requires an appropriate human or qualified review if independent reliable assessment is unavailable.
+
+## Decision discipline
+
+Freeze rubric wording, anchors, weights and hard gates before exposing the candidate whenever practical. Keep non-substitutable criteria separate: excellent visual polish cannot compensate for an unusable core flow, and maintainability cannot compensate for a security failure.
+
+Use this route:
+
+- hard gate failed → `revise`;
+- required evidence unavailable or contradictory → `blocked` or `needs-review`;
+- material judge/order disagreement → gather discriminating evidence, then rejudge;
+- evidence coverage below the rubric threshold → abstain;
+- all gates pass with sufficient directly inspected evidence → `eligible-for-review`.
+
+Limit rejudging cycles and change the artifact, evidence or rubric defect between cycles. Do not tune wording repeatedly merely to obtain a favorable score.

@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 Use JEA for meaningful design, architecture, implementation, review or acceptance decisions. It is inspired by the typed-question approach of TypeSafe Jev, not its model, SDK or a substitute for tests.
 
+## Judgment integrity rules
+
+Freeze atomic criteria and anchors before candidate exposure when practical. Keep hard gates and non-substitutable criteria separate from aggregate scores. Bind every review to an exact candidate identity, rubric digest and directly inspected evidence packet. Abstain when evidence is missing, stale or contradictory. Material order/judge disagreement routes to discriminating evidence and rejudgment—not averaging. Bound rejudging cycles so the artifact is improved instead of the rubric being tuned to manufacture a pass.
+
 ## Compact procedure
 
 1. Freeze the user requirements, candidate identity, constraints and rubric before inspecting a candidate. Use the contract's mandatory checks as hard gates; don't invent new requirements after scoring.

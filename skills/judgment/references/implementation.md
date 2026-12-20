@@ -26,6 +26,12 @@ Inspect first without implementer rationale. For substantial/high-risk work use 
 
 When comparing two alternatives, anonymize owner/model, freeze scope and rubric, compare A/B then B/A without exposing earlier verdict. Use objective criteria and comparable evidence. Same winner after remapping both positions -> consistent preference; same tie -> tie; anything else -> unresolved. Order reversal checks one type of bias, not correctness. Never use a pairwise preference to override hard gates or hide missing tests.
 
+## Anti-Goodhart and criterion independence
+
+A numeric aggregate is a routing aid, not the objective. Preserve per-criterion evidence and never let strengths average away a failed hard gate or a non-substitutable failure. Reject criteria that reward verbosity, framework popularity, model identity or superficial polish unless those are genuine requirements.
+
+Freeze the rubric before candidate exposure when practical. If a criterion changes after exposure, version the rubric, explain why and re-evaluate every compared candidate. Bound remediation/rejudging cycles; repeated score-only optimization is evidence that the rubric is being gamed rather than the product improved.
+
 ## 5. Deterministic aggregation and routing
 
 Use the local decision script to enforce record consistency. Each review must cover exactly the frozen criteria. A numeric score requires at least one registered, directly observed, candidate-matched evidence record. The aggregate uses the minimum numeric score across reviewers for each criterion, weighted by the rubric, normalized to 0–100 only when every criterion is resolved. A failed hard gate with consistent evidence routes to revise. Unknowns, insufficient reviewer count or required independent provenance, or conflicting judgments route to needs-review; an unresolved gate cannot be averaged away. If all hard gates pass and every criterion is resolved, compare score with predeclared quality threshold. Below threshold -> revise; at or above -> eligible-for-review, never release authorization.

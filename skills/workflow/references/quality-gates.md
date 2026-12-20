@@ -2,6 +2,16 @@
 
 Evaluate gates against the exact candidate revision. Scale test depth to risk, but never silently waive required evidence.
 
+## Shared assurance lifecycle
+
+Use one candidate identity and contract across all stages:
+
+`scoped → contracted (MCA) → implemented → challenged (AURA) → judged (JEA when required) → certified`
+
+Any confirmed counterexample routes to `revise`. Missing prerequisites or evidence route to `blocked` or `inconclusive`. A candidate change invalidates affected downstream artifacts. Never average stages together: MCA objective gates, AURA counterexamples and JEA semantic judgments remain separately visible.
+
+For substantial work, validate an integrated record against [assurance-record.schema.json](assurance-record.schema.json). The schema checks record structure and basic certification conditions; it does not authenticate evidence or prove that observations are true.
+
 ## Gate 0 — scope and safety
 
 Outcome, scope, existing Git/user changes, allowed files, exclusions and approval boundaries are clear. Costly, external, destructive, security and load tests are authorized.

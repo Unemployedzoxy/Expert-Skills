@@ -29,6 +29,12 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## Integrated assurance record
+
+Keep MCA, AURA and JEA results bound to the same candidate identity and contract. MCA records objective obligations and oracles; AURA records challenge strategies and replayable counterexamples; JEA records semantic criteria, evidence coverage and abstentions. Do not collapse them into one score.
+
+Use [assurance-record.schema.json](references/assurance-record.schema.json) for substantial work. Certification requires passed MCA gates, passed AURA with zero unresolved confirmed counterexamples, and an eligible JEA result when judgment is required. Schema validity is necessary record hygiene, not proof that evidence is authentic.
+
 ## Core procedure
 
 1. Capture inputs, assumptions, legal transitions, observable outputs and exclusions before change.
@@ -51,6 +57,7 @@ A board move preserves tile inventory and changes state only on valid moves; tes
 - [source library](references/sources.md)
 - [full specialist role](references/specialist.md)
 - [mathematical-correctness](references/mathematical-correctness.md)
+- [integrated assurance record schema](references/assurance-record.schema.json)
 - [quality-gates](references/quality-gates.md)
 - [bug-report.schema.json](references/bug-report.schema.json)
 - [task-contract.schema.json](references/task-contract.schema.json)

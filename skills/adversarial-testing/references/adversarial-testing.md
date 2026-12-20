@@ -6,6 +6,21 @@ AURA assumes ordinary tests are incomplete and deliberately searches for counter
 
 It is not random chaos in the live application. Injected faults and code mutations run only in isolated test environments.
 
+## Adaptive campaign design
+
+Build an uncertainty map from the MCA contract, code changes, dependency boundaries and prior defects. Rank each uncertainty by impact, likelihood, observability and existing-check weakness. Spend the next test budget on the highest expected information gain—not the easiest test to generate.
+
+Use this loop:
+
+1. Select one uncertain invariant, transition or dependency failure.
+2. Choose the cheapest method capable of falsifying it.
+3. Run in an isolated, bounded fixture with replay data.
+4. If it fails, minimize and reproduce before expanding the campaign.
+5. If it survives, update uncertainty; do not call the property proved.
+6. Reallocate the remaining budget based on learned behavior.
+
+Compact work uses a few high-value boundary/sequence/fault probes. Standard work adds property, mutation and state-machine campaigns. Critical work adds independent reproduction, long-horizon/concurrency cases and qualified security or safety review where authorized.
+
 ## Methods
 
 | Method | Use | Caveat |
@@ -47,6 +62,20 @@ Always report numerator and denominator. A surviving mutant suggests a test gap,
 ## Independent surprise
 
 Use separate passes: blind investigator (contract + diff, no implementer diagnosis), adversarial tester (generated cases and sequences), QA (independent reproduction) and reviewer (integrated diff). Separate prompts do not guarantee statistical independence or correctness; evidence remains mandatory.
+
+## Counterexample packet
+
+Every confirmed AURA finding records:
+
+- contract/invariant ID and exact candidate identity;
+- minimal input or event sequence;
+- environment, seed, tool version and configuration;
+- expected versus observed behavior;
+- reproduction command or steps and repeat count;
+- impact, scope and preserved raw evidence;
+- regression check added after the fix.
+
+A crash without replay data is a lead, not a closed finding. A surviving mutant is a test-gap signal, not automatically a product defect. Flaky or environment-dependent results remain inconclusive until bounded reproduction separates harness failure from candidate failure.
 
 ## Defect lifecycle
 

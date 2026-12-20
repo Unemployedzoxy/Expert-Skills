@@ -1,0 +1,278 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/Unemployedzoxy/Expert-Skills/assurance-record.schema.json",
+  "title": "MCA-AURA-JEA assurance record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "record_id",
+    "candidate_identity",
+    "contract_id",
+    "risk_tier",
+    "state",
+    "mca",
+    "aura",
+    "jea",
+    "decision"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "record_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "candidate_identity": {
+      "type": "string",
+      "minLength": 1
+    },
+    "contract_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "risk_tier": {
+      "enum": [
+        "compact",
+        "standard",
+        "critical"
+      ]
+    },
+    "state": {
+      "enum": [
+        "scoped",
+        "contracted",
+        "implemented",
+        "challenged",
+        "judged",
+        "certified",
+        "revise",
+        "blocked"
+      ]
+    },
+    "mca": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "contract_version",
+        "hard_gate_ids",
+        "evidence_ids",
+        "result"
+      ],
+      "properties": {
+        "contract_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hard_gate_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "evidence_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "result": {
+          "enum": [
+            "pass",
+            "fail",
+            "blocked",
+            "inconclusive",
+            "not-run"
+          ]
+        }
+      }
+    },
+    "aura": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "strategy_ids",
+        "counterexample_ids",
+        "unresolved_count",
+        "result"
+      ],
+      "properties": {
+        "strategy_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "seeds": {
+          "type": "array",
+          "items": {
+            "type": [
+              "string",
+              "integer"
+            ]
+          }
+        },
+        "counterexample_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "result": {
+          "enum": [
+            "pass",
+            "fail",
+            "blocked",
+            "inconclusive",
+            "not-run"
+          ]
+        }
+      }
+    },
+    "jea": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "required",
+        "review_ids",
+        "abstentions",
+        "result"
+      ],
+      "properties": {
+        "required": {
+          "type": "boolean"
+        },
+        "rubric_digest": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "review_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "abstentions": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "result": {
+          "enum": [
+            "eligible",
+            "revise",
+            "needs-review",
+            "blocked",
+            "not-run"
+          ]
+        }
+      }
+    },
+    "decision": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "route",
+        "reasons"
+      ],
+      "properties": {
+        "route": {
+          "enum": [
+            "revise",
+            "blocked",
+            "needs-review",
+            "eligible-for-review",
+            "certified"
+          ]
+        },
+        "reasons": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "decision": {
+            "properties": {
+              "route": {
+                "const": "certified"
+              }
+            }
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "state": {
+            "const": "certified"
+          },
+          "mca": {
+            "properties": {
+              "result": {
+                "const": "pass"
+              }
+            }
+          },
+          "aura": {
+            "properties": {
+              "result": {
+                "const": "pass"
+              },
+              "unresolved_count": {
+                "const": 0
+              }
+            }
+          },
+          "jea": {
+            "oneOf": [
+              {
+                "properties": {
+                  "required": {
+                    "const": false
+                  },
+                  "result": {
+                    "const": "not-run"
+                  }
+                }
+              },
+              {
+                "properties": {
+                  "required": {
+                    "const": true
+                  },
+                  "result": {
+                    "const": "eligible"
+                  }
+                }
+              }
+            ]
+          }
+        }
+      }
+    }
+  ]
+}

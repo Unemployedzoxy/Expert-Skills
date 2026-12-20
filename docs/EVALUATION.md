@@ -13,6 +13,19 @@ Do not claim one-shot reliability without measurements. Run a fresh task with an
 
 Baseline vs skill runs must have comparable tooling. A test blocked by lack of editor/device/network is blocked, not failed implementation automatically. Record the scope honestly. Do not run destructive/production tests.
 
+## Integrated assurance benchmark
+
+Evaluate MCA, AURA and JEA both separately and as a pipeline on the same frozen candidate:
+
+1. Seed one objective contract violation, one sequence/fault defect and one semantic design weakness.
+2. Check MCA hard-gate detection and vacuity resistance.
+3. Check whether AURA selects a relevant campaign, produces a minimal replayable counterexample and avoids treating surviving tests as proof.
+4. Check whether JEA cites direct evidence, abstains on withheld evidence and refuses to average away the hard failure.
+5. Change the candidate identity and confirm stale AURA/JEA evidence cannot certify it.
+6. Validate the assurance record and verify that schema success alone is never reported as product success.
+
+Record false-pass rate, counterexample reproduction rate, evidence coverage, abstention precision, order consistency, time/cost and residual uncertainty. Compare compact, standard and critical modes.
+
 ## JEA evaluator benchmark
 
 Use the [judge calibration protocol](../skills/judgment/references/calibration.md) with independently labeled examples; compare baseline freeform judgments and JEA using hard-gate false-pass rates, agreement, abstention coverage and order consistency. The local script's tests verify decision logic, not real-world model judgment quality.

@@ -37,6 +37,18 @@ For multi-file, greenfield, cross-platform, architecture or complete-project tas
 
 Read [host capability map](references/cli-platforms.md) when starting on a new host or when tool availability is unclear. Use the native loader and actual exposed tools; no plugin, hook or runtime agent is implied. For substantial tasks apply [staged delivery](references/staged-delivery.md) and [test-first engineering](references/test-first.md), bundled here so a single workflow install suffices. If installed, expert-bootstrap, delivery-planning and test-first provide standalone versions. A small model can execute one plan row and one test loop at a time.
 
+## MCA → AURA → JEA assurance loop
+
+For substantial work, freeze one candidate identity and use one versioned contract throughout the assurance pass.
+
+1. **MCA contracts:** classify hard gates, invariants, quantitative bounds, semantic criteria and assumptions; define a trustworthy oracle and required evidence for each objective claim.
+2. **Implement:** build against the contract and preserve requirement-to-check traceability.
+3. **AURA challenges:** rank uncertainty and attack the highest-risk weakly observed behavior; minimize and preserve replayable counterexamples.
+4. **JEA judges:** only after objective challenges, evaluate remaining semantic criteria with a frozen atomic rubric, direct evidence and abstention.
+5. **Certify or route:** record each system separately. A hard failure cannot be averaged away; missing evidence cannot become pass; a changed candidate invalidates affected downstream results.
+
+Scale as compact, standard or critical using the system playbooks. For substantial work, validate the integrated record with [assurance record schema](references/assurance-record.schema.json).
+
 ## Complete-project execution
 1. Inventory target, tools and existing work. Map requested features to concrete deliverables and dependencies. Specify requirements and success checks, including run/build instructions and real core flows.
 2. Run the Researcher gate before selecting architecture, stack or visual direction. Collect the [research brief](references/RESEARCH_BRIEF.md), compare current directions and inspect exact reference implementations; resolve only blocking ambiguity. Do not start production edits until the brief and plan are ready or an explicit evidence fallback is recorded. Create contracts for shared interfaces before parallel implementation.
@@ -93,6 +105,7 @@ A request to add an offline setting: architect defines persistence, mobile imple
 - [source library](references/sources.md)
 - [full specialist role](references/specialist.md)
 - [mathematical-correctness](references/mathematical-correctness.md)
+- [integrated MCA/AURA/JEA assurance record schema](references/assurance-record.schema.json)
 - [adversarial-testing](references/adversarial-testing.md)
 - [delegation-protocol](references/delegation-protocol.md)
 - [quality-gates](references/quality-gates.md)
