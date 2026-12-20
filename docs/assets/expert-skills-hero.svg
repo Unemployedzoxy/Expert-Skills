@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Expert Skills</title>
+  <desc id="desc">Portable, reference-driven and verification-first engineering skills.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#070b14"/>
+      <stop offset="0.52" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#08131a"/>
+    </linearGradient>
+    <linearGradient id="line" x1="160" y1="0" x2="1040" y2="0">
+      <stop offset="0" stop-color="#7c8cff" stop-opacity="0"/>
+      <stop offset="0.28" stop-color="#7c8cff"/>
+      <stop offset="0.7" stop-color="#18b6a4"/>
+      <stop offset="1" stop-color="#18b6a4" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="translate(270 90) rotate(24) scale(420 240)">
+      <stop stop-color="#5967ff" stop-opacity=".20"/>
+      <stop offset="1" stop-color="#5967ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="teal" cx="0" cy="0" r="1" gradientTransform="translate(930 280) rotate(-155) scale(430 230)">
+      <stop stop-color="#18b6a4" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#18b6a4" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#9aa7bd" opacity=".14"/>
+    </pattern>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="360" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#violet)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#teal)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="27" fill="none" stroke="#aab4c8" stroke-opacity=".15"/>
+  <rect x="28" y="28" width="1144" height="304" rx="20" fill="url(#dots)" opacity=".8"/>
+
+  <g opacity=".34" filter="url(#soft)">
+    <path d="M170 248 C360 176 425 285 600 205 S870 120 1030 192" fill="none" stroke="#7c8cff" stroke-width="16"/>
+    <path d="M170 255 C350 195 470 282 620 226 S875 154 1030 210" fill="none" stroke="#18b6a4" stroke-width="12"/>
+  </g>
+
+  <text x="64" y="68" fill="#9aa7bd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3">OPEN SKILL LIBRARY / 51 SPECIALISTS</text>
+  <text x="1136" y="68" text-anchor="end" fill="#9aa7bd" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2">MCA · AURA · JEA</text>
+
+  <text x="600" y="166" text-anchor="middle" fill="#f4f7fb" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="66" font-weight="750" letter-spacing="9">EXPERT SKILLS</text>
+  <rect x="245" y="194" width="710" height="2" rx="1" fill="url(#line)"/>
+  <text x="600" y="232" text-anchor="middle" fill="#aeb9ca" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="19" letter-spacing="1.4">RESEARCH  →  ADAPT  →  BUILD  →  CHALLENGE  →  JUDGE</text>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">
+    <rect x="323" y="273" width="154" height="38" rx="19" fill="#7c8cff" fill-opacity=".09" stroke="#7c8cff" stroke-opacity=".42"/>
+    <text x="400" y="297" text-anchor="middle" fill="#c7ceff">PORTABLE</text>
+    <rect x="497" y="273" width="206" height="38" rx="19" fill="#f3a952" fill-opacity=".07" stroke="#f3a952" stroke-opacity=".38"/>
+    <text x="600" y="297" text-anchor="middle" fill="#f5c887">REFERENCE-DRIVEN</text>
+    <rect x="723" y="273" width="154" height="38" rx="19" fill="#18b6a4" fill-opacity=".08" stroke="#18b6a4" stroke-opacity=".42"/>
+    <text x="800" y="297" text-anchor="middle" fill="#8de3d8">VERIFIED</text>
+  </g>
+</svg>

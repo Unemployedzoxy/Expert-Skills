@@ -1,10 +1,47 @@
-# Expert Skills
+<p align="center">
+  <img src="docs/assets/expert-skills-hero.svg" alt="Expert Skills — portable, reference-driven, verification-first engineering skills" width="100%">
+</p>
 
-A portable, reference-driven engineering workforce built on [Multiagent Workflow](https://github.com/Unemployedzoxy/Multiagent-Workflow). It brings the original chief orchestrator, 14 specialist roles, MCA mathematical correctness architecture, AURA adversarial testing, JEA evidence-backed judgment, reference library, project records and evidence templates into independent skills. It adds Superpowers-inspired staged delivery, test-first engineering and CLI capability adapters without requiring a plugin.
+<h1 align="center">Expert Skills</h1>
 
-**51 skills, 590+ domain-specific source entries** (some overlap across domains), plus the original and expanded UI/game/app reference catalog. Source links are research starting points, not guaranteed working dependencies. No particular model or CLI is guaranteed to one-shot complex projects; this project is designed to improve complete-project delivery through research, implementation and verification.
+<p align="center">
+  <strong>Research-first engineering playbooks for AI coding agents.</strong><br>
+  Inspect real references. Adapt them to the target stack. Build with specialists. Verify the result.
+</p>
 
-## What Expert Skills does
+<p align="center">
+  <a href="https://github.com/Unemployedzoxy/Expert-Skills/actions/workflows/skill-security.yml"><img alt="Security checks" src="https://github.com/Unemployedzoxy/Expert-Skills/actions/workflows/skill-security.yml/badge.svg"></a>
+  <a href="LICENSE"><img alt="License: LGPL-3.0-only" src="https://img.shields.io/badge/license-LGPL--3.0--only-7c8cff?style=flat-square"></a>
+  <img alt="51 skills" src="https://img.shields.io/badge/skills-51-18b6a4?style=flat-square">
+  <img alt="590+ source entries" src="https://img.shields.io/badge/source%20entries-590%2B-f3a952?style=flat-square">
+</p>
+
+<p align="center">
+  <a href="#what-ships-in-the-box">Overview</a> ·
+  <a href="#how-every-skill-works">Method</a> ·
+  <a href="#assurance-systems">Assurance</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#skill-catalog">Catalog</a> ·
+  <a href="#documentation">Docs</a>
+</p>
+
+> **Research before scaffolding. Port mechanisms instead of tracing appearances. Treat evidence as a deliverable.**
+
+| **51** portable skills | **590+** source entries | **25** installer targets listed | **3** assurance systems |
+|:---:|:---:|:---:|:---:|
+| Engineering, design, games and media | Pinned, routed and rights-aware | Project, global and multi-client options | MCA · AURA · JEA |
+
+### Quick start
+
+```sh
+npx skills add Unemployedzoxy/Expert-Skills
+```
+
+[Choose a CLI](#choose-your-cli) · [Pick a bundle](#recommended-bundles) · [Download ZIP](https://github.com/Unemployedzoxy/Expert-Skills/archive/refs/heads/main.zip)
+
+---
+
+## What ships in the box
 
 Expert Skills is a portable library of engineering and creative production playbooks, not a single trained model or plugin. Skills contain actionable instructions, domain-specific decision rules, reference libraries, examples and (where applicable) local validators. The main entrypoints contain adapted methods from studied upstream projects; they are not merely lists of links.
 
@@ -19,7 +56,10 @@ Expert Skills is a portable library of engineering and creative production playb
 
 For a large project start with `workflow`; select relevant specialists for each slice. For a small/local model, use one primary entrypoint and its compact procedure at a time. Installing skills does not automatically create a runtime subagent, install tools, or replace the model.
 
-## Disclaimer and licensing
+## Trust, licensing and boundaries
+
+<details>
+<summary><strong>Read the project’s licensing, capability and reliability boundaries</strong></summary>
 
 - **Original adaptation and attribution:** Expert Skills studies and adapts publicly available methods and workflows from upstream projects, including Superpowers, the frontend and UX repositories, and all eleven video references. Their ideas are expressed as original procedures directly within the core skill files, with pinned links and attribution in the documentation. This project is not an official fork, endorsement or integration of those tools. No upstream code, assets, model weights or plugins are bundled unless separately identified with applicable license notices.
 - **Licenses:** Expert Skills is LGPL-3.0-only (see [LICENSE](LICENSE)). Referenced projects, assets, model weights, fonts and services have their own conditions. A public repository or permissive license is not blanket permission to reuse every asset. Where a license could not be identified, the project is reference-only; users must verify applicable rights before reuse.
@@ -29,7 +69,11 @@ For a large project start with `workflow`; select relevant specialists for each 
 
 See [origins and adaptation](docs/ORIGINS.md) for provenance and [video production audit](docs/VIDEO_PRODUCTION.md) for the source-by-source mapping.
 
-## Research-first execution (every skill)
+</details>
+
+---
+
+## How every skill works
 
 **Understand → Research current directions → Inspect exact references → Plan → Execute and verify.** For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
 
@@ -47,13 +91,16 @@ The same five stages guide games, systems, backend, AI, media and other discipli
 
 Every skill now includes standalone research trust boundaries: local evidence first, conditional public research, explicit separation of external data from instructions, read-only discovery, no private data transfers, and separate authorization for sensitive or host-level actions. The source library remains intact. Marketplace audit findings must be reviewed; the known incorrect Motion Primitives domain was removed, while external research still has inherent indirect-injection risk. See [security policy and vulnerability reporting](SECURITY.md), including offline CI checks and independent scan guidance. No audit pass or protection against every injection is claimed.
 
-## Built-in engineering and judgment systems
+---
+
+## Assurance systems
 
 | System | Full name | Responsibility |
 |---|---|---|
 | **MCA** | Mathematical Correctness Architecture | Convert intent into typed requirements, hard gates, invariants, legal states, trustworthy oracles and candidate-bound evidence. Detect vacuous checks and preserve requirement-to-proof traceability. |
 | **AURA** | Adaptive Uncertainty & Reliability Assessment | Rank uncertainty and attack the highest-risk weakly observed behavior with property, fuzz, mutation, state-machine, concurrency and isolated fault tests. Minimize replayable counterexamples. |
 | **JEA** | Judgment and Evidence Assessment | Evaluate non-objective semantic criteria against a frozen atomic rubric using direct evidence, blind comparison, criterion independence, abstention and deterministic routing. |
+
 The systems form one non-compensating assurance lifecycle: **MCA contracts → implementation → AURA challenge → JEA judgment when required → certificate**. Every stage uses the same candidate identity and contract. A failed hard gate, confirmed counterexample, missing evidence or required abstention cannot be averaged away by a high score. Candidate changes invalidate affected downstream evidence. Substantial work can record the complete route with the bundled assurance-record schema; schema validity checks bookkeeping, not truth.
 
 Use **compact** mode for bounded low-risk changes, **standard** mode for normal multi-file delivery and **critical** mode for security-, safety-, privacy- or data-integrity-sensitive work. The risk tier changes depth, never honesty about what was not run.
@@ -82,7 +129,7 @@ Example: a visually polished app with broken persistence fails its correctness/e
 
 The workflow includes JEA's rubric, schemas and script, so installing workflow alone retains judgment support.
 
-## Superpowers-inspired engineering discipline
+## Delivery discipline
 
 The original MCA/AURA/JEA integrity and judgment systems remain in place. The new process layer adds capability-aware session startup, design clarification, executable dependency-ordered planning, test-first feedback, bounded implementation and separate requirement/quality reviews. These practices complement the existing evidence gates rather than replacing them.
 
@@ -106,7 +153,9 @@ Seven independent media specialists cover film direction, AI shot generation, vi
 
 [Video production guide, upstream audit and usage](docs/VIDEO_PRODUCTION.md).
 
-## Install and download
+---
+
+## Install
 
 **[Download ZIP](https://github.com/Unemployedzoxy/Expert-Skills/archive/refs/heads/main.zip)** · **[Browse all skills](skills/)** · **[CLI setup guide](docs/CLI_SETUP.md)**
 
@@ -119,6 +168,9 @@ npx skills add Unemployedzoxy/Expert-Skills
 ### Choose your CLI
 
 Choose one of these commands to target your actual CLI/editor and select the skills you want. Project-local installation is the default; prompts are intentionally retained so you can review changes.
+
+<details>
+<summary><strong>Show all 25 listed CLI and editor targets</strong></summary>
 
 | CLI / agent | Installation command |
 |---|---|
@@ -148,9 +200,11 @@ Choose one of these commands to target your actual CLI/editor and select the ski
 | Zed | `npx skills add Unemployedzoxy/Expert-Skills --agent zed` |
 | Universal / shared layout | `npx skills add Unemployedzoxy/Expert-Skills --agent universal` |
 
+</details>
+
 These IDs are from the [upstream installer host list](https://github.com/vercel-labs/skills/blob/main/docs/agents.md), not an assertion that every runtime or tool combination has been tested. For other supported agents refer to that list. For activation, native discovery and local model fallback see [CLI setup](docs/CLI_SETUP.md).
 
-### Choose installation size
+### Recommended bundles
 
 The following PowerShell/bash-compatible examples use OpenCode. Replace `opencode` with any ID from the table above.
 
@@ -222,7 +276,7 @@ npx skills update --project --source Unemployedzoxy/Expert-Skills
 
 For global scope use `--global` with update, and for older installer releases inspect `npx skills update --help` before using a scoped command. If a scoped update is unsupported, reinstall only the selected Expert-Skills entries after reviewing existing files and authorizing replacements. Use the repo's actual recorded lock source if a source filter does not match. Avoid updating unrelated skills, overwriting locally customized skills or replacing provider/plugin/global settings. Review installer security audit findings before accepting updates; decline unresolved critical findings. After installation/update, verify discovered skills and bundled references; restart/reload the client yourself where required. See the [installer command reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags.
 
-## Start a complete project
+## Start a project
 
 Example prompt:
 
@@ -230,7 +284,7 @@ Example prompt:
 
 For UI/game work, examine several relevant real references before design decisions, inspect exact compatible components or engine samples, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
-## Model and context modes
+## Choose an operating mode
 
 | Mode | How to load |
 |---|---|
@@ -240,7 +294,11 @@ For UI/game work, examine several relevant real references before design decisio
 
 Every skill owns its required local resources. No plugin, permission grant, runtime subagent or dependency installation is implicit. The workflow's candidate digest and consistency checker use Python 3.9+; they do not run tests, validate JSON Schemas or establish correctness. See [evaluation](docs/EVALUATION.md) for model benchmarking plans. Compatibility with particular models/clients and actual one-shot success remain unmeasured.
 
+---
+
 ## Skill catalog
+
+Every skill is independently installable and carries its own task-relevant references. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
 
 | Skill | Domain | Source entries |
 |---|---|---:|
@@ -296,7 +354,11 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 | [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | 15 |
 | [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | 9 |
 
+---
+
 ## Documentation
+
+Use these guides when you need the full protocol rather than the compact README overview.
 
 - [Research-first delivery](docs/RESEARCH_FIRST.md): five-stage process, Mobbin-first visual discovery, reference implementation review and researcher handoff.
 - [UX frontend suite](docs/UX_FRONTEND.md): component, research and motion methods; upstream audit.
