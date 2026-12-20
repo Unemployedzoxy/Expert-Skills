@@ -2,7 +2,7 @@
 
 ## Goal
 
-Reduce unnecessary model context and calls without reducing verification, correctness, clarity or safety. Token minimization is not permission to skip required checks.
+Reduce unnecessary model context and calls without reducing verification, correctness, clarity or safety. Token minimization is not permission to skip required checks or the Researcher gate. Avoid duplicate research, but never shortcut relevant source inspection solely for speed; depth follows the task and uncertainty.
 
 ## Deterministic first
 

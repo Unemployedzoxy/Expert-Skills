@@ -4,6 +4,10 @@
 
 Delegate when distinct expertise, independent review/test design or separable module work justifies context and coordination cost. Do not spawn agents for trivial edits or duplicate investigations.
 
+## Researcher before implementation
+
+For substantial new or redesigned work, assign a bounded read-only research packet before implementation assignments. Include the user request, target, decision questions, platform, expected source categories, required observations, trust boundaries and [research brief](RESEARCH_BRIEF.md) output. Review evidence and choose direction before distributing disjoint implementation slices. If actual delegation is unavailable, run the same pass sequentially. No production edit in the research role.
+
 ## Task packet
 
 Include objective/outcome, task-contract ID and invariants, relevant files/decisions, named owner, allowed files, exclusions, interfaces/dependencies, artifacts, acceptance checks, tests, risk and stop conditions. Use templates/TASK_CONTRACT.md for substantial work.

@@ -2,7 +2,7 @@
 
 ## Decision and implementation
 
-Define decision and search terms from project constraints. Consult version-matched official docs and release notes first, then source repositories and actual call sites/tests, then maintained community examples. For material decisions inspect at least two feasible implementations if available; cite exact source paths/commit/date, compatibility, license, maintenance and what was observed. UI reference workflow: choose references for layout, interaction, art or component implementation separately; synthesize original design; do not copy proprietary screen/assets. Distinguish marketing claims from implementation proof. If browsing unavailable, proceed with available source and label gaps. Return actionable reference matrix and next verification steps.
+Define decision and search terms from project constraints. Consult version-matched official docs and release notes first, then source repositories and actual call sites/tests, then maintained community examples. For material decisions inspect at least two feasible implementations if available; cite exact source paths/commit/date, compatibility, license, maintenance and what was observed. UI reference workflow: begin external discovery with Mobbin for real web/mobile flows; then choose distinct references for layout, interaction, art and exact component implementation; synthesize original design; do not copy proprietary screen/assets. Distinguish marketing claims from implementation proof. If browsing unavailable, proceed with available source and label gaps. Return the [research brief](RESEARCH_BRIEF.md) and actionable reference matrix before the implementation plan.
 
 ## Execution notes
 

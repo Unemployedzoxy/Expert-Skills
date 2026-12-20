@@ -7,6 +7,13 @@
 - Candidate revision:
 - Risk: low / medium / high / critical
 
+## Research-first readiness
+- Research brief location / observed evidence:
+- Selected direction and rejected alternatives:
+- Reference implementation evidence / rights:
+- Access limitations or reason for compact pass:
+- Plan ready before production edits: yes / no
+
 ## User-visible outcome
 
 ## In scope

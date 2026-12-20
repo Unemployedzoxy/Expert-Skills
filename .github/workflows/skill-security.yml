@@ -21,5 +21,5 @@ jobs:
         run: python3 scripts/validate_catalog.py
       - name: Validate security boundaries and reference URLs
         run: python3 scripts/validate_security.py
-      - name: Test security regressions
+      - name: Test security and research workflow regressions
         run: python3 -m unittest discover -s tests -v

@@ -1,4 +1,6 @@
 ## Research procedure
+
+Mobbin is the first external visual-discovery source for every substantial web/mobile interface, before component galleries or design selection. Consult the [research brief](RESEARCH_BRIEF.md), record current observations, then compare implementable original directions and plan before production edits. Official platform docs govern implementation.
 1. State the decision, target users, scenario, task and evidence needed. Separate observed user needs from assumptions; if no real research exists, label personas and journey maps hypotheses.
 2. Choose a method suited to the question: interview/field observation for needs; moderated task test for barriers; telemetry or survey for frequency and reported attitudes; controlled experiment only with a safe, valid measurement plan. Do not invent participant data.
 3. Inspect 3–5 relevant, contrasting permitted references. Start with Mobbin websites or iOS for full user journeys when available, choose one official platform pattern and one implementation reference. Prioritize tasks over popularity or screenshots. Record exact pages and what was actually observed; if access is blocked use public docs, supplied screenshots or existing app sources.

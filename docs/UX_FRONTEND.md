@@ -1,5 +1,9 @@
 # UX, frontend and component research suite
 
+## Mobbin-first discovery
+
+For new or substantively redesigned web/mobile interfaces, the Researcher starts external visual discovery with Mobbin before choosing design direction. Inspect real recent relevant websites/screens and user journeys, then compare current patterns with platform conventions. After that, inspect exact components from the other sources in this document, verify their implementation/license and create an original plan. Do not prescribe one effect or treat every gallery as open source. If access is unavailable, use verified public alternatives and record the limitation. See [research-first delivery](RESEARCH_FIRST.md).
+
 Three standalone specialists add research, design system/component discovery and evidence-based audit. The main workflow, frontend, UI design, mobile, native platform, accessibility, QA and research entrypoints directly carry adapted procedures. The UI catalogs bundled with all visual specialists include the new reference families.
 
 ## Upstream methods and provenance

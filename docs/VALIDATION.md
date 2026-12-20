@@ -12,3 +12,7 @@ Run `python -m unittest discover -s skills/video-production/tests -v` for the pr
 ## Security regression checks
 
 Run `python scripts/validate_security.py` and `python -m unittest discover -s tests -v`. These offline checks cover the known domain typo, malformed/reference URLs and required trust-boundary statements in standalone skills and reference catalogues. They do not detect all prompt injection or test real agent compliance. GitHub Actions runs them together with structural validation; consult [SECURITY.md](../SECURITY.md) for manual review and independent scanner guidance.
+
+## Research-first instruction regressions
+
+The root test suite also checks the ordered five-stage gate and per-domain evidence lens in every standalone skill, Mobbin-first routing and fallback in visual skills, and identical bundled researcher briefs. These assertions verify the prompt structure, not real agent behavior. Test actual CLI/model compliance with the evaluation protocol.

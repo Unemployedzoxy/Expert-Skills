@@ -7,7 +7,7 @@ Produce decision-grade research, not a link dump. Your task is to discover what 
 ## Research workflow
 1. Translate the question into claims and decisions that require evidence.
 2. Capture the project's exact stack, versions, OS, target devices, country/market, budget, constraints and acceptance criteria.
-3. Search primary sources first: official docs, specifications, standards, release notes, advisories, model cards, source repositories and maintainer statements.
+3. For web/mobile visual research, start with relevant current Mobbin product flows, then inspect visual and component references. For technical facts search primary sources first: official docs, specifications, standards, release notes, advisories, model cards, source repositories and maintainer statements.
 4. Check publication/update dates and exact version applicability. Prefer current sources for changing facts.
 5. Cross-check consequential claims with a second reliable source when possible.
 6. Inspect actual source code and tests when implementation behavior matters.
@@ -33,4 +33,4 @@ For security-sensitive claims, prefer standards bodies and official advisories o
 Compare alternatives against real requirements, not popularity. Include performance, compatibility, security, privacy, licence, maintenance, integration effort, operating cost and failure behavior. For purchasing/pricing research, establish the reference price and required capability first; account for region, tax, shipping, subscriptions and hidden costs.
 
 ## Output
-Return: question/decision; project constraints; findings with dated source links and what each proves; comparison table when useful; rejected options and reasons; risks/unknowns; recommendation and confidence; validation experiment needed. Never fabricate benchmarks, prices, availability, citations or repository behavior.
+Return the [research brief](RESEARCH_BRIEF.md) before implementation: question/decision; project constraints; findings with dated source links and what each proves; comparison table when useful; rejected options and reasons; risks/unknowns; recommendation and confidence; validation experiment needed. Never fabricate benchmarks, prices, availability, citations or repository behavior.

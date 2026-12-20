@@ -29,6 +29,14 @@ For a large project start with `workflow`; select relevant specialists for each 
 
 See [origins and adaptation](docs/ORIGINS.md) for provenance and [video production audit](docs/VIDEO_PRODUCTION.md) for the source-by-source mapping.
 
+## Research-first execution (every skill)
+
+**Understand → Research current directions → Inspect exact references → Plan → Execute and verify.** For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
+
+For new or meaningfully redesigned web and mobile UI, **Mobbin is the first external visual-discovery source**: inspect actual relevant [website examples](https://mobbin.com/discover/sites/latest) or [mobile flows](https://mobbin.com/discover/apps/ios/latest) before choosing visual direction. Then inspect targeted component/motion references and compatible licensed implementation code. Compare alternatives and plan an original design. Do not hard-code a fashionable visual treatment or mistake a gallery screenshot for open-source code. When access is unavailable, record limitations and use accessible real product references. Official version-matched docs remain primary for technical correctness.
+
+The same five stages guide games, systems, backend, AI, media and other disciplines using their appropriate current-source evidence. Small bounded fixes use a concise relevant evidence pass; no unrelated trend search is required. See the [research-first guide](docs/RESEARCH_FIRST.md) and [research brief template](skills/research/references/RESEARCH_BRIEF.md). This is a prompt-level gate, not an automatic enforcement plugin.
+
 ## Security and external references
 
 Every skill now includes standalone research trust boundaries: local evidence first, conditional public research, explicit separation of external data from instructions, read-only discovery, no private data transfers, and separate authorization for sensitive or host-level actions. The source library remains intact. Marketplace audit findings must be reviewed; the known incorrect Motion Primitives domain was removed, while external research still has inherent indirect-injection risk. See [security policy and vulnerability reporting](SECURITY.md), including offline CI checks and independent scan guidance. No audit pass or protection against every injection is claimed.
@@ -43,7 +51,9 @@ Every skill now includes standalone research trust boundaries: local evidence fi
 
 ```mermaid
 flowchart TD
-    A[User requirements] --> B[MCA: contract and gates]
+    A[User requirements] --> R[Researcher: current directions]
+    R --> S[Exact reference implementations]
+    S --> B[MCA: contract and gates]
     B --> P[Dependency-ordered plan and test-first checks]
     P --> C[Specialist implementation]
     C --> D[Deterministic tests and AURA challenges]
@@ -207,9 +217,9 @@ For global scope use `--global` with update, and for older installer releases in
 
 Example prompt:
 
-> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Load the full specialist guidance and version-appropriate reference libraries for consequential decisions. Create a task contract and dependency-ordered plan, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
+> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Run the Researcher gate: study current directions and exact reference implementations (Mobbin first for new web/mobile visuals); hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
 
-For UI/game work, inspect several references for distinct design/implementation principles, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
+For UI/game work, examine several relevant real references before design decisions, inspect exact compatible components or engine samples, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
 ## Model and context modes
 
@@ -279,6 +289,7 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 ## Documentation
 
+- [Research-first delivery](docs/RESEARCH_FIRST.md): five-stage process, Mobbin-first visual discovery, reference implementation review and researcher handoff.
 - [UX frontend suite](docs/UX_FRONTEND.md): component, research and motion methods; upstream audit.
 - [Video production suite](docs/VIDEO_PRODUCTION.md): pipeline, installation and eleven source revisions.
 - [CLI setup and host capability guidance](docs/CLI_SETUP.md).
