@@ -1,0 +1,3 @@
+# Markdown is the primary source format for this skill library.
+*.md linguist-detectable=true
+*.md linguist-documentation=false
