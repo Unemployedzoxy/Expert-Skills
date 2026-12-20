@@ -14,7 +14,15 @@ The Researcher produces a dated [research brief](../skills/research/references/R
 
 For a new site, web app, native screen or substantive UI redesign, first inspect the user's existing project and request. Then start the external visual discovery with [Mobbin websites](https://mobbin.com/discover/sites/latest), [Mobbin iOS](https://mobbin.com/discover/apps/ios/latest) or [public site exploration](https://mobbin.com/explore/sites). Seek relevant actual screens and task flows, compare multiple examples, note recency, and distinguish observations from style inference. Use Android/Apple/platform guidance for native behavior. If Mobbin is unavailable or inaccessible, record that and consult accessible real product pages, maintained open-source apps or supplied authorized screenshots. Do not bypass login, payment or access restrictions.
 
-Then search reference libraries for the exact required components, animations, graphics, and behaviors, and inspect the actual implementation and license. A gallery is not necessarily an open-source project. Mobbin's materials have their own [terms](https://mobbin.com/terms); use them for inspiration and transferable principles rather than copying distinctive designs. Reuse only properly authorized code/assets with applicable notices. Create a coherent original direction rather than combining arbitrary effects. Current design styles change; inspect current examples at task time instead of mandating a motif like dot-matrix or particle effects.
+Treat sources as a routed stack, not one flat inspiration list:
+
+1. **Mobbin and real products:** journey, hierarchy, navigation, state and platform-pattern evidence.
+2. **Visual-direction sources:** typography, spacing, layout, art direction and interaction tone.
+3. **Component sources:** exact behavior and implementation candidates only after the brief identifies a need.
+4. **Motion/3D sources:** purposeful transitions, feedback, shaders or assets with performance and rights checks.
+5. **Official documentation and dependency evidence:** technical correctness, compatibility, maintenance and security.
+
+Then search the routed reference libraries for the exact required components, animations, graphics, and behaviors, and inspect the actual implementation and license. A gallery is not necessarily an open-source project. Mobbin's materials have their own [terms](https://mobbin.com/terms); use them for inspiration and transferable principles rather than copying distinctive designs. Reuse only properly authorized code/assets with applicable notices. Create a coherent original direction rather than combining arbitrary effects. Current design styles change; inspect current examples at task time instead of mandating a motif like dot-matrix or particle effects.
 
 ## Every other domain
 
