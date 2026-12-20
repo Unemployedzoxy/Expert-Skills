@@ -277,14 +277,14 @@ Review existing same-name skills and installation locations before confirming, e
 
 ### Check and update
 
-For recent installer versions supporting `--source`, check and update only this repository's tracked project skills (review local edits and scope first):
+For recent installer versions supporting `--source`, check and update only this repository's tracked globally installed skills (review local edits and scope first):
 
 ```sh
 npx skills check --source Unemployedzoxy/Expert-Skills
-npx skills update --project --source Unemployedzoxy/Expert-Skills
+npx skills update --global --source Unemployedzoxy/Expert-Skills
 ```
 
-For global scope use `--global` with update, and for older installer releases inspect `npx skills update --help` before using a scoped command. If a scoped update is unsupported, reinstall only the selected Expert-Skills entries after reviewing existing files and authorizing replacements. Use the repo's actual recorded lock source if a source filter does not match. Avoid updating unrelated skills, overwriting locally customized skills or replacing provider/plugin/global settings. Review installer security audit findings before accepting updates; decline unresolved critical findings. After installation/update, verify discovered skills and bundled references; restart/reload the client yourself where required. See the [installer command reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags.
+For project-local installations, run from the project directory and use `npx skills update --project --source Unemployedzoxy/Expert-Skills` instead, and for older installer releases inspect `npx skills update --help` before using a scoped command. If a scoped update is unsupported, reinstall only the selected Expert-Skills entries after reviewing existing files and authorizing replacements. Use the repo's actual recorded lock source if a source filter does not match. Avoid updating unrelated skills, overwriting locally customized skills or replacing provider/plugin/global settings. Review installer security audit findings before accepting updates; decline unresolved critical findings. After installation/update, verify discovered skills and bundled references; restart/reload the client yourself where required. See the [installer command reference](https://github.com/vercel-labs/skills/blob/main/docs/commands.md) for version-specific flags.
 
 ## Start a project
 
