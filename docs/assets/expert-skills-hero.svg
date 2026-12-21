@@ -1,131 +1,65 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
-  <title id="title">Expert Skills</title>
-  <desc id="desc">A dimensional technical banner for a portable, reference-driven and verification-first skill library.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#050813"/>
-      <stop offset=".48" stop-color="#0a1020"/>
-      <stop offset="1" stop-color="#07161a"/>
-    </linearGradient>
-    <radialGradient id="violet" cx="0" cy="0" r="1" gradientTransform="translate(250 145) rotate(26) scale(520 330)">
-      <stop stop-color="#6976ff" stop-opacity=".24"/>
-      <stop offset="1" stop-color="#6976ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="teal" cx="0" cy="0" r="1" gradientTransform="translate(980 370) rotate(-155) scale(520 300)">
-      <stop stop-color="#12c6ad" stop-opacity=".20"/>
-      <stop offset="1" stop-color="#12c6ad" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="edge" x1="230" y1="0" x2="970" y2="0">
-      <stop stop-color="#7c8cff" stop-opacity="0"/>
-      <stop offset=".22" stop-color="#7c8cff"/>
-      <stop offset=".72" stop-color="#18b6a4"/>
-      <stop offset="1" stop-color="#18b6a4" stop-opacity="0"/>
-    </linearGradient>
-    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#b7c0ff" stop-opacity=".55"/>
-      <stop offset="1" stop-color="#6271ff" stop-opacity=".16"/>
-    </linearGradient>
-    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
-      <stop stop-color="#5f6eff" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#28366f" stop-opacity=".13"/>
-    </linearGradient>
-    <linearGradient id="cubeRight" x1="0" y1="0" x2="1" y2="1">
-      <stop stop-color="#21d6bd" stop-opacity=".34"/>
-      <stop offset="1" stop-color="#0e554f" stop-opacity=".11"/>
-    </linearGradient>
-    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1.25" fill="#aab5cb" opacity=".13"/>
-    </pattern>
-    <filter id="farBlur" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="20"/>
-    </filter>
-    <filter id="nearBlur" x="-35%" y="-35%" width="170%" height="170%">
-      <feGaussianBlur stdDeviation="7"/>
-    </filter>
-    <filter id="textShadow" x="-30%" y="-50%" width="160%" height="210%">
-      <feDropShadow dx="0" dy="16" stdDeviation="18" flood-color="#000814" flood-opacity=".58"/>
-    </filter>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="5" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-
-  <rect width="1200" height="520" rx="34" fill="url(#bg)"/>
-  <rect width="1200" height="520" rx="34" fill="url(#violet)"/>
-  <rect width="1200" height="520" rx="34" fill="url(#teal)"/>
-  <rect x="1" y="1" width="1198" height="518" rx="33" fill="none" stroke="#bbc5d8" stroke-opacity=".16"/>
-  <rect x="30" y="30" width="1140" height="460" rx="25" fill="url(#dots)"/>
-
-  <!-- distant atmosphere -->
-  <g filter="url(#farBlur)" opacity=".36">
-    <ellipse cx="218" cy="190" rx="170" ry="112" fill="#5e6cff"/>
-    <ellipse cx="990" cy="350" rx="190" ry="112" fill="#10bfa8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="610" viewBox="0 0 1440 610" role="img" aria-labelledby="title desc">
+<title id="title">Expert Skills</title><desc id="desc">Research-first engineering skill library. 52 specialist skills, 1,311 reference entries, and three complementary assurance systems.</desc>
+<defs>
+  <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171b23"/><stop offset=".7" stop-color="#10131a"/><stop offset="1" stop-color="#080a10"/></linearGradient>
+  <linearGradient id="steel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e9ece5"/><stop offset=".42" stop-color="#a9b4b0"/><stop offset="1" stop-color="#4e605d"/></linearGradient>
+  <linearGradient id="jade" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#defca1"/><stop offset=".55" stop-color="#9ce36c"/><stop offset="1" stop-color="#37783f"/></linearGradient>
+  <linearGradient id="amber" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbe2b1"/><stop offset=".5" stop-color="#cb9d69"/><stop offset="1" stop-color="#795043"/></linearGradient>
+  <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#9da6ae" stroke-opacity=".09"/></pattern>
+  <filter id="shadow" x="-30%" y="-35%" width="175%" height="190%"><feGaussianBlur stdDeviation="13"/></filter>
+  <filter id="near" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="8"/></filter>
+  <clipPath id="frame"><rect width="1440" height="610" rx="22"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1440" height="610" fill="url(#paper)"/>
+  <path d="M740 0H1440V610H740Z" fill="url(#grid)"/>
+  <path d="M720 570L1150 180L1530 390M800 610L1210 240L1510 390M950 610L1270 320L1540 465" fill="none" stroke="#8d9a9d" opacity=".17"/>
+  <rect x="38" y="38" width="1364" height="534" rx="10" fill="none" stroke="#474c52"/>
+  <path d="M70 101H662" stroke="#47514e"/>
+  <g font-family="DejaVu Sans, Arial, sans-serif">
+    <text x="72" y="83" font-size="17" font-weight="700" letter-spacing="3" fill="#a6eb79">OPEN-SOURCE AGENT SKILL LIBRARY</text>
+    <text x="67" y="237" font-size="113" font-weight="800" letter-spacing="-6" fill="#eef1e9">EXPERT</text>
+    <text x="67" y="346" font-size="113" font-weight="800" letter-spacing="-6" fill="#eef1e9">SKILLS<tspan fill="#a6eb79">.</tspan></text>
+    <text x="73" y="400" font-size="26" font-weight="500" fill="#b5c0bb">Research first. Build with evidence.</text>
+    <text x="73" y="435" font-size="26" font-weight="500" fill="#b5c0bb">Verify what matters.</text>
+    <path d="M72 474H663" stroke="#47514e"/>
+    <g fill="#edf1e9" font-size="34" font-weight="700"><text x="72" y="523">52</text><text x="262" y="523">1,311</text><text x="487" y="523">3</text></g>
+    <g fill="#aeb8b4" font-size="14" font-weight="600" letter-spacing="1.3"><text x="72" y="548">SPECIALIST SKILLS</text><text x="262" y="548">REFERENCE ENTRIES</text><text x="487" y="548">ASSURANCE SYSTEMS</text></g>
   </g>
-
-  <!-- rear technical grid -->
-  <g fill="none" stroke="#9ca8bd" stroke-opacity=".12">
-    <path d="M120 392 L600 112 L1080 392 L600 485 Z"/>
-    <path d="M230 392 L600 178 L970 392 L600 462 Z"/>
-    <path d="M340 392 L600 242 L860 392 L600 438 Z"/>
-    <path d="M600 112 V485 M120 392 H1080"/>
-    <path d="M360 252 L840 452 M840 252 L360 452"/>
+  <!-- Physical, stacked isometric plates. -->
+  <g transform="translate(1035 294) scale(.94)">
+    <path d="M-242 149L61 20L326 155L24 291Z" fill="#000" opacity=".72" filter="url(#shadow)"/>
+    <g transform="translate(0 124)">
+      <path d="M-204 -33L30 -139L251 -36L18 75Z" fill="url(#amber)" stroke="#dfb78e" stroke-width="1.5"/>
+      <path d="M-204 -33L18 75V117L-204 8Z" fill="#69483b" stroke="#a77c5a" stroke-width="1"/>
+      <path d="M18 75L251 -36V6L18 117Z" fill="#473630" stroke="#ac815f" stroke-width="1"/>
+      <path d="M-165 -29L30 -118L212 -33L18 57Z" fill="none" stroke="#ffddb4" opacity=".65"/>
+      <text x="-168" y="0" transform="rotate(26 -168 0)" fill="#ffe4c5" font-family="DejaVu Sans,Arial,sans-serif" font-weight="800" font-size="24">JEA</text>
+      <path d="M33 94L235 -2" stroke="#cf9a6d" opacity=".8" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 0)">
+      <path d="M-204 -33L30 -139L251 -36L18 75Z" fill="url(#jade)" stroke="#d7f9b1" stroke-width="1.5"/>
+      <path d="M-204 -33L18 75V118L-204 8Z" fill="#3c743c" stroke="#8ac879" stroke-width="1"/>
+      <path d="M18 75L251 -36V7L18 118Z" fill="#23472f" stroke="#7ebb68" stroke-width="1"/>
+      <path d="M-165 -29L30 -118L212 -33L18 57Z" fill="none" stroke="#efffd9" opacity=".7"/>
+      <path d="M-122 -45L29 -111L160 -51L9 18Z" fill="#142f20" opacity=".12"/>
+      <text x="-168" y="0" transform="rotate(26 -168 0)" fill="#ecffda" font-family="DejaVu Sans,Arial,sans-serif" font-weight="800" font-size="24">AURA</text>
+      <path d="M33 94L235 -2" stroke="#b9e995" opacity=".8" stroke-width="2"/>
+    </g>
+    <g transform="translate(0 -123)">
+      <path d="M-204 -33L30 -139L251 -36L18 75Z" fill="url(#steel)" stroke="#eff4e8" stroke-width="1.5"/>
+      <path d="M-204 -33L18 75V118L-204 8Z" fill="#657770" stroke="#aebdb2" stroke-width="1"/>
+      <path d="M18 75L251 -36V7L18 118Z" fill="#3e4a48" stroke="#8d9d95" stroke-width="1"/>
+      <path d="M-165 -29L30 -118L212 -33L18 57Z" fill="none" stroke="#f5f8f1" opacity=".8"/>
+      <path d="M-130 -30L27 -101L175 -32L18 39Z" fill="#101c1a" opacity=".08"/>
+      <text x="-168" y="0" transform="rotate(26 -168 0)" fill="#f1f5ee" font-family="DejaVu Sans,Arial,sans-serif" font-weight="800" font-size="24">MCA</text>
+      <path d="M33 94L235 -2" stroke="#e8eee1" opacity=".7" stroke-width="2"/>
+    </g>
   </g>
-
-  <!-- sharp mid-plane cubes -->
-  <g transform="translate(150 132)">
-    <polygon points="0,42 64,5 128,42 64,80" fill="url(#cubeTop)" stroke="#acb5ff" stroke-opacity=".46"/>
-    <polygon points="0,42 64,80 64,153 0,114" fill="url(#cubeLeft)" stroke="#7582ff" stroke-opacity=".30"/>
-    <polygon points="64,80 128,42 128,114 64,153" fill="url(#cubeRight)" stroke="#40d8c5" stroke-opacity=".28"/>
-    <path d="M24 45 L64 22 L104 45 L64 68 Z" fill="none" stroke="#d6dcff" stroke-opacity=".30"/>
+  <g filter="url(#near)" opacity=".45">
+    <path d="M1340 23L1550 -56L1600 40L1393 121Z" fill="#9cb8ad"/>
+    <path d="M1316 525L1500 438L1558 516L1375 602Z" fill="#88b967"/>
   </g>
-
-  <g transform="translate(930 154) scale(.76)">
-    <polygon points="0,42 64,5 128,42 64,80" fill="url(#cubeTop)" stroke="#acb5ff" stroke-opacity=".46"/>
-    <polygon points="0,42 64,80 64,153 0,114" fill="url(#cubeLeft)" stroke="#7582ff" stroke-opacity=".30"/>
-    <polygon points="64,80 128,42 128,114 64,153" fill="url(#cubeRight)" stroke="#40d8c5" stroke-opacity=".28"/>
-  </g>
-
-  <!-- floating glass panel -->
-  <g filter="url(#textShadow)">
-    <path d="M264 145 L936 145 L986 192 L936 375 L264 375 L214 328 L264 145 Z" fill="#0a1325" fill-opacity=".72" stroke="url(#edge)" stroke-width="1.5"/>
-    <path d="M276 158 H922 L969 200" fill="none" stroke="#f1f4ff" stroke-opacity=".11"/>
-    <path d="M228 322 L271 362 H926" fill="none" stroke="#17c7b0" stroke-opacity=".18"/>
-  </g>
-
-  <text x="64" y="72" fill="#a3aec1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="3">OPEN SKILL LIBRARY / 52 SPECIALISTS</text>
-  <text x="1136" y="72" text-anchor="end" fill="#a3aec1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="2">MCA · AURA · JEA</text>
-
-  <!-- extruded typography -->
-  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="72" font-weight="800" letter-spacing="8" text-anchor="middle">
-    <text x="608" y="264" fill="#28345d" opacity=".48">EXPERT SKILLS</text>
-    <text x="605" y="260" fill="#40517f" opacity=".58">EXPERT SKILLS</text>
-    <text x="602" y="256" fill="#6573aa" opacity=".66">EXPERT SKILLS</text>
-    <text x="600" y="252" fill="#f5f7fc">EXPERT SKILLS</text>
-  </g>
-  <rect x="300" y="281" width="600" height="2" rx="1" fill="url(#edge)" filter="url(#glow)"/>
-  <text x="600" y="322" text-anchor="middle" fill="#b0bbcd" font-family="Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, sans-serif" font-size="18" letter-spacing="1.5">RESEARCH  →  ADAPT  →  BUILD  →  CHALLENGE  →  JUDGE</text>
-
-  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="1.2">
-    <rect x="327" y="400" width="150" height="38" rx="19" fill="#7c8cff" fill-opacity=".09" stroke="#7c8cff" stroke-opacity=".42"/>
-    <text x="402" y="424" text-anchor="middle" fill="#cbd1ff">PORTABLE</text>
-    <rect x="497" y="400" width="206" height="38" rx="19" fill="#f3a952" fill-opacity=".07" stroke="#f3a952" stroke-opacity=".38"/>
-    <text x="600" y="424" text-anchor="middle" fill="#f5cb91">REFERENCE-DRIVEN</text>
-    <rect x="723" y="400" width="150" height="38" rx="19" fill="#18b6a4" fill-opacity=".08" stroke="#18b6a4" stroke-opacity=".42"/>
-    <text x="798" y="424" text-anchor="middle" fill="#94e8dd">VERIFIED</text>
-  </g>
-
-  <!-- near-camera depth-of-field elements -->
-  <g filter="url(#nearBlur)" opacity=".42">
-    <circle cx="72" cy="438" r="72" fill="none" stroke="#7c8cff" stroke-width="22"/>
-    <circle cx="1128" cy="104" r="58" fill="none" stroke="#1bd0b6" stroke-width="18"/>
-    <polygon points="1050,430 1128,385 1206,430 1128,476" fill="#7b88ff" fill-opacity=".34"/>
-    <polygon points="-24,78 48,35 120,78 48,121" fill="#18b6a4" fill-opacity=".27"/>
-  </g>
-
-  <!-- focal markers -->
-  <g fill="#dce2ef">
-    <circle cx="248" cy="145" r="2.4" opacity=".76"/>
-    <circle cx="952" cy="375" r="2.4" opacity=".76"/>
-  </g>
+  
+</g>
 </svg>

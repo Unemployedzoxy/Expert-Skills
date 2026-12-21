@@ -12,6 +12,7 @@
 <p align="center">
   <a href="https://github.com/Unemployedzoxy/Expert-Skills/actions/workflows/skill-security.yml"><img alt="Security checks" src="https://github.com/Unemployedzoxy/Expert-Skills/actions/workflows/skill-security.yml/badge.svg"></a>
   <a href="LICENSE"><img alt="License: LGPL-3.0-only" src="https://img.shields.io/badge/license-LGPL--3.0--only-7c8cff?style=flat-square"></a>
+  <a href="https://github.com/Unemployedzoxy/Expert-Skills/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/Unemployedzoxy/Expert-Skills?style=flat-square&amp;label=release"></a>
   <img alt="52 skills" src="https://img.shields.io/badge/skills-52-18b6a4?style=flat-square">
   <img alt="1311 source links" src="https://img.shields.io/badge/source%20links-1311-f3a952?style=flat-square">
 </p>
@@ -22,7 +23,9 @@
   <a href="#assurance-systems">Assurance</a> ·
   <a href="#quick-start">Quick start</a> ·
   <a href="#skill-catalog">Catalog</a> ·
-  <a href="#documentation">Docs</a>
+  <a href="#documentation">Docs</a> ·
+  <a href="https://github.com/Unemployedzoxy/Expert-Skills/releases">Releases</a> ·
+  <a href="docs/LICENSING.md">Licensing</a>
 </p>
 
 > **Research before scaffolding. Port mechanisms instead of tracing appearances. Treat evidence as a deliverable.**
@@ -37,7 +40,7 @@
 
 ### Install
 
-**[Download ZIP](https://github.com/Unemployedzoxy/Expert-Skills/archive/refs/heads/main.zip)** · **[Browse all skills](skills/)** · **[CLI setup guide](docs/CLI_SETUP.md)**
+**[Latest release](https://github.com/Unemployedzoxy/Expert-Skills/releases/latest)** · **[Development ZIP](https://github.com/Unemployedzoxy/Expert-Skills/archive/refs/heads/main.zip)** · **[Browse all skills](skills/)** · **[CLI setup guide](docs/CLI_SETUP.md)**
 
 Use a supported Node.js version and run commands in your intended project folder. The installer can discover supported clients and let you select skills:
 
@@ -190,6 +193,8 @@ Expert Skills is a portable library of engineering and creative production playb
 For a large project start with `workflow`; select relevant specialists for each slice. For a small/local model, use one primary entrypoint and its compact procedure at a time. Installing skills does not automatically create a runtime subagent, install tools, or replace the model.
 
 ## Trust, licensing and boundaries
+
+**LGPL-3.0-only** · [Licensing and reuse guide](docs/LICENSING.md) · [Full LGPL text](LICENSE) · [Full GPLv3 text](COPYING) · [Release notes](RELEASE_NOTES.md)
 
 <details>
 <summary><strong>Read the project’s licensing, capability and reliability boundaries</strong></summary>
