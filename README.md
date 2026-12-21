@@ -276,6 +276,8 @@ Workflow includes the corresponding local playbooks, so a workflow-only install 
 
 ## Frontend and UX suite
 
+**JavaScript-first web implementation:** New interactive websites default to real, loaded `.js` modules for interactions, animations and 3D scenes, with HTML/CSS for structure and styling. Existing TypeScript, native and explicitly requested stacks are preserved. Browser execution, not just script-file presence, is required as evidence.
+
 Three dedicated skills (`ux-research`, `design-system`, `ui-audit`) complement the upgraded frontend, ui-design and native platform skills. The core instructions now cover real user journeys, React/Next.js state and rendering boundaries, safe shadcn/registry discovery, semantic tokens, accessible motion, actual component review and evidence-based UI assessment. Mobbin, Affect UI, HorizonX, Libraries.dev, Bencho, beUI, Arc UI, Kobra Systems and Transitions.dev are discovery references, not automatic dependencies or permission to copy premium content.
 
 [UX frontend guide and source audit](docs/UX_FRONTEND.md).

@@ -13,6 +13,16 @@ description: Create original programmatic videos, animated titles, explainer gra
 - Research is read-only by default. Before dependency changes or execution of external code, verify provenance, pinned version, license, transitive dependencies and proposed effects; use a restricted isolated environment for approved evaluation. Obtain separate explicit authorization for new tools, downloads of executables, uploads, host configuration or service changes. Host permission checks remain mandatory.
 - If external access is unavailable or unsafe, continue from local evidence; report the missing evidence. Research never grants additional authority.
 
+## JavaScript-first web implementation
+
+For a new website or browser UI implementation with no explicit alternative stack, use JavaScript as the default implementation language for interactive behavior. Create and load at least one substantive external `.js` module (such as `main.js`, `interactions.js` or `animation.js`); use HTML for structure and CSS for styling and simple decorative transitions. For a framework project use its normal component syntax (including `.jsx` or `.vue`) and put reusable interaction logic in imported `.js` modules. Do not deliver placeholder scripts, inline-only scripts or CSS-only imitations of requested interactive motion.
+
+- Route scroll-driven animation, gesture/drag, interactive navigation, state changes, SVG/canvas, timelines and real-time 3D to executable JavaScript. Use selected compatible libraries (Anime.js, GSAP, Motion, Three.js or native browser APIs) only where needed; check current installed-version documentation. CSS may complement JavaScript.
+- If an existing project uses TypeScript, honor its `.ts`/`.tsx` conventions; if native, retain its native language. Respect explicit user stack choices. For design-only requests or genuinely noninteractive static documents, do not manufacture irrelevant executable code.
+- Require a real browser check that the script loads (no module/network/runtime errors), its event or animation logic runs, requested interactions visibly respond, reduced motion and keyboard/touch behavior work when applicable, and listeners/animations are cleaned up. Report unavailable checks as unverified.
+
+For browser motion use a JavaScript timeline or native browser APIs controlled from a script; for non-browser video follow the chosen renderer's language and composition format.
+
 ## Research-first execution gate
 
 For new builds, substantive redesigns, architecture choices and nontrivial implementation, follow this order before production edits. Do not jump from the prompt to a scaffold or default style.
