@@ -262,6 +262,10 @@ Example: a visually polished app with broken persistence fails its correctness/e
 
 The workflow includes JEA's rubric, schemas and script, so installing workflow alone retains judgment support.
 
+### JEA adaptive token routing
+
+JEA now routes bounded objective tasks to deterministic checks without an extra judge call, defers judgment when pre-JEA objective evidence fails or is missing, uses a compact evidence packet for standard semantic review, and retains full independent/comparative review where required. Substantial projects retain mandatory JEA. Reuse only demonstrably unchanged evidence; rejudge affected criteria after changes. The optional local `scripts/budget_route.py` utility in workflow and judgment selects a route without an LLM call; it does not assess acceptance. Actual token savings depend on model/CLI and must be measured on matched tasks.
+
 ## Delivery discipline
 
 The original MCA/AURA/JEA integrity and judgment systems remain in place. The new process layer adds capability-aware session startup, design clarification, executable dependency-ordered planning, test-first feedback, bounded implementation and separate requirement/quality reviews. These practices complement the existing evidence gates rather than replacing them.

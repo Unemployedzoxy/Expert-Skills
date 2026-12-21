@@ -21,3 +21,7 @@ Use this route:
 - all gates pass with sufficient directly inspected evidence → `eligible-for-review`.
 
 Limit rejudging cycles and change the artifact, evidence or rubric defect between cycles. Do not tune wording repeatedly merely to obtain a favorable score.
+
+## Token-efficient review
+
+Use objective-only for a bounded deterministic task with no required JEA or semantic uncertainty; pre-JEA objective failures route to revise and missing objective checks to needs-evidence (exclude the pending JEA gate itself). Otherwise use compact (one bounded review) or full (high-risk, substantial with available authorized independent review, required independent review, comparison or disagreement). Freeze the rubric, share one minimal evidence packet per reviewer, and retrieve direct artifacts when needed. Reuse only proven unchanged evidence with current candidate provenance. No repeated review without changed evidence, no partial-rubric acceptance, and no token savings claim without measurement.

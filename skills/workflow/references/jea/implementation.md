@@ -4,6 +4,26 @@
 
 MCA specifies contract, invariants, requirements and deterministic acceptance checks. AURA seeks counterexamples through bounded adversarial tests. JEA evaluates the resulting artifacts and decision alternatives on narrowly scoped questions. These roles complement each other: tests and formal evidence establish scoped properties, while judgments evaluate usability, suitability, maintainability and remaining uncertainty. A favorable rating cannot repair a violated invariant, missing mandatory test or unapproved external action.
 
+## JEA adaptive token routing
+
+Before a model review, classify the task and run applicable pre-JEA objective checks. The required JEA review itself is excluded from this preflight; its contract gate remains open until the complete review resolves. Choose the cheapest **eligible** route, not the lowest token count at any cost.
+
+| Condition | Route |
+|---|---|
+| Pre-JEA mandatory objective check failed | `revise`: fix the defect; defer semantic judging of the rejected candidate. |
+| Pre-JEA mandatory objective evidence missing, stale or pending | `needs-evidence`: collect or rerun it; never report a pass. |
+| Bounded objective task, no required JEA or unresolved semantic criterion | `objective-only`: record direct results; no extra model judge call. |
+| Semantic criterion remains, standard task | `compact`: one bounded judge pass over the frozen criterion set; group questions sharing evidence. |
+| Consequential/high-risk work, substantial work with an available authorized independent reviewer, required independent review, material alternative comparison, or disagreement | `full`: retain required independent/blind review and both comparison orders where applicable. |
+
+For substantial work keep the required integrated JEA check; do not downgrade it to objective-only. A planning comparison can occur before final gates, but cannot certify the candidate. Use the optional deterministic routing utility to select a route from observed task facts; it does not score or authorize work.
+
+Load the compact procedure first. Read only relevant sections of the playbook, rubric, sources or schema on demand. Send each judge one concise packet: candidate ID, contract/rubric ID and digest, relevant requirement IDs, atomic question/anchors, direct evidence IDs + locators and necessary excerpts. Retrieve raw logs, code or renders on demand. Never substitute a summary for evidence the judge must inspect. Return criterion ID, score or null, evidence IDs, one short factual reason and next action; preserve required schema fields. Do not ask for repeated prose, hidden reasoning, separate summaries per criterion or a new agent per routine check.
+
+Reuse inspected evidence only when the complete dependency scope, content/test inputs, configuration, tools and relevant environment are demonstrably unchanged. Candidate changes invalidate affected and dependent judgments; register independently verified unchanged evidence with its provenance and the new candidate binding, then review affected criteria. Every final review must cover the entire frozen rubric with current candidate-matched evidence. A partial delta review is not final eligibility. Rejudge only after a concrete change or new discriminating evidence; if the same evidence is inconclusive, abstain and escalate rather than loop.
+
+Measure prompt/output/reasoning tokens (when exposed), number of model calls, cache hits and completed checks for matched tasks on the same model/host. Compare quality, unresolved gates and rework alongside usage; do not promise a percentage or treat a length estimate as actual billed tokens. A soft budget triggers focused retrieval or a handoff, never skipping mandatory evidence.
+
 ## 1. Design the rubric before reading results
 
 Record task ID, candidate artifact identity or exact commit, scope, rubric ID/version and hash. For each criterion record a single question, evidence needed, 0–4 specific anchors, whether it is a hard gate, minimum gate score, and weight. Make mandatory correctness/safety/accessibility requirements hard gates as required by the contract; separate preferences and discretionary quality. Preserve user priorities, don't reward unnecessary length or new features. Do not change a rubric to make the current candidate look better; when requirements legitimately change, version the rubric and re-evaluate each candidate.

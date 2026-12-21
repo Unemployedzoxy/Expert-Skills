@@ -33,7 +33,7 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 
 1. Identify CPU/GPU/VRAM/RAM, runtime version, context length and workload.
 2. Choose model and quantization based on measured fit and license; start small and record baseline.
-3. Use short direct prompts, one operation per turn, explicit schemas and constrained tool permissions.
+3. Use short direct prompts, one operation per turn, explicit schemas and constrained tool permissions. Apply JEA adaptive routing from workflow or judgment: objective checks before model review, compact evidence packets and criterion batches within the actual context window. Full independent review remains necessary when required; do not truncate evidence to pretend coverage.
 4. Measure prompt processing, generation throughput, peak memory, correctness and malformed output.
 5. Compare at least a few representative tasks; preserve model/runtime parameters and report failed cases.
 

@@ -33,6 +33,14 @@ Use JEA for meaningful design, architecture, implementation, review or acceptanc
 
 Freeze atomic criteria and anchors before candidate exposure when practical. Keep hard gates and non-substitutable criteria separate from aggregate scores. Bind every review to an exact candidate identity, rubric digest and directly inspected evidence packet. Abstain when evidence is missing, stale or contradictory. Material order/judge disagreement routes to discriminating evidence and rejudgment—not averaging. Bound rejudging cycles so the artifact is improved instead of the rubric being tuned to manufacture a pass.
 
+## JEA adaptive token routing
+
+Run applicable pre-JEA objective checks first (exclude the JEA gate itself). Route failed checks to revise and missing/stale checks to needs-evidence; don't spend a semantic judge call on a rejected candidate. If a bounded task has neither required JEA nor an unresolved semantic question, objective-only suffices. For standard semantic or required integrated JEA use one compact review; for high-risk, substantial work with an available authorized independent reviewer, required independent review, material comparisons or disagreement use full review. Preserve mandatory checks, independence and blind-order requirements.
+
+Send one packet per reviewer: candidate/contract/rubric IDs and digest, atomic criteria/anchors, evidence IDs/locators and necessary excerpts. Read full artifacts on demand; return score/null, evidence IDs, short factual reason and action per criterion with required schema fields. Reuse only proven unchanged evidence with new candidate provenance; rejudge affected criteria after actual changes or new evidence, not repeated guesses. Final review must cover all frozen criteria. A partial review cannot certify. Track actual exposed token usage, calls and quality on matched tasks; no guaranteed savings claims.
+
+Run `python scripts/budget_route.py --gates passed --semantic` for a standard review after actual pre-JEA objective mandatory checks pass. Add `--required` for mandatory JEA, `--independent` for substantial work with an available authorized independent reviewer or when required, `--high-risk`, `--comparison` or `--disagreement` when applicable. The result routes work only.
+
 ## Compact procedure
 
 1. Freeze the user requirements, candidate identity, constraints and rubric before inspecting a candidate. Use the contract's mandatory checks as hard gates; don't invent new requirements after scoring.

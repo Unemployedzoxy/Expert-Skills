@@ -38,7 +38,7 @@ Use when starting a substantial task, changing CLI, checking skill discovery or 
 3. Load workflow for broad projects; for a small task choose one relevant domain skill. For complex work use delivery-planning and test-first if installed, or workflow's bundled equivalents.
 4. Select the smallest suitable procedure: compact for local/context-limited models; full for material design decisions; complete-project for integrated multi-feature work.
 5. Follow the actual host tool interfaces using the [host map](references/hosts.md). Delegate only if permitted and available, or work sequentially. Keep a live checklist and evidence.
-6. Resume from current project records and diff; do not repeat completed steps unless evidence is stale.
+6. Resume from current project records and diff; do not repeat completed steps unless evidence is stale. Apply workflow's JEA adaptive token routing: objective checks first, compact semantic review only as needed, full review when risk or contract requires. Never drop required checks to fit context; use a focused handoff instead.
 
 ## Domain execution recipe
 

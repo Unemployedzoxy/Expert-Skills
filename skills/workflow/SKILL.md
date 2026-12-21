@@ -51,6 +51,14 @@ Select specialists by the user's requirements, dependency order, risk and actual
 
 Read [host capability map](references/cli-platforms.md) when starting on a new host or when tool availability is unclear. Use the native loader and actual exposed tools; no plugin, hook or runtime agent is implied. For substantial tasks apply [staged delivery](references/staged-delivery.md) and [test-first engineering](references/test-first.md), bundled here so a single workflow install suffices. If installed, expert-bootstrap, delivery-planning and test-first provide standalone versions. A small model can execute one plan row and one test loop at a time.
 
+## JEA adaptive token routing
+
+Run applicable pre-JEA objective checks first (exclude the JEA gate itself). Route failed checks to revise and missing/stale checks to needs-evidence; don't spend a semantic judge call on a rejected candidate. If a bounded task has neither required JEA nor an unresolved semantic question, objective-only suffices. For standard semantic or required integrated JEA use one compact review; for high-risk, substantial work with an available authorized independent reviewer, required independent review, material comparisons or disagreement use full review. Preserve mandatory checks, independence and blind-order requirements.
+
+Send one packet per reviewer: candidate/contract/rubric IDs and digest, atomic criteria/anchors, evidence IDs/locators and necessary excerpts. Read full artifacts on demand; return score/null, evidence IDs, short factual reason and action per criterion with required schema fields. Reuse only proven unchanged evidence with new candidate provenance; rejudge affected criteria after actual changes or new evidence, not repeated guesses. Final review must cover all frozen criteria. A partial review cannot certify. Track actual exposed token usage, calls and quality on matched tasks; no guaranteed savings claims.
+
+Use `python scripts/budget_route.py --gates passed --semantic` only after observing pre-JEA objective gate results; add `--required` when the contract requires JEA. For detailed economics see [token efficiency](references/token-efficiency.md).
+
 ## MCA → AURA → JEA assurance loop
 
 For substantial work, freeze one candidate identity and use one versioned contract throughout the assurance pass.
