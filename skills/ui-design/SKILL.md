@@ -65,6 +65,10 @@ Before layout, write a user scenario, desired result, critical actions and failu
 
 Render real screens at intended sizes and use a before/after evidence-based audit. Check contrast, hierarchy, text overflow, focus, interaction, reduced motion and real task completion. Use ui-audit for critique and ux-research for actual research decisions. No aesthetic score excuses broken functionality.
 
+## 3D motion direction before build
+
+For requests for genuine product rotation, specify actual geometry, product angles, camera and light direction, motion beats, scroll/drag behavior and a reduced-motion poster. Compare real product examples first, then send a concrete brief to the frontend and graphics-rendering specialists; distinguish geometry from a flat CSS transform or a prerecorded clip. Review front, side and rear captures plus an interaction recording, not merely a static hero.
+
 ## Guardrails
 
 Avoid generic gradient cards, fake marketing copy, irrelevant badges and exact proprietary interfaces. Verify asset and font licenses.

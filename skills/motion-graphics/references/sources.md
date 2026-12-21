@@ -27,3 +27,30 @@ New discovery references, retrieved during the December 2026 catalog review. Sel
 | https://www.remotion.dev/docs/sequence | Sequence component; inspect the relevant behavior, constraints and examples for frame-level composition contracts. |
 | https://www.remotion.dev/docs/interpolate | interpolate(); inspect the relevant behavior, constraints and examples for frame-level composition contracts. |
 | https://www.remotion.dev/docs/fonts | Using fonts; inspect the relevant behavior, constraints and examples for frame-level composition contracts. |
+
+## Interactive web library candidates
+
+Select only compatible, task-relevant options. Check current APIs, maintenance, package license, commercial feature terms, and required attribution before reuse. References are not mandatory dependencies.
+
+| Capability | Reference | Study / selection role |
+|---|---|---|
+| Motion | [Motion](https://motion.dev/docs) | React or JavaScript animation and gestures |
+| Motion | [GSAP](https://gsap.com/docs/v3/) | Timelines and scroll coordination; check license |
+| Motion | [React Spring](https://www.react-spring.dev/) | React spring interpolation |
+| Motion | [Anime.js](https://animejs.com/documentation/) | DOM, SVG, object and timeline animation |
+| Motion | [AOS](https://michalsnik.github.io/aos/) | Simple scroll reveals; check maintenance |
+| 3D | [Three.js](https://threejs.org/docs/) | Actual 3D rendering, meshes, cameras and lights |
+| Media | [Tone.js](https://tonejs.github.io/) | Web audio synthesis and scheduling; user-controlled audio |
+| Media | [p5.js](https://p5js.org/) | Creative procedural drawing |
+| Media | [Hammer.js](https://hammerjs.github.io/) | Legacy gesture candidate; prefer Pointer Events if sufficient |
+| 3D | [Anime.js source](https://github.com/juliangarnier/anime/tree/271ec6787976305647d63cb4d406a8b3ca4fe447) | Pinned source and MIT license; inspect applicable version |
+| 3D | [Anime.js Three.js adapter](https://animejs.com/documentation/adapters/threejs-adapter/) | Version-gated 3D transforms and material tweening |
+| 3D | [Anime.js scroll](https://animejs.com/documentation/events/onscroll) | Scroll-linked animation and synchronization |
+| 3D | [Three.js GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html) | Load actual licensed geometry, materials and animations |
+| 3D | [Three.js LatheGeometry](https://threejs.org/docs/pages/LatheGeometry.html) | Original rotationally symmetric bottle geometry |
+| 3D | [Three.js disposal](https://threejs.org/manual/pages/how-to-dispose-of-objects.html) | Release GPU resources on teardown |
+| 3D | [React Three Fiber](https://r3f.docs.pmnd.rs/) | React scene lifecycle, frame loop and renderer integration |
+| 3D | [glTF specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) | Portable asset contract |
+| Motion | [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Respect platform motion preferences |
+| Motion | [Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) | Mouse, pen and touch input |
+

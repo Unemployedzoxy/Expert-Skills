@@ -108,6 +108,10 @@ These executable steps adapt OpenVideo production recipes, film-studio-skills an
 4. Implement one slice, run relevant checks, then apply the contract and JEA judgment to the candidate where meaningful.
 5. Report exact changes, results, missing evidence and next scope.
 
+## Interactive 3D and specialized web routing
+
+When the user asks for actual 3D rotation, orbit, a 360-degree product or scroll-linked 3D hero, route frontend + graphics-rendering + ui-design. Research live product references, then inspect selected framework/renderer and animation source docs before planning. Require genuine geometry, camera/light/pivot, front/side/rear evidence, smooth interaction, mobile profiling, reduced-motion and explicit fallback. Use Anime.js for timeline coordination where appropriate, not as a substitute for a renderer. For broader interactive UI, select libraries by framework and specific capability (charts, grids, forms, drag, maps, motion, state, testing) rather than installing a generic bundle. MCA checks functionality, AURA challenges failure paths, JEA reviews visuals with evidence.
+
 ## Guardrails
 
 A clean diff does not prove correctness; check actual behavior. Never assert delegation without observed child execution. Do not let two workers edit the same files.

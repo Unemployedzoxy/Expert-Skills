@@ -53,6 +53,10 @@ For each required screen, mark actual rendered review, functional task result, i
 
 For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
 
+## Motion and interactive component evidence
+
+For claimed 3D rotation inspect renderer/geometry and capture front, side and rear views plus interaction video. A CSS-rotated flat image or prerecorded clip cannot pass an interactive 3D requirement. Test mobile quality, interruption, scroll/touch conflict, reduced-motion, fallback and performance. For third-party UI libraries verify framework compatibility, keyboard/focus/error behavior, dependency costs, maintenance and license before approving use. Mark unavailable tests unverified.
+
 ## Resources
 
 - [Quick guide](references/guide.md)

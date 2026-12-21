@@ -45,6 +45,10 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 
 Audit actual reachable states and complete tasks, not just a single screenshot. Check visible labels, semantic roles, reading order, focus restoration, errors, keyboard and non-drag alternatives, large text, contrast and reduced motion. For selected registry components verify accessibility in the integrated app: a catalog claim or stock primitive is not proof. Do not remove essential instructions, choices or consent in the name of simplicity. For AI UI ensure action status, confirmation, cancellation, uncertainty and errors are perceivable. Document the criterion, observation, affected task, fix and actual retest; mark unsupported assistive checks unrun.
 
+## Interactive-library accessibility gate
+
+Choose accessible primitives and test actual behavior, not library marketing. Review drag keyboard equivalents, chart text alternatives, grids and sort focus, form error associations, date-picker keyboard and locale behavior, modal focus restoration, carousel pause/manual navigation and map alternatives. For real-time 3D and animation honor prefers-reduced-motion, provide pause/reset and a non-canvas alternative for essential product information, and test pointer/touch/keyboard plus screen-reader operation.
+
 ## Guardrails
 
 Automated scanners cannot certify full accessibility. Do not force motion or tiny gestures for essential actions.

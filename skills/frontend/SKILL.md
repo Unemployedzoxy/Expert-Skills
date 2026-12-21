@@ -1,6 +1,6 @@
 ---
 name: frontend
-description: Build responsive accessible web UI, components, state, interaction and visual polish.
+description: Build responsive accessible web UI, components, state, interaction, visual polish and real-time 3D product rotation with compatible rendering and animation libraries.
 ---
 
 # frontend
@@ -79,6 +79,27 @@ For Next.js App Router verify actual version and configuration. Prefer server-re
 Before custom UI, inspect project components and official primitives. When shadcn is present, inspect components.json, local modifications, selected base and version; use current registry documentation, preview actual additions and dependencies before installation. Search official/project registries first, then the targeted community sources listed below. Compose stock primitives; use semantic design tokens and relevant variants, avoid hardcoded theme drift. Audit spacing, focus, long labels, zoom, keyboard and state transitions after implementation. No automatic registry changes, new MCP server or dependency installs without authorization.
 
 For a substantial user-facing screen, complete the Mobbin-first discovery and component research gate above before designing; document observed principles, not copies of proprietary screens. Inspect actual narrow/wide rendering and a complete core interaction. Prefer clear content, functional inputs and restrained motion over decorative cards and effects. Use design-system and ui-audit if installed.
+
+## Actual 3D product rotation
+
+When a brief asks for a rotating product, orbit, 360-degree view or 3D hero, research current product experiences and matching renderer examples before choosing an implementation. Use Mobbin for visual direction when relevant, then inspect actual renderer and animation documentation. A flat image rotated by CSS, a sprite or a prerecorded clip is not genuine geometry; only use one as a clearly identified fallback or when the user explicitly requests it.
+
+1. Establish the product's silhouette and intended camera path; use an authorized GLB/glTF model or create original geometry (e.g. a cylindrical bottle with Three.js LatheGeometry, separate lid and label). Center the mesh pivot, validate units, normals, materials and model rights.
+2. Use Three.js in framework-neutral projects or React Three Fiber in compatible React projects. Create a perspective camera, scene, realistic lighting/materials, responsive canvas and a named product group. Keep accessible content and controls in HTML.
+3. Choose Anime.js for a coordinated object/camera/DOM timeline when suitable; GSAP, Motion, native Web Animations or renderer-native updates are alternatives, not extra mandatory dependencies. Read the installed version's docs first. Anime.js interpolates values; it does not provide geometry or a 3D renderer.
+4. Distinguish a continuous turntable, scrubbed scroll sequence and pointer/touch orbit; select one primary interaction and coordinate it with other controls. Define start/end poses, easing, interruption, pause, reset and reduced-motion behavior. Use a single scene-render owner; avoid competing animation loops or writers to the same transform.
+5. Load a poster early, lazy-load heavy assets, constrain device pixel ratio and texture sizes on mobile, pause offscreen, resize the camera/canvas, dispose owned resources and remove listeners/timelines on unmount. Provide a useful static fallback for missing WebGL, asset failure or prefers-reduced-motion; do not silently downgrade the requested deliverable.
+6. MCA: verify genuine geometry, visible front, side and rear orientations, camera framing, input, pause and fallback. AURA: test rapid reversals, touch/scroll conflicts, resize, context or load failure and cleanup. JEA: compare captured frames and a recorded rotation against the agreed visual rubric; report missing evidence rather than claim success from a screenshot alone. Measure rendering and asset performance on stated devices; do not invent FPS.
+
+## Capability-first interactive library selection
+
+After current trend and design research, inspect the project's framework, version, license, browser support and accessibility/performance needs. Read the categorized library references in [sources.md](references/sources.md) before selecting dependencies. Compare a small set of compatible candidates and record why the smallest sufficient option wins. Don't install the whole catalog or force React onto Vue, Svelte or native apps. Example: for an existing Vue dashboard, choose Vue-compatible headless or themed controls, native Vue forms or a compatible form library, the Vue grid adapter (when necessary), and a framework-neutral chart such as Chart.js; exercise keyboard, filters and validation errors before approval.
+
+- Framework: keep the existing stack; for a new project choose based on delivery needs, team experience and rendering constraints. For reusable accessible components consider native HTML or headless primitives before adopting a full themed system.
+- Motion: prefer CSS/WAAPI for simple transitions; choose an engine for timelines, springs, gesture or sequencing. For real product rotation select a 3D renderer separately. Preserve native scroll and reduced-motion behavior.
+- Data: decide chart versus grid, then evaluate accessibility, scale, formatting and framework support. Use 3D only when it meaningfully communicates the data or product.
+- Interaction: evaluate drag/reordering with keyboard alternatives, form state and validation separately, date/time with locale/timezone, feedback with focus management, carousel with manual controls, mapping with provider terms, and audio with user-controlled playback.
+- Verify dependency maintenance, version/API consistency, license/feature tier (e.g. AG Grid, fullPage.js), map credentials and terms, bundle impact, state ownership, integration tests and cleanup. Older libraries are candidates to assess, not endorsed defaults.
 
 ## Guardrails
 

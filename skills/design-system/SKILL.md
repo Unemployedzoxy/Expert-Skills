@@ -68,6 +68,16 @@ Before admitting a referenced component, identify its source stack, state machin
 - Visual treatment: HorizonX, Libraries.dev; inspect license, source, GPU cost and fallback. Avoid effects that obscure interface.
 - Native apps: native components, platform guidance or compatible beUI Native; do not transplant DOM/Tailwind components into native without proven support.
 
+## Capability-first interactive library selection
+
+After current trend and design research, inspect the project's framework, version, license, browser support and accessibility/performance needs. Read the categorized library references in [sources.md](references/sources.md) before selecting dependencies. Compare a small set of compatible candidates and record why the smallest sufficient option wins. Don't install the whole catalog or force React onto Vue, Svelte or native apps. Example: for an existing Vue dashboard, choose Vue-compatible headless or themed controls, native Vue forms or a compatible form library, the Vue grid adapter (when necessary), and a framework-neutral chart such as Chart.js; exercise keyboard, filters and validation errors before approval.
+
+- Framework: keep the existing stack; for a new project choose based on delivery needs, team experience and rendering constraints. For reusable accessible components consider native HTML or headless primitives before adopting a full themed system.
+- Motion: prefer CSS/WAAPI for simple transitions; choose an engine for timelines, springs, gesture or sequencing. For real product rotation select a 3D renderer separately. Preserve native scroll and reduced-motion behavior.
+- Data: decide chart versus grid, then evaluate accessibility, scale, formatting and framework support. Use 3D only when it meaningfully communicates the data or product.
+- Interaction: evaluate drag/reordering with keyboard alternatives, form state and validation separately, date/time with locale/timezone, feedback with focus management, carousel with manual controls, mapping with provider terms, and audio with user-controlled playback.
+- Verify dependency maintenance, version/API consistency, license/feature tier (e.g. AG Grid, fullPage.js), map credentials and terms, bundle impact, state ownership, integration tests and cleanup. Older libraries are candidates to assess, not endorsed defaults.
+
 ## Resources
 
 - [Quick guide](references/guide.md)

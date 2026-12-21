@@ -28,3 +28,38 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Interactive web library candidates
+
+Select only compatible, task-relevant options. Check current APIs, maintenance, package license, commercial feature terms, and required attribution before reuse. References are not mandatory dependencies.
+
+| Capability | Reference | Study / selection role |
+|---|---|---|
+| Framework | [React](https://react.dev/) | Existing React applications and component composition |
+| Framework | [Vue](https://vuejs.org/) | Vue reactivity and single-file components |
+| Framework | [Angular](https://angular.dev/) | Angular application architecture and forms |
+| Framework | [Svelte](https://svelte.dev/) | Compiler-driven components |
+| Framework | [Preact](https://preactjs.com/) | Lightweight alternative with compatibility checks |
+| Framework | [SolidJS](https://www.solidjs.com/) | Fine-grained reactive views |
+| Framework | [Lit](https://lit.dev/) | Standards-based custom elements |
+| Framework | [Alpine.js](https://alpinejs.dev/) | Small declarative DOM enhancements |
+| Framework | [Stencil](https://stenciljs.com/) | Reusable Web Components across hosts |
+| Motion | [Motion](https://motion.dev/docs) | React or JavaScript animation and gestures |
+| Motion | [GSAP](https://gsap.com/docs/v3/) | Timelines and scroll coordination; check license |
+| Motion | [React Spring](https://www.react-spring.dev/) | React spring interpolation |
+| Motion | [Anime.js](https://animejs.com/documentation/) | DOM, SVG, object and timeline animation |
+| Motion | [AOS](https://michalsnik.github.io/aos/) | Simple scroll reveals; check maintenance |
+| 3D | [Three.js](https://threejs.org/docs/) | Actual 3D rendering, meshes, cameras and lights |
+| Testing | [Storybook](https://storybook.js.org/docs) | Isolated component states and visual inspection |
+| Testing | [Cypress](https://docs.cypress.io/) | Browser interaction tests |
+| 3D | [Anime.js source](https://github.com/juliangarnier/anime/tree/271ec6787976305647d63cb4d406a8b3ca4fe447) | Pinned source and MIT license; inspect applicable version |
+| 3D | [Anime.js Three.js adapter](https://animejs.com/documentation/adapters/threejs-adapter/) | Version-gated 3D transforms and material tweening |
+| 3D | [Anime.js scroll](https://animejs.com/documentation/events/onscroll) | Scroll-linked animation and synchronization |
+| 3D | [Three.js GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html) | Load actual licensed geometry, materials and animations |
+| 3D | [Three.js LatheGeometry](https://threejs.org/docs/pages/LatheGeometry.html) | Original rotationally symmetric bottle geometry |
+| 3D | [Three.js disposal](https://threejs.org/manual/pages/how-to-dispose-of-objects.html) | Release GPU resources on teardown |
+| 3D | [React Three Fiber](https://r3f.docs.pmnd.rs/) | React scene lifecycle, frame loop and renderer integration |
+| 3D | [glTF specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) | Portable asset contract |
+| Motion | [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Respect platform motion preferences |
+| Motion | [Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) | Mouse, pen and touch input |
+

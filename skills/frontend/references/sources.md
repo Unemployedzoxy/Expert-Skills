@@ -71,3 +71,78 @@ For substantial work, use official version-matched documentation first, then con
 | [dashersw/liquid-glass-js @ 78cb6cc](https://github.com/dashersw/liquid-glass-js/tree/78cb6ccb0b9987bb60a88b14ccbd13a9e6e8ab2a) | Plain JavaScript/WebGL glass components using page capture, refraction, blur/masking and DOM controls; useful for mechanism analysis and browser prototypes | MIT. Measure snapshot cost, browser support, resize/DPI and privacy implications before reuse |
 | [ruucm/shadergradient @ 68bdd74](https://github.com/ruucm/shadergradient/tree/68bdd740037a11c639f8b91fd775949c71d718d0) | TypeScript/React, React Three Fiber and Three.js moving gradients with explicit uniforms and compatibility matrix | The published package declares MIT, while the repository has no recognized top-level license file. Verify the exact package/files before copying; otherwise use documented technique inspiration only |
 | [collidingScopes/liquid-logo @ c733c38](https://github.com/collidingScopes/liquid-logo/tree/c733c38a043009b873cb9a6062c0defa9c70ee7d) | JavaScript, WebGL/GLSL and Canvas liquid-metal logo pipeline; useful for mask/edge interaction, parameterization and client-side export study | MIT, but inspect acknowledged shader ancestry and asset-specific rights before reusing shader code or media |
+
+## Interactive web library candidates
+
+Select only compatible, task-relevant options. Check current APIs, maintenance, package license, commercial feature terms, and required attribution before reuse. References are not mandatory dependencies.
+
+| Capability | Reference | Study / selection role |
+|---|---|---|
+| Framework | [Vue](https://vuejs.org/) | Vue reactivity and single-file components |
+| Framework | [Angular](https://angular.dev/) | Angular application architecture and forms |
+| Framework | [Svelte](https://svelte.dev/) | Compiler-driven components |
+| Framework | [Preact](https://preactjs.com/) | Lightweight alternative with compatibility checks |
+| Framework | [SolidJS](https://www.solidjs.com/) | Fine-grained reactive views |
+| Framework | [Lit](https://lit.dev/) | Standards-based custom elements |
+| Framework | [Alpine.js](https://alpinejs.dev/) | Small declarative DOM enhancements |
+| Framework | [Stencil](https://stenciljs.com/) | Reusable Web Components across hosts |
+| Components | [MUI](https://mui.com/) | React product and enterprise components |
+| Components | [Ant Design](https://ant.design/) | React data-intensive application components |
+| Components | [Chakra UI](https://chakra-ui.com/) | React accessible composable components |
+| Components | [Semantic UI](https://semantic-ui.com/) | Legacy candidate; verify maintenance and compatibility |
+| Components | [Headless UI](https://headlessui.com/) | Accessible unstyled React or Vue primitives |
+| Components | [Radix UI](https://www.radix-ui.com/) | React unstyled primitives |
+| Components | [Quasar](https://quasar.dev/) | Vue cross-platform application components |
+| Components | [Vuetify](https://vuetifyjs.com/) | Vue Material-oriented UI |
+| Components | [PrimeReact](https://primereact.org/) | React data and input widgets |
+| Components | [React Suite](https://rsuitejs.com/) | React business interface components |
+| Motion | [GSAP](https://gsap.com/docs/v3/) | Timelines and scroll coordination; check license |
+| Motion | [React Spring](https://www.react-spring.dev/) | React spring interpolation |
+| Motion | [Anime.js](https://animejs.com/documentation/) | DOM, SVG, object and timeline animation |
+| Motion | [AOS](https://michalsnik.github.io/aos/) | Simple scroll reveals; check maintenance |
+| Charts | [D3](https://d3js.org/) | Custom data marks, scales and interaction |
+| Charts | [Chart.js](https://www.chartjs.org/docs/latest/) | Canvas charts and mainstream chart types |
+| 3D | [Three.js](https://threejs.org/docs/) | Actual 3D rendering, meshes, cameras and lights |
+| Charts | [Victory](https://github.com/FormidableLabs/victory) | React chart composition |
+| Charts | [Recharts](https://recharts.github.io/) | React declarative charts |
+| Drag | [React DnD](https://react-dnd.github.io/react-dnd/about) | React drag-and-drop interactions |
+| Drag | [Draggable](https://github.com/Shopify/draggable) | Framework-neutral drag; inspect maintenance |
+| Drag | [SortableJS](https://sortablejs.github.io/Sortable/) | Reordering lists; provide keyboard alternative |
+| Forms | [Formik](https://formik.org/) | Existing React form state |
+| Forms | [React Hook Form](https://react-hook-form.com/) | React form state and validation integration |
+| Forms | [Yup](https://github.com/jquense/yup) | Schema-based validation |
+| Forms | [Zod](https://zod.dev/) | TypeScript-compatible runtime validation |
+| Grids | [AG Grid](https://www.ag-grid.com/) | Advanced data grids; verify community/enterprise feature rights |
+| Grids | [TanStack Table](https://tanstack.com/table/latest) | Headless table behavior and framework adapters |
+| Grids | [Grid.js](https://gridjs.io/) | Lightweight tables |
+| Date | [React DatePicker](https://reactdatepicker.com/) | React calendar input |
+| Date | [Luxon](https://moment.github.io/luxon/) | Time zones and date-time formatting |
+| Date | [Day.js](https://day.js.org/) | Light date manipulation |
+| Feedback | [SweetAlert2](https://sweetalert2.github.io/) | Dialogs and feedback; verify focus and semantics |
+| Feedback | [React Modal](https://reactcommunity.org/react-modal/) | React modal semantics and focus |
+| Feedback | [TOAST UI](https://ui.toast.com/) | Specialized editor, grid and UI widgets; check package status |
+| Carousel | [Swiper](https://swiperjs.com/) | Touch sliders and carousel interactions |
+| Carousel | [React Slick](https://react-slick.neostack.com/) | React carousels; verify keyboard and touch |
+| Maps | [Mapbox GL JS](https://docs.mapbox.com/mapbox-gl-js/) | Vector maps; inspect tokens, usage and service terms |
+| Maps | [Leaflet](https://leafletjs.com/) | Interactive map UI; tile source terms separate |
+| Scroll | [fullPage.js](https://alvarotrigo.com/fullPage/) | Section-based scrolling; verify license, accessibility and navigation |
+| Scroll | [Locomotive Scroll](https://github.com/locomotivemtl/locomotive-scroll) | Smooth scrolling effects; preserve native scroll fallback |
+| State | [Lodash](https://lodash.com/) | Targeted utility functions |
+| State | [RxJS](https://rxjs.dev/) | Observable event streams |
+| State | [Immer](https://immerjs.github.io/immer/) | Immutable state updates |
+| State | [Zustand](https://github.com/pmndrs/zustand) | React and vanilla state stores |
+| Testing | [Cypress](https://docs.cypress.io/) | Browser interaction tests |
+| Media | [Tone.js](https://tonejs.github.io/) | Web audio synthesis and scheduling; user-controlled audio |
+| Media | [p5.js](https://p5js.org/) | Creative procedural drawing |
+| Media | [Hammer.js](https://hammerjs.github.io/) | Legacy gesture candidate; prefer Pointer Events if sufficient |
+| 3D | [Anime.js source](https://github.com/juliangarnier/anime/tree/271ec6787976305647d63cb4d406a8b3ca4fe447) | Pinned source and MIT license; inspect applicable version |
+| 3D | [Anime.js Three.js adapter](https://animejs.com/documentation/adapters/threejs-adapter/) | Version-gated 3D transforms and material tweening |
+| 3D | [Anime.js scroll](https://animejs.com/documentation/events/onscroll) | Scroll-linked animation and synchronization |
+| 3D | [Three.js GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html) | Load actual licensed geometry, materials and animations |
+| 3D | [Three.js LatheGeometry](https://threejs.org/docs/pages/LatheGeometry.html) | Original rotationally symmetric bottle geometry |
+| 3D | [Three.js disposal](https://threejs.org/manual/pages/how-to-dispose-of-objects.html) | Release GPU resources on teardown |
+| 3D | [React Three Fiber](https://r3f.docs.pmnd.rs/) | React scene lifecycle, frame loop and renderer integration |
+| 3D | [glTF specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) | Portable asset contract |
+| Motion | [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Respect platform motion preferences |
+| Motion | [Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) | Mouse, pen and touch input |
+

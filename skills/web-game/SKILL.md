@@ -45,6 +45,10 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 
 For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
 
+## Browser 3D and input selection
+
+For actual 3D mechanics use a compatible real scene renderer (Three.js or React Three Fiber where appropriate); choose Anime.js only for presentation/timeline needs. Keep simulation state separate from visual transform tweens, coordinate one render loop, and test touch/keyboard input, low-power GPU scaling, pause/resume, disposal and missing-WebGL fallback. For UI overlays choose compatible component and gesture libraries, not an unrelated framework.
+
 ## Guardrails
 
 Avoid huge canvases and unbounded animation loops. Provide fallback if target graphics APIs are unsupported.

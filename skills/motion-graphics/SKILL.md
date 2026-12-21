@@ -61,6 +61,10 @@ For local-only projects choose installed Remotion, Blender, or simpler FFmpeg ov
 
 For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
 
+## Real-time 3D versus rendered motion
+
+If the deliverable is an interactive web product turntable, route to frontend and graphics-rendering; use a renderer for real geometry and an engine such as Anime.js to coordinate its transforms. For a rendered video, build actual scene geometry/camera or licensed footage with an explicit timeline. Do not describe a flat CSS rotation or video as interactive 3D. Verify front, side and rear poses, timing, playback quality and a suitable reduced-motion or static alternative where interactive.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

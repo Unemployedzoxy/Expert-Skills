@@ -1,6 +1,6 @@
 ---
 name: graphics-rendering
-description: Implement rendering, shaders, material systems, graphics pipelines and GPU performance.
+description: Implement rendering, real-time 3D product rotation, shaders, material systems, graphics pipelines and GPU performance.
 ---
 
 # graphics-rendering
@@ -40,6 +40,17 @@ For a supplied WebGL, Three.js, React Three Fiber, GLSL, Canvas or native-render
 3. Implement correct transforms, resource lifetimes, synchronization and shader bindings.
 4. Validate depth/blend/color behavior, resizing and fallback on unsupported features.
 5. Capture frame times and inspect GPU/CPU bottlenecks with available profiling tools.
+
+## Actual 3D product rotation
+
+When a brief asks for a rotating product, orbit, 360-degree view or 3D hero, research current product experiences and matching renderer examples before choosing an implementation. Use Mobbin for visual direction when relevant, then inspect actual renderer and animation documentation. A flat image rotated by CSS, a sprite or a prerecorded clip is not genuine geometry; only use one as a clearly identified fallback or when the user explicitly requests it.
+
+1. Establish the product's silhouette and intended camera path; use an authorized GLB/glTF model or create original geometry (e.g. a cylindrical bottle with Three.js LatheGeometry, separate lid and label). Center the mesh pivot, validate units, normals, materials and model rights.
+2. Use Three.js in framework-neutral projects or React Three Fiber in compatible React projects. Create a perspective camera, scene, realistic lighting/materials, responsive canvas and a named product group. Keep accessible content and controls in HTML.
+3. Choose Anime.js for a coordinated object/camera/DOM timeline when suitable; GSAP, Motion, native Web Animations or renderer-native updates are alternatives, not extra mandatory dependencies. Read the installed version's docs first. Anime.js interpolates values; it does not provide geometry or a 3D renderer.
+4. Distinguish a continuous turntable, scrubbed scroll sequence and pointer/touch orbit; select one primary interaction and coordinate it with other controls. Define start/end poses, easing, interruption, pause, reset and reduced-motion behavior. Use a single scene-render owner; avoid competing animation loops or writers to the same transform.
+5. Load a poster early, lazy-load heavy assets, constrain device pixel ratio and texture sizes on mobile, pause offscreen, resize the camera/canvas, dispose owned resources and remove listeners/timelines on unmount. Provide a useful static fallback for missing WebGL, asset failure or prefers-reduced-motion; do not silently downgrade the requested deliverable.
+6. MCA: verify genuine geometry, visible front, side and rear orientations, camera framing, input, pause and fallback. AURA: test rapid reversals, touch/scroll conflicts, resize, context or load failure and cleanup. JEA: compare captured frames and a recorded rotation against the agreed visual rubric; report missing evidence rather than claim success from a screenshot alone. Measure rendering and asset performance on stated devices; do not invent FPS.
 
 ## Guardrails
 
