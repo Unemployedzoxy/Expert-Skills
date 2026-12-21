@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Write and run a focused regression check before the fix when practical; confirm it fails for the intended reason, not harness failure. Make the smallest root-cause fix and rerun the identical check.
 5. Run original reproduction and nearby tests; report evidence and any remaining uncertainty.
 
+## Domain execution recipe
+
+**Causal reproduction ladder.** Capture a smallest failing operation, environment, first known-good and bad revision, seed/clock and observed evidence. Generate competing hypotheses and choose a test that differentiates them; trace from first divergence rather than final symptom. For intermittent failures preserve event ordering and process state, use instrumented reproduction and controlled stress. Fix the earliest demonstrated cause and rerun original failure plus neighboring regressions. Evidence: falsified hypotheses, trace, exact fix and repeatable before/after command.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not reinstall everything, wipe caches or change unrelated settings as first step. Avoid hiding errors.

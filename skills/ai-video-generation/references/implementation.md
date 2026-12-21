@@ -14,3 +14,17 @@ Record shot ID, take/revision, source reference IDs, model/version, input parame
 
 ## Integration
 Conform accepted clips to the master's frame grid and color space with explicit decisions. Avoid repeated generation for simple edits that can be solved with compositing, trim or motion graphics. Pass accepted clip plus observed defect notes and metadata to video-editing. Render exact captions/graphics in motion-graphics instead of trusting generated letters.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Generated subject changes clothing mid-shot |
+| Action | Compare frame triplets and cut boundary against authorized asset packet |
+| Acceptance evidence | Reject disrupted take; chosen clip settings and visual evidence retained |
+| Negative control | Use a synthetic reject take with a changed wardrobe field or visible discontinuity; the rubric review must flag the mismatch with actual frame evidence. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

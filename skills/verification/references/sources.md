@@ -18,3 +18,15 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **non-vacuous proof obligations**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://spinroot.com/spin/whatispin.html | Spin - Formal Verification; inspect the relevant behavior, constraints and examples for non-vacuous proof obligations. |
+| https://apalache-mc.org/docs/apalache/index.html | Getting Started - Apalache Documentation; inspect the relevant behavior, constraints and examples for non-vacuous proof obligations. |
+| https://dafny.org/dafny/OnlineTutorial/guide | Getting Started with Dafny: A Guide; inspect the relevant behavior, constraints and examples for non-vacuous proof obligations. |
+| https://lean-lang.org/theorem_proving_in_lean4/ | Theorem Proving in Lean 4; inspect the relevant behavior, constraints and examples for non-vacuous proof obligations. |
+| https://github.com/tlaplus/tlaplus | tlaplus/tlaplus; inspect the relevant behavior, constraints and examples for non-vacuous proof obligations. |

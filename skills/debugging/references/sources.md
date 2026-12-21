@@ -18,3 +18,14 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **causal reproduction ladder**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://rr-project.org/ | rr: lightweight recording & deterministic debugging; inspect the relevant behavior, constraints and examples for causal reproduction ladder. |
+| https://clang.llvm.org/docs/AddressSanitizer.html | AddressSanitizer - Clang; inspect the relevant behavior, constraints and examples for causal reproduction ladder. |
+| https://clang.llvm.org/docs/ThreadSanitizer.html | ThreadSanitizer - Clang; inspect the relevant behavior, constraints and examples for causal reproduction ladder. |
+| https://docs.python.org/3/library/faulthandler.html | faulthandler; inspect the relevant behavior, constraints and examples for causal reproduction ladder. |

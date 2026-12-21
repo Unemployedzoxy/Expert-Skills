@@ -41,6 +41,12 @@ Do not run every adversarial technique mechanically. Build an uncertainty map fr
 4. Fix confirmed regression and rerun minimal and broader tests; isolate mutation changes.
 5. Summarize campaign scope, seeds, budget, outcomes and untested cases.
 
+## Domain execution recipe
+
+**Counterexample lifecycle.** Choose a property based on a contract and likely failure surface. Fix input bounds and seed, isolate shared state, execute in disposable fixtures, shrink counterexamples and preserve exact command, artifact digest and environment. Reproduce independently; for nondeterminism record observed frequency and confidence limits instead of declaring it fixed after one pass. Rerun minimized case then a bounded campaign and mutation checks; report untested risks. Never run fault injection against production.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Never mutate a live project or run uncontrolled load against services. Surviving mutants indicate possible test gaps, not confirmed bugs.

@@ -14,3 +14,17 @@ Preview keyframes, motion and actual audio. Render a short interval to catch mis
 
 ## Review
 Check all scene boundaries, first/last frames, caption sync, audio tracks, frame count and duration with probe/decode. Watch actual export; preview alone is not proof of final render. Record user-visible visual judgments separately from technical checks in JEA.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Text should appear at narration beat |
+| Action | Convert timestamps to frame indices; inspect boundary frames |
+| Acceptance evidence | Text absent before entry, visible during required span and synchronized after export |
+| Negative control | Shift a required overlay one frame beyond its declared entry boundary; boundary frame inspection must detect it. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

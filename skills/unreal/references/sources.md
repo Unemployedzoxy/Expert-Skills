@@ -17,3 +17,15 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **gameplay authority and multiplayer behavior**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://dev.epicgames.com/documentation/en-us/unreal-engine/networking-overview-for-unreal-engine | Networking Overview for Unreal Engine; inspect the relevant behavior, constraints and examples for gameplay authority and multiplayer behavior. |
+| https://dev.epicgames.com/documentation/en-us/unreal-engine/functional-testing-in-unreal-engine | Functional Testing in Unreal Engine; inspect the relevant behavior, constraints and examples for gameplay authority and multiplayer behavior. |
+| https://dev.epicgames.com/documentation/en-us/unreal-engine/actor-role-and-remote-role-in-unreal-engine | Actor Role and Remote Role in Unreal Engine; inspect the relevant behavior, constraints and examples for gameplay authority and multiplayer behavior. |
+| https://dev.epicgames.com/documentation/en-us/unreal-engine/replicating-actor-components-in-unreal-engine | Replicating Actor Components in Unreal Engine; inspect the relevant behavior, constraints and examples for gameplay authority and multiplayer behavior. |
+| https://dev.epicgames.com/documentation/unreal-engine/testing-and-debugging-networked-games-in-unreal-engine | Testing and Debugging Networked Games in Unreal Engine; inspect the relevant behavior, constraints and examples for gameplay authority and multiplayer behavior. |

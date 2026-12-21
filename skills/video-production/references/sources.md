@@ -15,3 +15,15 @@ Verify exact revision, current API, license, terms for media/models, and tool av
 | https://www.w3.org/WAI/media/av/ | accessible deliverables |
 | https://opentimelineio.readthedocs.io/en/latest/ | editable timeline interchange; verify exporter support |
 | https://www.ebu.ch/publications/technical-specifications | broadcast delivery requirements; use selected specification |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **timeline continuity and output conformance**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://opentimelineio.readthedocs.io/en/latest/tutorials/otio-timeline-structure.html | Timeline Structure; inspect the relevant behavior, constraints and examples for timeline continuity and output conformance. |
+| https://ffmpeg.org/ffprobe.html | ffprobe Documentation; inspect the relevant behavior, constraints and examples for timeline continuity and output conformance. |
+| https://www.w3.org/TR/ttml2/ | Timed Text Markup Language 2 (TTML2); inspect the relevant behavior, constraints and examples for timeline continuity and output conformance. |
+| https://www.itu.int/rec/R-REC-BS.1770 | BS.1770 : Algorithms to measure audio programme loudness and true-peak audio level; inspect the relevant behavior, constraints and examples for timeline continuity and output conformance. |
+| https://github.com/AcademySoftwareFoundation/OpenColorIO | AcademySoftwareFoundation/OpenColorIO; inspect the relevant behavior, constraints and examples for timeline continuity and output conformance. |

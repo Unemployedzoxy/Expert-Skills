@@ -17,3 +17,14 @@
 | https://docs.github.com/en/copilot/concepts/agents/about-agent-skills | Copilot skills |
 | https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/docs/porting-to-a-new-harness.md | portability and native tool mapping concepts |
 | https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/using-superpowers/references | example host-specific mappings |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **host-capability acceptance**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://docs.github.com/en/copilot/how-tos/use-copilot-agents/coding-agent/create-skills | Adding agent skills for GitHub Copilot - GitHub Docs; inspect the relevant behavior, constraints and examples for host-capability acceptance. |
+| https://agentskills.io/integrate-skills | How to add skills support to your agent - Agent Skills; inspect the relevant behavior, constraints and examples for host-capability acceptance. |
+| https://modelcontextprotocol.io/specification/ | Specification - Model Context Protocol; inspect the relevant behavior, constraints and examples for host-capability acceptance. |
+| https://github.com/anthropics/skills | anthropics/skills; inspect the relevant behavior, constraints and examples for host-capability acceptance. |

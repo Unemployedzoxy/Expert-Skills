@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Measure prompt processing, generation throughput, peak memory, correctness and malformed output.
 5. Compare at least a few representative tasks; preserve model/runtime parameters and report failed cases.
 
+## Domain execution recipe
+
+**Memory budgets and reproducible runtime selection.** Measure available RAM/VRAM after OS and UI overhead, model weights, KV cache, runtime scratch and peak prefill. Compare quantization, context length, backend support and offload using the same prompt set; fit a reserve before increasing context. Measure first-token latency, tokens/s, peak memory and structured output success; evaluate representative task quality and cold/warm runs. Deliver model revision/runtime config and an OOM fallback; do not download models without authorization.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Avoid assuming all layers fit in VRAM. Do not silently download large models or overwrite existing runtime settings.

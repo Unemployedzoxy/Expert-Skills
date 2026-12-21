@@ -14,3 +14,17 @@ For long footage chunk by time range, optionally delegate only with actual autho
 
 ## Render review
 For generated or edited video check identity and continuity, transitions, motion artifacts, missing/blank frames, text legibility, audio sync and unexpected cuts. Compare candidate revisions against frozen criteria. Report timestamps and evidence with suggested repairs; use JEA for subjective criteria and MCA for measurable gates. If scene sampling misses rapid motion, watch actual continuous segment before claiming it passed.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Single sampled image misses a short event |
+| Action | Identify sparse intervals and target dense sampling at event region |
+| Acceptance evidence | Only observed intervals support claims; unresolved gaps explicitly listed |
+| Negative control | Use a known short event absent from sparse sampled frames; the coverage report must label the interval unobserved, not infer the event was absent. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

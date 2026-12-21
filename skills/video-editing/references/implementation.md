@@ -21,3 +21,17 @@ This is a starting recipe, not automatic suitability: inspect duration, color, s
 
 ## Finish
 Decode final media, confirm streams, actual dimensions/fps/duration and playback target. Inspect opening/interior/ending and all edit boundaries, audio and caption sync. For clip variants test crop, safe zones and exact output specs from target platform's current docs. Preserve edit decisions and originals. A successful command exit is necessary, not sufficient.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | VFR clip with audio offset must trim correctly |
+| Action | Probe PTS and audio; decode cut boundaries and validate muxed output |
+| Acceptance evidence | Cut matches intended real timestamps; measured sync within declared tolerance |
+| Negative control | Shift fixture audio beyond the declared sync tolerance; the measurement must fail before the corrected cut is accepted. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

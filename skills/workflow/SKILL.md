@@ -33,6 +33,10 @@ The researcher should compare at least three relevant real products or flows whe
 
 For multi-file, greenfield, cross-platform, architecture or complete-project tasks, read the full specialist role, the architecture and quality-gate guidance, and the task-contract template before coding. Read MCA/AURA when selecting integrity checks, and JEA when making material decisions or judging delivery. Choose applicable installed specialist skills; if unavailable, perform their responsibilities using local evidence. Use the project contract and memory templates for long tasks. Do not demand separate role installation.
 
+## Equal specialist priority
+
+Select specialists by the user's requirements, dependency order, risk and actual evidence needs. Catalogue popularity, number of references and whether a task is visual or invisible must not determine which specialist gets depth or verification. For each selected domain, record its task contract, task-relevant source evidence, concrete artifact, acceptance check and handoff. A backend, game, accessibility, data, device, media or systems specialist deserves the same opportunity to research and verify its own boundary as a frontend specialist. Use the compact procedure for small/local models and load only relevant deeper resources; never load all 52 skills to satisfy this rule. Scope and risk govern depth, so irrelevant specialists need not be called.
+
 ## Startup and delivery discipline
 
 Read [host capability map](references/cli-platforms.md) when starting on a new host or when tool availability is unclear. Use the native loader and actual exposed tools; no plugin, hook or runtime agent is implied. For substantial tasks apply [staged delivery](references/staged-delivery.md) and [test-first engineering](references/test-first.md), bundled here so a single workflow install suffices. If installed, expert-bootstrap, delivery-planning and test-first provide standalone versions. A small model can execute one plan row and one test loop at a time.

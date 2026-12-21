@@ -25,3 +25,15 @@ Inspect the exact version, permissions, licenses and compatibility. Gallery exam
 | [Emil Kowalski skills — pinned MIT revision](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95) | Purposeful motion, animation review, mobile-native checks and UI-library selection |
 | [Jakub Krehel skills — pinned MIT revision](https://github.com/jakubkrehel/skills/tree/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a) | Evidence-based interface, motion, layout, writing, accessibility and viewport review |
 | [Matt Pocock skills — pinned MIT revision](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | Primary-source research and behavioral implementation/testing discipline |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **cross-device audit and fix evidence**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://www.w3.org/WAI/WCAG22/quickref/ | How to Meet WCAG (Quickref Reference); inspect the relevant behavior, constraints and examples for cross-device audit and fix evidence. |
+| https://www.w3.org/WAI/ARIA/apg/ | ARIA Authoring Practices Guide; inspect the relevant behavior, constraints and examples for cross-device audit and fix evidence. |
+| https://playwright.dev/docs/accessibility-testing | Accessibility testing; inspect the relevant behavior, constraints and examples for cross-device audit and fix evidence. |
+| https://developer.chrome.com/docs/lighthouse/accessibility/ | Lighthouse accessibility score  /  Chrome for Developers; inspect the relevant behavior, constraints and examples for cross-device audit and fix evidence. |
+| https://www.w3.org/WAI/test-evaluate/ | Evaluating Web Accessibility Overview; inspect the relevant behavior, constraints and examples for cross-device audit and fix evidence. |

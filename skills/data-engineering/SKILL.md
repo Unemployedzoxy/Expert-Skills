@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Test with fixtures, idempotent reruns, partial failures and reconciliation counts.
 5. Record input/output versions, data quality metrics and recovery strategy.
 
+## Domain execution recipe
+
+**Replay-safe data pipelines.** Specify source schema/version, event identity, partitioning, event time, late-data policy and quality thresholds. Define idempotent transform and sink commit/checkpoint semantics; observe duplicates, out-of-order input, schema drift, nulls and crash/restart in a fixture. Reconcile counts and keyed aggregates against a deterministic oracle; quarantine invalid records with reasons. Evidence: schema, sample lineage, replay output and reconciliation, including backfill and rollback limits.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not silently discard rows, leak personal data or mix evaluation data into training inputs.

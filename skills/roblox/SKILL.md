@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Design DataStore persistence with explicit error handling and bounded retries; test in isolated environments.
 5. Use Studio multiplayer testing for latency, replication, respawn, mobile controls and saves.
 
+## Domain execution recipe
+
+**Authoritative persistence and remote contracts.** Define a remote payload schema and server-owned permissions, rate limits and reward transitions. Keep client UI optimistic only when reconciliation exists. Use stable event IDs and idempotent server-side state updates; record retry and duplicate handling in a local mocked datastore fixture. Test two synthetic players, failed persistence, reconnect and repeated delivery. Evidence: Studio multi-client test and invariant that valid rewards are granted once, without touching live player data.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not trust client score or inventory. Do not publish without approval. Avoid paid random rewards and manipulative social pressure.

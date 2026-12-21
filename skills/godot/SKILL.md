@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Store level definitions as resources or validated data; manage scene changes and save state.
 5. Run available headless tests and export checks; playtest actual input, scene transitions and performance.
 
+## Domain execution recipe
+
+**Scene seams, signals and resource ownership.** Map node ownership, signal connection lifetime and resource sharing before coding. Use reusable scenes with explicit signals, not hidden global state; keep deferred calls and timers scoped to the owner. Verify repeated scene replacement, duplicate callbacks, orphan nodes, saved resource reload and exported platform build. Evidence: scene tree contract, replayable test scene, profiler capture and output package.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not mix Godot 3 and 4 APIs. Avoid global singletons for all mutable game state. Verify exported behavior.

@@ -12,3 +12,14 @@
 | https://playwright.dev/docs/best-practices | browser interaction tests |
 | https://developer.android.com/training/testing | Android test strategy |
 | https://docs.unity3d.com/Manual/testing-editortestsrunner.html | Unity test framework starting point; verify current version |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **behavioral regression design**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://hypothesis.readthedocs.io/en/latest/ | Hypothesis 6.177.1 documentation; inspect the relevant behavior, constraints and examples for behavioral regression design. |
+| https://testing-library.com/docs/guiding-principles/ | Guiding Principles; inspect the relevant behavior, constraints and examples for behavioral regression design. |
+| https://testcontainers.com/guides/ | Getting Started Guides; inspect the relevant behavior, constraints and examples for behavioral regression design. |
+| https://martinfowler.com/articles/nonDeterminism.html | Eradicating Non-Determinism in Tests; inspect the relevant behavior, constraints and examples for behavioral regression design. |

@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Test workflow locally or on authorized CI; create rollback and recovery steps.
 5. Report exact run results and artifact checks; obtain approval before deployment or secret changes.
 
+## Domain execution recipe
+
+**Immutable delivery and rollback rehearsal.** Build once and deploy the same artifact digest. Pin dependencies, permissions and environment; capture SBOM/provenance if supported. Define rollout cohorts, health signals, stop thresholds, rollback steps and mixed-version schema compatibility. In an authorized staging fixture rehearse a failed deployment and restore known-good service and data paths. Evidence: immutable digest, CI logs, health metrics and recovery timeline; production execution is separate authorization.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Never echo credentials or execute untrusted workflow inputs as shell code. Do not claim deployment from configuration alone.

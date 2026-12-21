@@ -16,3 +16,14 @@ Verify exact revision, current API, license, terms for media/models, and tool av
 | https://www.w3.org/TR/webvtt1/ | WebVTT syntax |
 | https://ffmpeg.org/ffmpeg-filters.html | audio mix, loudness and silence filters |
 | https://www.ebu.ch/publications/recommendations | delivery loudness recommendations; select the actual standard |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **timing alignment and accessible delivery**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://www.w3.org/TR/ttml2/ | Timed Text Markup Language 2 (TTML2); inspect the relevant behavior, constraints and examples for timing alignment and accessible delivery. |
+| https://www.w3.org/WAI/media/av/transcripts/ | Transcripts; inspect the relevant behavior, constraints and examples for timing alignment and accessible delivery. |
+| https://ffmpeg.org/ffmpeg-resampler.html | FFmpeg Resampler Documentation; inspect the relevant behavior, constraints and examples for timing alignment and accessible delivery. |
+| https://github.com/SubtitleEdit/subtitleedit | SubtitleEdit/subtitleedit; inspect the relevant behavior, constraints and examples for timing alignment and accessible delivery. |

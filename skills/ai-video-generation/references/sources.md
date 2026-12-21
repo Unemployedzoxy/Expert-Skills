@@ -18,3 +18,14 @@ Verify exact revision, current API, license, terms for media/models, and tool av
 | https://huggingface.co/docs/diffusers/main/using-diffusers/text-img2vid | text/image-to-video pipeline examples and memory tradeoffs |
 | https://github.com/Wan-Video/Wan2.1 | model-specific runtime, conditioning and checkpoints; verify newer versions |
 | https://github.com/Lightricks/LTX-2 | local video model source and requirements; check current release and weight terms |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **controlled take comparison**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://huggingface.co/docs/diffusers/main/en/using-diffusers/svd | Stable Video Diffusion · Hugging Face; inspect the relevant behavior, constraints and examples for controlled take comparison. |
+| https://github.com/Tencent-Hunyuan/HunyuanVideo | Tencent-Hunyuan/HunyuanVideo; inspect the relevant behavior, constraints and examples for controlled take comparison. |
+| https://github.com/THUDM/CogVideo | zai-org/CogVideo; inspect the relevant behavior, constraints and examples for controlled take comparison. |
+| https://github.com/Vchitect/VBench | Vchitect/VBench; inspect the relevant behavior, constraints and examples for controlled take comparison. |

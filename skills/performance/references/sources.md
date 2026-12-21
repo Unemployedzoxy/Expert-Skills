@@ -19,3 +19,15 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **benchmark evidence and regression budgets**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://www.brendangregg.com/overview.html | Brendan Gregg: Overview; inspect the relevant behavior, constraints and examples for benchmark evidence and regression budgets. |
+| https://perf.wiki.kernel.org/index.php/Tutorial | perfwiki.github.io; inspect the relevant behavior, constraints and examples for benchmark evidence and regression budgets. |
+| https://github.com/HdrHistogram/HdrHistogram | HdrHistogram/HdrHistogram; inspect the relevant behavior, constraints and examples for benchmark evidence and regression budgets. |
+| https://grafana.com/docs/k6/latest/using-k6/thresholds/ | Thresholds; inspect the relevant behavior, constraints and examples for benchmark evidence and regression budgets. |
+| https://sre.google/sre-book/monitoring-distributed-systems/ | Google SRE: SRE Responsibilities and Management Frameworks; inspect the relevant behavior, constraints and examples for benchmark evidence and regression budgets. |

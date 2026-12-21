@@ -14,3 +14,17 @@ Separate dialogue, music, ambience, SFX and original audio stems when feasible. 
 
 ## Handoff
 Return transcript, sidecar(s), optional styled render, source/edit timestamp mapping and audio mix settings. Note model/tool versions, accuracy limits, diarization limitations and manually corrected sections. If the project has no audio, report that as an observed fact.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Caption drift increases across a clip |
+| Action | Compare three anchors and remap slope/offset only if justified |
+| Acceptance evidence | Monotonic cues, sync within declared tolerance at start/mid/end |
+| Negative control | Delay successive synthetic cues beyond tolerance; the start/middle/end anchor checks must identify drift rather than accept a global offset. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

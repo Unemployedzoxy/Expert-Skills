@@ -41,6 +41,12 @@ Prefer the platform’s supported C, C++ or Rust toolchain and vendor intrinsics
 4. Test with mocks or low-voltage bench fixtures; verify startup, sensor disconnect and reset behavior.
 5. Record hardware configuration, observed serial traces and limits; seek qualified supervision for hazardous hardware.
 
+## Domain execution recipe
+
+**Sensor validity and firmware recovery.** Define hardware revision, safe voltage/current range from datasheets, input units, sampling interval, valid range and timeout. Separate acquisition, quality flag and application logic; stale or disconnected readings must become invalid rather than silently reused. Reproduce using simulated sensor inputs, disconnect/reconnect or controlled low-voltage bench fixtures. Record watchdog/reset cause, timestamped samples and memory/latency budget. Evidence: firmware build, wiring map, synthetic fault test and measured recovery; do not bypass physical safety limits.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not bypass safety interlocks or give instructions for high-voltage, hazardous substance or dangerous machinery work.

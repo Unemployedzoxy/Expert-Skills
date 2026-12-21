@@ -16,3 +16,14 @@ Verify exact revision, current API, license, terms for media/models, and tool av
 | https://www.remotion.dev/docs/license | current tool license |
 | https://www.remotion.dev/docs/renderer | render API reference |
 | https://docs.blender.org/manual/en/latest/animation/index.html | 3D animation |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **frame-level composition contracts**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://www.remotion.dev/docs/use-current-frame | useCurrentFrame(); inspect the relevant behavior, constraints and examples for frame-level composition contracts. |
+| https://www.remotion.dev/docs/sequence | Sequence component; inspect the relevant behavior, constraints and examples for frame-level composition contracts. |
+| https://www.remotion.dev/docs/interpolate | interpolate(); inspect the relevant behavior, constraints and examples for frame-level composition contracts. |
+| https://www.remotion.dev/docs/fonts | Using fonts; inspect the relevant behavior, constraints and examples for frame-level composition contracts. |

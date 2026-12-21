@@ -61,6 +61,12 @@ Each batch entry contains time range, frame file/actual timestamp or stated grid
 
 A visual contact sheet is a useful reduction, not a complete playback review. Judge final files rather than previews when checking delivery.
 
+## Domain execution recipe
+
+**Coverage-aware video observation.** Probe timing and identify shot changes. Record every observation with timestamp or interval, frame/audio source, visible evidence and confidence; separate inference from observation. Use stratified samples across the timeline plus dense sampling around requested events, scene cuts and ambiguous moments. Never assert absence from sparse samples; report unobserved ranges and resolve consequential ambiguity using additional authorized frames. Evidence: time-indexed table, coverage map and reproducible sample commands.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

@@ -54,6 +54,12 @@ Keep narration, music and sound effects as separable tracks when possible. Prior
 
 Return the transcript, plain captions, optional styled render, mapping/adjustments, source and output duration, checked sections and any unresolved speech.
 
+## Domain execution recipe
+
+**Timing alignment and accessible delivery.** Measure source audio duration and video offset, transcribe only authorized input, then align cue boundaries to actual speech. Check start/middle/end for constant offset versus progressive drift and remap using measured anchors. Validate order, clashes, readability, speaker changes and intended audio cues; listen to sampled boundaries. Export requested SRT or WebVTT and verify playback after muxing. Evidence: anchor table, cue file, audio sync checks and any unintelligible segments.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

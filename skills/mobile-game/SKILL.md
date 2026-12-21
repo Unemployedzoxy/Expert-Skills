@@ -39,6 +39,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Validate level solvability with a solver or independent rule replay where applicable; seed generated levels.
 5. Build/test on device, measure frame pacing, memory, load times and interrupted sessions.
 
+## Domain execution recipe
+
+**Interrupted games and persistent progression.** Separate simulation from view and persist versioned stable IDs/checkpoints. Choose transactional storage or atomic replacement with recovery according to platform guarantees. Test background, interruption during commit, stale save migration, small screen and offline recovery; ensure rewards are granted once. Measure frame pacing and memory on the target low-end device. Evidence: fixture recovery at each write boundary and a packaged build or explicit build limitation.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not copy a commercial puzzle's layouts or assets. Use fair, optional rewards and no paid-chance mechanics; prototype fun before adding extras.

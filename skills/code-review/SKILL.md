@@ -38,6 +38,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 5. For material assessments use JEA from workflow or judgment: score distinct criteria against frozen anchors, require candidate-matched evidence, abstain if unknown, compare blind if appropriate, and preserve disagreements. Do not average away blocking issues.
 6. Report file/line, severity, impact, supporting evidence and minimal fix direction; state review scope.
 
+## Domain execution recipe
+
+**Change-risk review and compatibility.** Derive intended behavior and inspect diff plus callers, data migrations, authorization and concurrency boundaries. Build finding records with severity, exact line, triggering input, impact and reproduction evidence. For migration review test old/new client combinations, lock duration, interrupted backfill and rollback. Separate must-fix issues from improvements and re-review the actual fixed revision. Evidence: prioritized findings, checked paths, test outputs and unresolved risks.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not manufacture defects to fill a review. Do not edit reviewed code unless asked; label unverified claims.

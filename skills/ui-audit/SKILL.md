@@ -47,6 +47,12 @@ Start from rendered evidence and the user’s goal. Separate defects, platform v
 ## Acceptance matrix
 For each required screen, mark actual rendered review, functional task result, input method, layout adaptation, visual hierarchy, keyboard/focus and relevant accessibility checks. Use pass/fail/blocked/not-run. A screenshot or lint alone cannot establish a functional or accessible interface. Do not claim user-tested design without real users.
 
+## Domain execution recipe
+
+**Cross-device audit and fix evidence.** Select real tasks with clear completion criteria; inspect desktop/mobile viewport, keyboard/touch, focus order, text zoom, reduced motion and loading/error/empty states. Log issue ID, exact screen/state, evidence, severity, expected behavior and reproduction. Split functional/accessibility failures from semantic preferences and score the latter against the original brief. Verify corrected behavior and render checks for each finding; report unavailable devices and screenshots rather than substituting claims.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 
 - [Quick guide](references/guide.md)

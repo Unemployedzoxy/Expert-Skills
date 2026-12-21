@@ -24,3 +24,17 @@ Use isolated fixtures and approved tools. Never run destructive, external or cos
 
 ## Review
 Check both failure and success logs, command, environment and candidate identity. Negative controls must discriminate the defect; avoid claiming tests prove all behaviors. Apply MCA checks, AURA challenge and JEA judgment where appropriate. Re-run affected checks on the integrated candidate after changes.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Clock-dependent regression sometimes passes |
+| Action | Inject clock and choose recorded seed; fail before fix |
+| Acceptance evidence | Original test fails for correct reason and passes repeatedly after fix |
+| Negative control | Run the regression against the original faulty fixture and show the expected assertion failing; do not make a random failure count as a reproduction. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

@@ -67,6 +67,12 @@ Inspired by vargHQ's editing guide: inspect transcript and footage together; sel
 
 Verify actual output with ffprobe/decode and watch all joints plus beginning/end. Check audio sync, legibility, content accuracy and playback; a passing exit code is not an edit review. Use the production verifier when installed or equivalent native checks.
 
+## Domain execution recipe
+
+**Timestamp-correct editing.** Probe source stream time bases, PTS, duration, VFR/CFR, rotation, sample rate and channels before editing. Choose trim, re-encode or stream copy based on cut accuracy and delivery contract. Preserve source files, inspect boundary frames and compare audio against video around each cut. Confirm timestamp monotonicity, output duration, target encoding and subtitle timing. Evidence: reproducible command, ffprobe JSON and visual/audio spot checks; do not assume frame number equals elapsed time on VFR sources.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

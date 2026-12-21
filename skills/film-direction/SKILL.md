@@ -66,6 +66,12 @@ Beat: a fictional engineer discovers that a plant is growing toward light. Estab
 
 Create a cheap animatic before final generation; watch timing and inspect shot boundaries. Return the approved visual board, versioned register, shot cards and measurable timeline for production.
 
+## Domain execution recipe
+
+**Coverage and editability.** Translate story beats into audience information, action, framing, axis of action, eyeline, shot size, camera intention and cut purpose. Establish the minimum viable coverage (master, needed reactions and inserts) and mark assets and rights. Test the scene with storyboard thumbnails or a rough animatic before generating final imagery. Evidence: beat-to-shot coverage map, continuity sheet and rough edit showing that the intended information is available; label unproduced frames clearly.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

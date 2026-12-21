@@ -20,3 +20,16 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **memory budgets and reproducible runtime selection**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://huggingface.co/docs/transformers/kv_cache | Cache strategies · Hugging Face; inspect the relevant behavior, constraints and examples for memory budgets and reproducible runtime selection. |
+| https://huggingface.co/docs/transformers/quantization/overview | Overview · Hugging Face; inspect the relevant behavior, constraints and examples for memory budgets and reproducible runtime selection. |
+| https://github.com/kvcache-ai/ktransformers | kvcache-ai/ktransformers; inspect the relevant behavior, constraints and examples for memory budgets and reproducible runtime selection. |
+| https://github.com/ggml-org/llama.cpp/blob/master/tools/llama-bench/README.md | llama.cpp/tools/llama-bench/README.md at master · ggml-org/llama.cpp; inspect the relevant behavior, constraints and examples for memory budgets and reproducible runtime selection. |
+| https://docs.ollama.com/faq | Local FAQ - Ollama; inspect the relevant behavior, constraints and examples for memory budgets and reproducible runtime selection. |
+| https://docs.vllm.ai/en/latest/configuration/engine_args/ | Engine Arguments - vLLM; inspect the relevant behavior, constraints and examples for memory budgets and reproducible runtime selection. |

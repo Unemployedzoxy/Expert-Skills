@@ -55,6 +55,12 @@ Use one hierarchy (headline, supporting evidence, labels), consistent typography
 
 For local-only projects choose installed Remotion, Blender, or simpler FFmpeg overlays based on output need. Verify package/model licenses and actual APIs; don't buy a license, install dependencies or assume browser rendering is available without appropriate authorization.
 
+## Domain execution recipe
+
+**Frame-level composition contracts.** Declare frame rate, composition dimensions, duration, timing map and accessibility constraints. Convert each beat to an integer frame range once; drive all animation from the frame clock and control asynchronous assets. Validate text layout at target resolution and avoid reliance on a live browser clock. Render representative start/middle/end and transition-boundary frames with actual fonts and assets. Evidence: frame manifest, contact sheet, final render and text/audio synchronization report.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

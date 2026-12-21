@@ -11,3 +11,17 @@ For each reference identify a transferable reason, not a copied layout. Separate
 
 ## Example
 For a reading app, compare navigation depth, bookmark restoration, search/recovery, text-size settings and reading focus rather than cloning book covers or tab bars. Define tasks: open a book, resume after restart, find a passage, adjust text size. Record real tests and friction. If no readers participated, report findings as heuristic hypotheses.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Two products use conflicting onboarding flows |
+| Action | Compare task, segment, platform and constraints; test alternative prototypes |
+| Acceptance evidence | Decision linked to actual evidence, unknown preferences labeled assumptions |
+| Negative control | Use a prototype with a known objective task blocker and show it in the observation log; keep preference-only differences in a separate rubric and abstain when evidence is missing. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

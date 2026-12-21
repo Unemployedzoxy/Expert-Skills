@@ -41,6 +41,12 @@ Use C, C++ or Rust for maintainable system logic. Route boot code, interrupt stu
 4. Test process failure, cleanup, races and low-memory behavior using safe isolated fixtures.
 5. Measure startup, memory and latency on target hardware or label simulation limitations.
 
+## Domain execution recipe
+
+**Resource-budgeted systems engineering.** Specify platform ABI, lifecycle, ownership, privilege, IPC and failure recovery. Establish idle/active resident memory, CPU and startup baseline on comparable hardware. Inspect allocations, scheduler waits and I/O; choose one measured change and test resource exhaustion, cancellation and teardown. Evidence: benchmark commands, traces, before/after distribution and stable public behavior; avoid claiming portability without target testing.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not modify boot, driver or privileged configuration without approval and recovery path.

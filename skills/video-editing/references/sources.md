@@ -16,3 +16,15 @@ Verify exact revision, current API, license, terms for media/models, and tool av
 | https://ffmpeg.org/ffmpeg-codecs.html | encoder options |
 | https://ffmpeg.org/ffmpeg-formats.html | container and demuxer constraints |
 | https://trac.ffmpeg.org/wiki/Encode/H.264 | H.264 rate-control starting point; check installed encoder help |
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **timestamp-correct editing**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://ffmpeg.org/ffmpeg-utils.html | FFmpeg Utilities Documentation; inspect the relevant behavior, constraints and examples for timestamp-correct editing. |
+| https://ffmpeg.org/ffmpeg-bitstream-filters.html | FFmpeg Bitstream Filters Documentation; inspect the relevant behavior, constraints and examples for timestamp-correct editing. |
+| https://ffmpeg.org/ffmpeg-resampler.html | FFmpeg Resampler Documentation; inspect the relevant behavior, constraints and examples for timestamp-correct editing. |
+| https://ffmpeg.org/ffmpeg-scaler.html | FFmpeg Scaler Documentation; inspect the relevant behavior, constraints and examples for timestamp-correct editing. |
+| https://ffmpeg.org/ffmpeg-all.html | ffmpeg Documentation; inspect the relevant behavior, constraints and examples for timestamp-correct editing. |

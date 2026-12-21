@@ -39,6 +39,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Keep rules deterministic when feasible; separate level data, simulation, presentation and saves.
 5. Playtest onboarding, difficulty spikes, failure recovery, accessibility and restart.
 
+## Domain execution recipe
+
+**Playable loops and progression proof.** Prototype one core loop with clear goals and feedback. Define a progression manifest (stable level ID, ruleset version, seed, difficulty band, prerequisites, reward and completion oracle). For procedural puzzles prove solvability with a solver or validated construction; measure duplicate layouts and playtest sampled difficulty bands and edge stages. Avoid copying distinctive art or levels. Evidence: playtest observations, manifest and generator validation including saved progress across version changes.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not clone proprietary assets or use manipulative progression. Avoid random paid rewards, punitive streaks and currency clutter.

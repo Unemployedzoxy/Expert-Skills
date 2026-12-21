@@ -33,6 +33,12 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 4. Refactor with checks passing. Never weaken the test to obtain success. If tests cannot run or the existing behavior already passes, record the honest alternative procedure.
 5. Verify the final candidate; preserve command, result, candidate identity and untested behavior.
 
+## Domain execution recipe
+
+**Behavioral regression design.** Construct a test at the public behavior boundary, capture expected failure and ensure it fails for the intended reason. Stabilize random seed, clock, fixture and dependencies; use fault cases rather than assertions on internal call counts. For concurrency or flaky reports, isolate and replay traces instead of relying on retries. Show a negative control, green regression, and affected suite. Keep test-only utilities outside production behavior.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Full playbook and domain adaptations](references/implementation.md)

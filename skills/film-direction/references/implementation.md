@@ -14,3 +14,17 @@ Create asset ID plus revision, purpose, proportions/shape, material/color, recog
 
 ## Previsualization
 Build a low-cost animatic: panels, timing, temp audio and meaningful transitions. Check readability, direction, staging, silhouettes, continuity, rhythm and whether spoken/visual tracks serve different purposes. For 3D projects use Blender and camera blocking as useful. Carry geometry, lens, environment and object state into production. Output shot manifest and reference register with statuses; leave unresolved items marked pending.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Scene reveals important object without insert |
+| Action | Map beat information to coverage and rough animatic |
+| Acceptance evidence | Audience can understand reveal; missing shot identified before final generation |
+| Negative control | Remove the only planned insert revealing the key object from the animatic; the coverage map must mark the beat unsupported and route to a semantic review if needed. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

@@ -43,6 +43,12 @@ Use [assurance-record.schema.json](references/assurance-record.schema.json) for 
 4. Map each requirement to evidence; unresolved or stale evidence is not acceptance. For substantial work, inspect JEA review records from workflow or judgment (rubric digest, candidate, directly observed evidence, conflict resolution and route). A required missing judgment is not a pass, and a favorable judgment cannot bypass MCA or AURA.
 5. Publish scoped verification result with limitations; recompute after any relevant change.
 
+## Domain execution recipe
+
+**Non-vacuous proof obligations.** Model each requirement as precondition, input domain, state transition, invariant, oracle and required evidence. Verify that legal states are reachable and the predicate can fail; run a deliberately invalid local fixture to demonstrate the oracle rejects it. Distinguish finite test coverage, bounded model checks and general proofs. Track tool/solver version, bounds, assumptions, counterexample and candidate digest. A proof under an unverified assumption or a missing hard-gate artifact remains open and cannot be released as passed.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Never describe testing as formal proof. Do not claim independent verification if the same executor performed it.

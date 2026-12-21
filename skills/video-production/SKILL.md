@@ -68,6 +68,12 @@ Gate A: a complete brief and observable acceptance criteria. Gate B: camera/asse
 
 For compact mode, keep only the current recipe row, current shot and essential asset IDs in context; checkpoint before the next shot. For full jobs use the production manifest, helper scripts and specialist playbooks. The gate structure combines film-studio-skills, Open Film Skills, FFmpeg measurement workflows and Expert-Skills' existing verification systems.
 
+## Domain execution recipe
+
+**Timeline continuity and output conformance.** Lock delivery specs and a shot manifest with stable IDs, asset versions, rights, transition, timing, audio and continuity fields. Assemble a rough cut early to expose missing coverage and continuity before expensive generation. Compare adjacent shots, audio, caption timing and color using real frames. Export a master and validate streams, duration, aspect ratio, audio sync and required caption tracks. Evidence: timeline manifest, contact sheet, conformance report and unresolved creative decisions.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Execution playbook](references/implementation.md)

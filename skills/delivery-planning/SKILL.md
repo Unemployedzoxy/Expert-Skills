@@ -34,6 +34,12 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 5. Execute in dependency order; use test-first for behavior changes; review scope then quality; integrate and re-verify. Delegate only supported, authorized independent work. Track progress; do not stop at planning if asked to implement.
 6. Finish with candidate-bound evidence and remaining gaps; use AURA/JEA/MCA when operating under workflow.
 
+## Domain execution recipe
+
+**Dependency and integration planning.** For each slice record requirement IDs, inputs, outputs, write set, dependency IDs, acceptance command, rollback and owner. Topologically order slices; parallelize only non-overlapping writes and independent prerequisites. Start with one end-to-end risk-reducing slice; integrate and re-run affected checks before expanding. Example: schema/API/UI changes share a contract but only one migration owner. Evidence: dependency graph with no cycles, integrated test output and an explicit list of incomplete slices.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Resources
 - [Quick guide](references/guide.md)
 - [Full playbook](references/implementation.md)

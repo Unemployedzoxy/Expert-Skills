@@ -21,3 +21,17 @@ Run project-level checks on the merged candidate, not merely on individual slice
 
 ## Compact mode
 Read one row of the plan. Confirm dependencies, read paths, write one check, implement minimum change, run check, save result, repeat. Keep current slice plus essential contracts in context; never guess missing evidence.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | DB migration and API both edit schema.ts |
+| Action | Assign one owner and explicit predecessor; integrate then start dependent UI |
+| Acceptance evidence | No cycle, shared file collision or missing requirement |
+| Negative control | Give two unordered slices the same schema.ts write owner or introduce a dependency cycle; the plan check must identify the conflict. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

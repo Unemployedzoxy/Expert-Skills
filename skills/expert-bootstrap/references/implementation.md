@@ -10,3 +10,17 @@ Read the installed version of the installer help; identify scope and names, revi
 
 ## Recovery
 If the session loses context, read the current project state, decision record, task contract, plan and last check output; compare candidate identity and re-run affected checks. If evidence or implementation is missing, return task to pending. Proceed within authorized scope.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Only global skills exist and host has no delegate API |
+| Action | Record global source and loader scope; simulate sequential role packets |
+| Acceptance evidence | No project-update false negative interpreted as absence; no fabricated delegation |
+| Negative control | Use a simulated project-only discovery result while a global lock is present; the scope decision must flag the mismatch instead of declaring the skill absent. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

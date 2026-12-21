@@ -24,3 +24,15 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **lifecycle and device contracts**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://api.flutter.dev/flutter/widgets/State/dispose.html | dispose method - State class - widgets library - Dart API; inspect the relevant behavior, constraints and examples for lifecycle and device contracts. |
+| https://api.flutter.dev/flutter/widgets/AppLifecycleListener-class.html | AppLifecycleListener class - widgets library - Dart API; inspect the relevant behavior, constraints and examples for lifecycle and device contracts. |
+| https://docs.flutter.dev/testing/integration-tests | Check app functionality with an integration test; inspect the relevant behavior, constraints and examples for lifecycle and device contracts. |
+| https://docs.flutter.dev/perf/best-practices | Performance best practices; inspect the relevant behavior, constraints and examples for lifecycle and device contracts. |
+| https://docs.flutter.dev/ui/adaptive-responsive | Adaptive and responsive design in Flutter; inspect the relevant behavior, constraints and examples for lifecycle and device contracts. |

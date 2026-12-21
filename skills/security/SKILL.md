@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Prioritize remediation by impact, evidence and exploitability within authorized scope.
 5. Retest fixes; document remaining coverage gaps and operational safeguards.
 
+## Domain execution recipe
+
+**Authorization and defensive regression matrix.** Threat-model assets, trust boundaries, actor roles and data flows. In a synthetic local fixture reproduce broken authorization at the trusted operation, then enforce deny-by-default and validate each action against ownership. Test allowed/denied, cross-user IDs, stale credentials and malformed inputs; sanitize logs and artifacts. Prioritize findings by demonstrated impact and exposure. Evidence: threat map, sanitized before/after tests, dependency findings and remaining uncertainty. No live-target probing.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not provide offensive exploitation, credential harvesting, stealth or harmful automation; do not claim complete security.

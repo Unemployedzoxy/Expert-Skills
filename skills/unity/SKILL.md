@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Use ScriptableObjects or versioned data for level/config content; avoid mutable shared asset state.
 5. Run EditMode/PlayMode checks and profiler/device builds; verify scene transitions and save recovery.
 
+## Domain execution recipe
+
+**Scene ownership and packaged validation.** Define scene/prefab ownership, input action map, asset dependencies and save schema. Pair event registration and disposal over scene reloads; isolate deterministic game rules from MonoBehaviour timing where practical. Test EditMode rules, PlayMode lifecycle, reload and device build separately. Profile allocation and frame time on target hardware, with repeatable camera/scene. Evidence: tests, packaged target run and measured frame report; Unity Editor success alone is insufficient.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Avoid per-frame allocations and Find calls in hot paths. Do not change engine major version or renderer without migration plan.

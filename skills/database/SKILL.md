@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Test nulls, duplication, concurrent writes, constraints, backup restoration and rollback.
 5. Measure representative query latency and document operational impact.
 
+## Domain execution recipe
+
+**Safe schema evolution and integrity.** Define old/new reader-writer compatibility, transaction semantics and lock budgets. Expand with a compatible field, backfill bounded resumable batches, validate constraints and row reconciliation, then contract only after old clients drain. Test duplicate, concurrent, null and interrupted cases on representative fixtures; do not run destructive migrations against live data. Evidence: migration SQL, explain plans, lock timing, row checks and tested restore or rollback procedure.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Never run destructive migrations against live data without approval and verified recovery. Indexes cost writes/storage; avoid N+1 queries.

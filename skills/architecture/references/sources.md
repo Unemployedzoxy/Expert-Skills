@@ -18,3 +18,15 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **evolutionary architecture and service boundaries**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://martinfowler.com/bliki/StranglerFigApplication.html | Strangler Fig; inspect the relevant behavior, constraints and examples for evolutionary architecture and service boundaries. |
+| https://martinfowler.com/bliki/BranchByAbstraction.html | Branch By Abstraction; inspect the relevant behavior, constraints and examples for evolutionary architecture and service boundaries. |
+| https://learn.microsoft.com/en-us/azure/architecture/patterns/strangler-fig | Strangler Fig Pattern - Azure Architecture Center; inspect the relevant behavior, constraints and examples for evolutionary architecture and service boundaries. |
+| https://learn.microsoft.com/en-us/azure/architecture/patterns/circuit-breaker | Circuit Breaker Pattern - Azure Architecture Center; inspect the relevant behavior, constraints and examples for evolutionary architecture and service boundaries. |
+| https://github.com/ddd-by-examples/library | ddd-by-examples/library; inspect the relevant behavior, constraints and examples for evolutionary architecture and service boundaries. |

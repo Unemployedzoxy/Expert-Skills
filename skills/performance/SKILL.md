@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Change one cause and compare equivalent runs; consider correctness, power and quality trade-offs.
 5. Report distribution, sample count, environment and regression checks.
 
+## Domain execution recipe
+
+**Benchmark evidence and regression budgets.** Freeze workload, hardware, warm-up, sample count, concurrency, build flags and baseline. Collect throughput, error rate, p50/p95/p99 and resource usage together; trace queueing versus compute, then change one bottleneck. Verify multiple paired runs and compare distributions, not only means; test cold start and tail behavior separately. Publish raw samples, profiler capture and candidate identity; reject improvements that trade away correctness or fail declared resource bounds.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not claim improvement from a microbenchmark that ignores production workload. Avoid premature optimization.

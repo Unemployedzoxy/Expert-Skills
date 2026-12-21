@@ -20,3 +20,14 @@ Use relevant sources as starting points, not mandatory dependencies. Check avail
 
 ## Source selection
 For substantial work, use official version-matched documentation first, then concrete implementation examples and tests; compare more than one feasible source when a material choice is unclear. Record URL, exact path/revision/date, observation, license, relevance and limitations. If unavailable, state that and continue with local evidence. Do not reuse proprietary assets or distinctive designs.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **scene ownership and packaged validation**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://docs.unity3d.com/6000.0/Documentation/Manual/execution-order.html | Event function execution order; inspect the relevant behavior, constraints and examples for scene ownership and packaged validation. |
+| https://docs.unity3d.com/Packages/com.unity.test-framework@1.4/manual/index.html | index; inspect the relevant behavior, constraints and examples for scene ownership and packaged validation. |
+| https://docs.unity3d.com/Packages/com.unity.project-auditor@1.0/manual/index.html | index; inspect the relevant behavior, constraints and examples for scene ownership and packaged validation. |
+| https://docs.unity3d.com/6000.0/Documentation/Manual/Profiler.html | Unity Profiler; inspect the relevant behavior, constraints and examples for scene ownership and packaged validation. |

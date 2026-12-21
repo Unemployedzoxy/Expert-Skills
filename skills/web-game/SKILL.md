@@ -39,6 +39,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Load assets with failure states; pause on visibility changes and save at safe checkpoints.
 5. Test at narrow/wide sizes, throttled CPU, touch and representative browser; profile frame cost.
 
+## Domain execution recipe
+
+**Simulation clock and browser resilience.** Use deterministic fixed or bounded simulation steps; keep render interpolation separate. Define pause/resume behavior explicitly when page visibility or focus changes. Test tab suspension, resize, DPR changes, input and audio unlock on target browsers. Validate WebGL context-loss recovery if applicable and restore save without advancing the clock unexpectedly. Evidence: fixture state snapshots before/after suspension and real device/browser traces.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Avoid huge canvases and unbounded animation loops. Provide fallback if target graphics APIs are unsupported.

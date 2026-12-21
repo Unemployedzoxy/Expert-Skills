@@ -25,3 +25,15 @@ For substantial work, use official version-matched documentation first, then con
 ## Architecture-specific implementation
 
 Use the exact vendor ISA manual and platform ABI for the target. The assembly decision, proof obligations and tooling catalog live in [rust-c-cpp sources](https://github.com/Unemployedzoxy/Expert-Skills/blob/main/skills/rust-c-cpp/references/sources.md). Prefer kernel/platform source and official manuals over snippets.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **resource-budgeted systems engineering**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://docs.kernel.org/admin-guide/cgroup-v2.html | Control Group v2; inspect the relevant behavior, constraints and examples for resource-budgeted systems engineering. |
+| https://docs.kernel.org/trace/index.html | Linux Tracing Technologies Guide; inspect the relevant behavior, constraints and examples for resource-budgeted systems engineering. |
+| https://man7.org/linux/man-pages/man2/epoll_wait.2.html | epoll_wait(2) - Linux manual page; inspect the relevant behavior, constraints and examples for resource-budgeted systems engineering. |
+| https://learn.microsoft.com/en-us/windows/win32/etw/about-event-tracing | About Event Tracing - Win32 apps; inspect the relevant behavior, constraints and examples for resource-budgeted systems engineering. |
+| https://valgrind.org/docs/manual/manual.html | Valgrind; inspect the relevant behavior, constraints and examples for resource-budgeted systems engineering. |

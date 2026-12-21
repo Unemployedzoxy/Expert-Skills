@@ -45,6 +45,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 
 Study relevant real user flows from Mobbin iOS or authorized platform examples, then adapt the underlying task and hierarchy into an original interface. Use the installed Flutter SDK and existing Material/Cupertino widgets; respect adaptive navigation, MediaQuery, semantics and reduced motion. Do not assume a React registry component is portable to native. Map primary task, navigation, loading, error, offline, denied permissions and recovery. Review actual screens for safe areas, long labels, text scaling, accessible hit areas and keyboard behavior; handle lifecycle transitions without losing user state. Test core flow on representative device/emulator, including interruption and reopen. If no device is available, record verification limits. Use ux-research, design-system and ui-audit as appropriate.
 
+## Domain execution recipe
+
+**Lifecycle and device contracts.** Select state ownership by lifetime and isolate services behind interfaces. Test navigation, process death or recreation, suspended network, theme and text scale changes; cancel subscriptions and timer owners, guard asynchronous widget updates. Build one real flow with loading/error/retry and persistence before completing screens. Evidence: widget tests, real-device frame trace and lifecycle fixture with single callback per event.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not add an alternative state framework without reason. Avoid unbounded scroll layout and unsupported plugins.

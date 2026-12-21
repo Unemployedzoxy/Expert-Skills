@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Check links, commands, filenames, version assumptions and consistency with implementation.
 5. Run examples if possible and label untested instructions; update stale claims.
 
+## Domain execution recipe
+
+**Executable documentation and version drift.** Identify audience and distinguish install tutorial, reference, explanation and troubleshooting. Verify commands against actual host version and official CLI help, use disposable fixtures for safe commands, and show expected outcomes or untested status. Include prerequisites, platform/shell variants, update scope, data impact and recovery when meaningful. Trace claims to actual checked behavior and link exact local files. Evidence: runnable examples, link/anchor checks and a concise version matrix.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not claim features or compatibilities not present. Keep one canonical install path.

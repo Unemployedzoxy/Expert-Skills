@@ -45,3 +45,17 @@ Keep an issue list keyed by criterion, evidence and impact. Investigate disagree
 ## 7. Handoff
 
 Report candidate and rubric identities, review method and observed sessions, criterion scores/reasons/evidence, disagreements, coverage, gate states, aggregate if available, route, next action, and limits. For project acceptance, the verification specialist attaches JEA decision evidence plus MCA/AURA test results to the certificate. JEA is never an authorization layer or substitute for qualified human judgment on consequential decisions.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | A/B preference reverses when swapped |
+| Action | Freeze rubric/evidence; blind both orderings and record per-criterion disagreement |
+| Acceptance evidence | Unstable criterion unresolved; cannot compensate for hard gate failure |
+| Negative control | Provide two conflicting swapped-order verdicts for the same criterion; aggregation must route the unresolved criterion to review rather than average it away. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

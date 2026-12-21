@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Set camera, render engine, resolution and export options; apply transforms only when appropriate.
 5. Inspect wireframe, closeups, texture paths, render output and reimport exported asset.
 
+## Domain execution recipe
+
+**Asset delivery and target reimport.** Declare target engine, unit scale, coordinate axes, origin, transform conventions, topology, material slots and texture budgets. Build one representative asset, apply transforms when appropriate, inspect UV/normal seams and validate texture/rig rights. Export with explicit settings and reimport in the target, checking bounding boxes, rotation, material slots and animation. Evidence: source blend, export manifest, target screenshots and measured triangle/texture counts.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not assume gallery asset reuse is permitted. Avoid gratuitous geometry and baked effects that break engine import.

@@ -37,6 +37,12 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 4. Use asset references, replication and event-driven updates consciously; profile tick and loading cost.
 5. Run available build, automation and packaged-play tests; inspect logs and representative hardware.
 
+## Domain execution recipe
+
+**Gameplay authority and multiplayer behavior.** Map GameMode, GameState, Controller, Pawn and ownership per target version. Separate authoritative operations, replicated state, presentation callbacks and persistence. Check RPC ownership and validation; exercise listen/dedicated mode and at least two clients with loss, latency, reconnect and invalid requests in local projects. Test functional level behavior and packaging independently. Evidence: client/server logs with same event ID, final converged state, trace and cooked build; distinguish editor tests from multi-process tests.
+
+For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
+
 ## Guardrails
 
 Do not copy project content without license. Avoid expensive Blueprint Tick and synchronous asset loads in gameplay.

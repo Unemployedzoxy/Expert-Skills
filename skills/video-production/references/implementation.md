@@ -23,3 +23,17 @@ A director owns shot order and continuity; a generator produces only assigned sh
 
 ## Format contracts
 Master shot intervals are half-open [start_frame, end_frame) with no gaps for the primary edited picture. Transitions/overlays are separate tracks or precomposed within those shots. Media timestamps from variable-frame-rate sources need explicit mapping to the master frame grid. Keep a source file path, trim start/end and edit operation records separately from generation prompts. Never derive speech timings from word counts.
+
+## Scenario acceptance check
+
+Use this as a reusable example, adapting the fixture and thresholds to the actual project.
+
+| Field | Record |
+|---|---|
+| Scenario | Two shots disagree on prop placement |
+| Action | Check continuity fields and rough edit before final generation |
+| Acceptance evidence | Continuity resolved or deliberate transition documented; output streams conform |
+| Negative control | Swap a prop ID or shot metadata field in a synthetic continuity sheet; the manifest check must detect it, or record a rubric judgment backed by frames. |
+| Handoff | Requirement ID, target version, source and exact section, candidate ID, commands or observation method, raw evidence, pass/fail/not-run and remaining risks. |
+
+For substantial work use the task contract and MCA/AURA/JEA roles as available. An objective failure stays open even if a semantic review is favorable. For creative work, use the negative control only where an objective oracle exists; otherwise record a rubric criterion, direct observation, and uncertainty. A documented scenario is a test design, not evidence that an actual implementation has passed.

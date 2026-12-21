@@ -24,3 +24,14 @@ For substantial work, use official version-matched documentation first, then con
 ## Architecture-specific implementation
 
 Select the exact MCU reference manual, errata, compiler ABI and vendor startup source. Use the assembly decision and verification catalog in [rust-c-cpp sources](https://github.com/Unemployedzoxy/Expert-Skills/blob/main/skills/rust-c-cpp/references/sources.md); never generalize instruction timing or register behavior across chips.
+
+## Domain depth reference routes
+
+New discovery references, retrieved during the December 2026 catalog review. Select an exact section or example for **sensor validity and firmware recovery**; verify the current version, license and scope at task time. The presence of a reference does not authorize installation or execution. Use the implementation scenario to turn the selected reference into an observable acceptance check.
+
+| Source | Research target |
+|---|---|
+| https://docs.zephyrproject.org/latest/develop/test/ztest.html | Test Framework; inspect the relevant behavior, constraints and examples for sensor validity and firmware recovery. |
+| https://docs.espressif.com/projects/esp-idf/en/latest/esp32/api-reference/system/wdts.html | Watchdogs - ESP32 -; inspect the relevant behavior, constraints and examples for sensor validity and firmware recovery. |
+| https://docs.platformio.org/en/latest/plus/debugging.html | Debugging; inspect the relevant behavior, constraints and examples for sensor validity and firmware recovery. |
+| https://www.raspberrypi.com/documentation/pico-sdk/ | Raspberry Pi Documentation - Pico C SDK; inspect the relevant behavior, constraints and examples for sensor validity and firmware recovery. |
