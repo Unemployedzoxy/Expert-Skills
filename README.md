@@ -262,6 +262,10 @@ Example: a visually polished app with broken persistence fails its correctness/e
 
 The workflow includes JEA's rubric, schemas and script, so installing workflow alone retains judgment support.
 
+### AURA adaptive campaign 2.0
+
+AURA now has a deterministic local `aura_plan.py` scheduler in both workflow and adversarial-testing. It prioritizes mandatory probes, then impact, evidence weakness, exposure and estimated cost; it defers optional work when mandatory probes cannot fit. Oracle negative controls, recorded original/minimized replays, actual coverage, fault isolation, flaky/harness classification and candidate-bound regression evidence make the campaign more reproducible. The planner neither runs tests nor certifies results. A failed or missing mandatory probe cannot be averaged away by JEA.
+
 ### JEA adaptive token routing
 
 JEA now routes bounded objective tasks to deterministic checks without an extra judge call, defers judgment when pre-JEA objective evidence fails or is missing, uses a compact evidence packet for standard semantic review, and retains full independent/comparative review where required. Substantial projects retain mandatory JEA. Reuse only demonstrably unchanged evidence; rejudge affected criteria after changes. The optional local `scripts/budget_route.py` utility in workflow and judgment selects a route without an LLM call; it does not assess acceptance. Actual token savings depend on model/CLI and must be measured on matched tasks.

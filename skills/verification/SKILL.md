@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## AURA evidence gate
+
+Inspect AURA's candidate-matched oracle validation, actual campaign results, minimized replay, regression reruns and unresolved mandatory probes. Planner output is scheduling, not evidence of execution or a pass. Confirmed counterexamples stay open until fixed and replayed; invalid harnesses, flaky leads and missing mandatory checks prevent favorable assurance. Do not let JEA override these gaps.
+
 ## Integrated assurance record
 
 Keep MCA, AURA and JEA results bound to the same candidate identity and contract. MCA records objective obligations and oracles; AURA records challenge strategies and replayable counterexamples; JEA records semantic criteria, evidence coverage and abstentions. Do not collapse them into one score.

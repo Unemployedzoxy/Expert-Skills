@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## AURA challenge handoff
+
+Use the installed workflow or adversarial-testing AURA campaign planner to prioritize mandated failure-path checks and high-impact uncertainty. Independently reproduce confirmed regressions when available, validate the oracle with negative controls, classify flaky/invalid-harness results separately, and report actual executed coverage and unresolved evidence. Do not count planned or unrun tests.
+
 ## Core procedure
 
 1. Translate acceptance criteria into observable test cases and prioritize data loss, security and core functionality.

@@ -33,6 +33,16 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 
 Do not run every adversarial technique mechanically. Build an uncertainty map from changed boundaries, MCA invariants, dependency failures and defect history. Rank uncertainty by impact, likelihood, observability and existing-check weakness; spend the next bounded test on the highest expected information gain. Preserve seed, environment and minimal replay data for every confirmed counterexample. Surviving a campaign reduces uncertainty only within its tested scope.
 
+## AURA adaptive campaign 2.0
+
+1. Freeze candidate/contract and make an uncertainty ledger: invariant, changed boundary, fault hypothesis, impact, exposure, evidence weakness, cost, required flag, oracle, negative control, status and replay pointer. Use ordinal rankings, not fabricated probabilities.
+2. Reserve mandatory probes first; within a tier prioritize high impact, then evidence weakness, exposure and lower estimated cost. Choose the smallest discriminating test. Replan after observations; use deterministic local tools before asking a model to reason. Never replace a required check with a cheaper optional probe.
+3. Validate the harness on a known good case and a deliberately wrong case in an isolated fixture. If the oracle cannot distinguish them, repair the harness; do not count campaign survival. Record actual case/state/transition coverage and seeds, not scheduled work.
+4. Route a confirmed violation to revise immediately; separate reproducible counterexamples, flaky leads, invalid harnesses and test gaps. Minimize input/schedule and retain original trace, exact candidate/harness/tool/environment, expected vs observed, and replay. Verify the regression fails before the fix and passes after; run fresh probes and required broader gates.
+5. Bound case count, time, memory, network and retries. Budget exhaustion or unsupported mandatory evidence means blocked/inconclusive, not pass. Reuse only demonstrably unchanged evidence with current-candidate provenance; changed dependencies invalidate affected checks. Handoff objective results to MCA and targeted semantic uncertainty to JEA; AURA does not certify.
+
+For a bounded deterministic plan, see [adaptive campaign playbook](references/adversarial-testing.md) and run `python scripts/aura_plan.py <campaign.json>` from the installed skill root. The utility is not a test runner or release decision.
+
 ## Core procedure
 
 1. Choose observable invariant and risk; create isolated non-production fixture and reproducible seed.
@@ -43,7 +53,7 @@ Do not run every adversarial technique mechanically. Build an uncertainty map fr
 
 ## Domain execution recipe
 
-**Counterexample lifecycle.** Choose a property based on a contract and likely failure surface. Fix input bounds and seed, isolate shared state, execute in disposable fixtures, shrink counterexamples and preserve exact command, artifact digest and environment. Reproduce independently; for nondeterminism record observed frequency and confidence limits instead of declaring it fixed after one pass. Rerun minimized case then a bounded campaign and mutation checks; report untested risks. Never run fault injection against production.
+**Counterexample lifecycle.** Choose a property based on a contract and likely failure surface. Fix input bounds and seed, isolate shared state, execute in disposable fixtures, shrink counterexamples and preserve exact command, artifact digest and environment. Reproduce independently; for nondeterminism record empirical failure frequency and uncertainty (confidence limits only with justified sampling assumptions) instead of declaring it fixed after one pass. Rerun minimized case then a bounded campaign and mutation checks; report untested risks. Never run fault injection against production.
 
 For a small/local model, work on one observable behavior at a time: record the input and expected outcome, select the closest source, make a bounded change and capture the actual check result. For domain-specific case and acceptance evidence, read [the implementation scenario](references/implementation.md#scenario-acceptance-check). Select a version-matched source from [the deeper source routes](references/sources.md#domain-depth-reference-routes) for each uncertain decision. If a required tool or device is missing, identify the unsupported check instead of reporting it as passed.
 

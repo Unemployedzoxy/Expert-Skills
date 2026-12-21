@@ -71,6 +71,16 @@ For substantial work, freeze one candidate identity and use one versioned contra
 
 Scale as compact, standard or critical using the system playbooks. For substantial work, validate the integrated record with [assurance record schema](references/assurance-record.schema.json).
 
+## AURA adaptive campaign 2.0
+
+1. Freeze candidate/contract and make an uncertainty ledger: invariant, changed boundary, fault hypothesis, impact, exposure, evidence weakness, cost, required flag, oracle, negative control, status and replay pointer. Use ordinal rankings, not fabricated probabilities.
+2. Reserve mandatory probes first; within a tier prioritize high impact, then evidence weakness, exposure and lower estimated cost. Choose the smallest discriminating test. Replan after observations; use deterministic local tools before asking a model to reason. Never replace a required check with a cheaper optional probe.
+3. Validate the harness on a known good case and a deliberately wrong case in an isolated fixture. If the oracle cannot distinguish them, repair the harness; do not count campaign survival. Record actual case/state/transition coverage and seeds, not scheduled work.
+4. Route a confirmed violation to revise immediately; separate reproducible counterexamples, flaky leads, invalid harnesses and test gaps. Minimize input/schedule and retain original trace, exact candidate/harness/tool/environment, expected vs observed, and replay. Verify the regression fails before the fix and passes after; run fresh probes and required broader gates.
+5. Bound case count, time, memory, network and retries. Budget exhaustion or unsupported mandatory evidence means blocked/inconclusive, not pass. Reuse only demonstrably unchanged evidence with current-candidate provenance; changed dependencies invalidate affected checks. Handoff objective results to MCA and targeted semantic uncertainty to JEA; AURA does not certify.
+
+Use [adaptive campaign playbook](references/adversarial-testing.md) and `python scripts/aura_plan.py <campaign.json>` from the installed workflow root; handoff actual test evidence, not its plan output.
+
 ## Complete-project execution
 1. Inventory target, tools and existing work. Map requested features to concrete deliverables and dependencies. Specify requirements and success checks, including run/build instructions and real core flows.
 2. Run the Researcher gate before selecting architecture, stack or visual direction. Collect the [research brief](references/RESEARCH_BRIEF.md), compare current directions and inspect exact reference implementations; resolve only blocking ambiguity. Do not start production edits until the brief and plan are ready or an explicit evidence fallback is recorded. Create contracts for shared interfaces before parallel implementation.
