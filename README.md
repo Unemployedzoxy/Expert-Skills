@@ -243,19 +243,24 @@ The systems form one non-compensating assurance lifecycle: **MCA contracts → i
 
 Use **compact** mode for bounded low-risk changes, **standard** mode for normal multi-file delivery and **critical** mode for security-, safety-, privacy- or data-integrity-sensitive work. The risk tier changes depth, never honesty about what was not run.
 
-```mermaid
-flowchart TD
-    A[User requirements] --> R[Researcher: current directions]
-    R --> S[Exact reference implementations]
-    S --> B[MCA: contract and gates]
-    B --> P[Dependency-ordered plan and test-first checks]
-    P --> C[Specialist implementation]
-    C --> D[Deterministic tests and AURA challenges]
-    D --> E[JEA: atomic evidence-based review]
-    E --> F{Required checks and review resolved?}
-    F -->|No| C
-    F -->|Yes| G[Scoped verification certificate]
-```
+<p align="center">
+  <a href="docs/assets/assurance-flow.svg"><img src="docs/assets/assurance-flow.svg" width="100%" alt="From requirements to a scoped certificate through MCA, AURA and JEA. Unresolved checks return to implementation."></a>
+</p>
+
+[Open the full-size workflow](docs/assets/assurance-flow.svg)
+
+<details>
+<summary>Read the workflow as text</summary>
+
+1. Define the user’s requirements and success criteria.
+2. Research current approaches and inspect the relevant implementations.
+3. **MCA** maps requirements to a contract with explicit checks.
+4. Plan in dependency order, write tests first and implement the change.
+5. Run deterministic checks and **AURA** challenges. Reproduce any failures.
+6. **JEA** reviews the evidence for each required judgment.
+7. If a check fails or evidence is missing, return to implementation and repeat the affected checks. Once all required checks and reviews pass, issue a scoped certificate recording the revision, results and limits.
+
+</details>
 
 JEA takes inspiration from [TypeSafe Jev's structured decisions](https://docs.typesafe.ai/introduction), [MT-Bench judge research](https://arxiv.org/abs/2306.05685), [position-bias research](https://arxiv.org/abs/2406.07791) and [JudgeBench](https://arxiv.org/abs/2410.12784). It is an original skill and local Python decision utility, **not the Jev model or vendor integration**. No remote API, paid service, credentials, or extra dependencies are needed. The active model or authorized reviewer supplies judgments; deterministic code validates identity and input structure, handles abstention and conflicting review, and calculates conservative weighted scores. An eligible decision is advisory and cannot override MCA/AURA failures or authorize release.
 
