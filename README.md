@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/assets/expert-skills-hero.svg" alt="Expert Skills — portable, reference-driven, verification-first engineering skills" width="100%">
+  <img src="docs/assets/expert-skills-workflow-e5a9870.svg" alt="Expert Skills — 52 skills for AI coding agents. Example: trace a retry, reuse the request key and verify that two tries create one order." width="100%">
 </p>
 
 <h1 align="center">Expert Skills</h1>

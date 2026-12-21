@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 460" width="1440" height="460" font-family="DejaVu Sans, Arial, sans-serif" fill="#141931">
+<title>Expert Skills — 52 skills for AI coding agents</title>
+<desc>Example request to prevent duplicate orders. Trace the retry, reuse the request key, then verify that two attempts create one order.</desc>
+<defs><pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="4" cy="4" r="1.6" fill="#b3b8d1"/></pattern></defs>
+<rect width="1440" height="460" rx="25" fill="#f7f5ee"/>
+<rect x="722" y="15" width="700" height="430" fill="url(#dots)"/>
+<g transform="translate(64 74)">
+<rect width="68" height="55" rx="10" fill="#3438db"/><path d="M14 15l13 12-13 12M33 39h20" stroke="white" stroke-width="6" fill="none"/>
+<text x="87" y="37" font-size="24" letter-spacing="3" font-weight="bold">AGENT TOOLKIT</text>
+<text y="175" x="-6" font-size="100" letter-spacing="-6" font-weight="bold">Expert Skills</text>
+<text y="248" font-size="36">52 skills for AI coding agents</text>
+<text y="305" font-size="30" fill="#373bbb" font-weight="bold">Research. Build. Verify.</text></g>
+<g transform="translate(752 40)"><rect x="5" y="7" width="526" height="90" rx="14" fill="#151930"/><rect width="526" height="90" rx="14" fill="#181c36" stroke="#151930" stroke-width="3"/><text x="22" y="53" fill="#fff" font-size="21" font-weight="bold" font-family="DejaVu Sans Mono, monospace">EXAMPLE</text><path d="M145 23v44" stroke="#fff" opacity=".45" stroke-width="2"/><text x="167" y="54" fill="#fff" font-size="29">Fix duplicate orders</text></g>
+<g transform="translate(784 134)"><rect x="5" y="7" width="526" height="90" rx="14" fill="#151930"/><rect width="526" height="90" rx="14" fill="#c7ceff" stroke="#151930" stroke-width="3"/><text x="22" y="53" fill="#141931" font-size="21" font-weight="bold" font-family="DejaVu Sans Mono, monospace">RESEARCH</text><path d="M145 23v44" stroke="#141931" opacity=".45" stroke-width="2"/><text x="167" y="54" fill="#141931" font-size="29">Trace the retry</text></g>
+<g transform="translate(816 228)"><rect x="5" y="7" width="526" height="90" rx="14" fill="#151930"/><rect width="526" height="90" rx="14" fill="#4447dc" stroke="#151930" stroke-width="3"/><text x="22" y="53" fill="#fff" font-size="21" font-weight="bold" font-family="DejaVu Sans Mono, monospace">BUILD</text><path d="M145 23v44" stroke="#fff" opacity=".45" stroke-width="2"/><text x="167" y="54" fill="#fff" font-size="29">Reuse the request key</text></g>
+<g transform="translate(848 322)"><rect x="5" y="7" width="526" height="90" rx="14" fill="#151930"/><rect width="526" height="90" rx="14" fill="#b1f2c9" stroke="#151930" stroke-width="3"/><text x="22" y="53" fill="#102c25" font-size="21" font-weight="bold" font-family="DejaVu Sans Mono, monospace">VERIFY</text><path d="M145 23v44" stroke="#102c25" opacity=".45" stroke-width="2"/><text x="167" y="54" fill="#102c25" font-size="29">2 tries, 1 order</text><path d="M465 44l11 11 22-24" fill="none" stroke="#105137" stroke-width="6"/></g>
+</svg>
