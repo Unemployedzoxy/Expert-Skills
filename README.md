@@ -4,6 +4,10 @@
 
 <h1 align="center">Expert Skills</h1>
 
+> [!IMPORTANT]
+> **BETA TESTING**  
+> Skills and setup instructions may change. If something breaks, open an issue with your coding agent, its version, the skill name, and steps to reproduce the problem. Remove secrets and private project details before posting.
+
 <p align="center">
   <strong>Research-first engineering playbooks for AI coding agents.</strong><br>
   Inspect real references. Adapt them to the target stack. Build with specialists. Verify the result.
