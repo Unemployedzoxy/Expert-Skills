@@ -23,7 +23,7 @@ class SpecialistDepthTests(unittest.TestCase):
 
     def test_readme_catalog_counts(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        rows = dict(re.findall(r'^\\| \\[([a-z0-9-]+)\\]\\(skills/[^)]+\\) \\| .*? \\| \\[(\\d+)\\]\\(skills/[^)]+\\) \\|$', readme, re.M))
+        rows = dict(re.findall(r'^\| \[([a-z0-9-]+)\]\(skills/[^)]+\) \| .*? \| \[(\d+)\]\(skills/[^)]+\) \|$', readme, re.M))
         skills = list((ROOT / "skills").glob("*/references/sources.md"))
         self.assertEqual(set(rows), {p.parent.parent.name for p in skills})
         total = 0
