@@ -9,6 +9,14 @@
 - Environment:
 - Overall status: passed / failed / blocked / inconclusive / accepted-with-risk
 
+## MCA 2.0 integrity
+- Frozen contract digest and version:
+- Per-check candidate/contract bindings:
+- Observed result, tool/version, procedure and evidence paths/SHA-256:
+- Negative-control result and separate hashed artifacts where required:
+- AURA record and hashed artifact, unresolved count:
+- Strict audit outcome (bookkeeping only):
+
 ## Checks
 | ID | Requirement/invariant | Tool + version | Command/procedure | Result | Evidence |
 |---|---|---|---|---|---|

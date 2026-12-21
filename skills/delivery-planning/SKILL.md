@@ -34,6 +34,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 5. Execute in dependency order; use test-first for behavior changes; review scope then quality; integrate and re-verify. Delegate only supported, authorized independent work. Track progress; do not stop at planning if asked to implement.
 6. Finish with candidate-bound evidence and remaining gaps; use AURA/JEA/MCA when operating under workflow.
 
+## MCA contract readiness
+
+For substantial work define v2 obligation IDs, required oracle-backed checks, measured bounds, explicit negative-control policy and assurance tier before coding. Use workflow or verification's `mca_audit.py freeze` to reject missing coverage and preserve an independently frozen digest. Revise/version the contract before changing requirements; no silent goalpost changes.
+
 ## Domain execution recipe
 
 **Dependency and integration planning.** For each slice record requirement IDs, inputs, outputs, write set, dependency IDs, acceptance command, rollback and owner. Topologically order slices; parallelize only non-overlapping writes and independent prerequisites. Start with one end-to-end risk-reducing slice; integrate and re-run affected checks before expanding. Example: schema/API/UI changes share a contract but only one migration owner. Evidence: dependency graph with no cycles, integrated test output and an explicit list of incomplete slices.

@@ -262,6 +262,10 @@ Example: a visually polished app with broken persistence fails its correctness/e
 
 The workflow includes JEA's rubric, schemas and script, so installing workflow alone retains judgment support.
 
+### MCA strict contract audit 2.0
+
+MCA now supports a strict local `mca_audit.py` preflight and evidence audit in workflow and verification. Freeze versioned oracle-backed obligations before coding; reject uncovered requirement IDs, changed contract definitions, mismatched per-check candidate identities, missing or modified evidence files, unverified negative controls and unsupported formal claims. Standard/critical contracts retain AURA and JEA gates. The tool verifies bookkeeping and local file hashes, not the truth of recorded evidence; legacy checks remain available for v1 contracts. No new external dependencies.
+
 ### AURA adaptive campaign 2.0
 
 AURA now has a deterministic local `aura_plan.py` scheduler in both workflow and adversarial-testing. It prioritizes mandatory probes, then impact, evidence weakness, exposure and estimated cost; it defers optional work when mandatory probes cannot fit. Oracle negative controls, recorded original/minimized replays, actual coverage, fault isolation, flaky/harness classification and candidate-bound regression evidence make the campaign more reproducible. The planner neither runs tests nor certifies results. A failed or missing mandatory probe cannot be averaged away by JEA.

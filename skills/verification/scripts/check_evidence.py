@@ -25,6 +25,8 @@ def digest(root, names):
     return "sha256:" + hashlib.sha256(manifest).hexdigest()
 
 def check(contract, cert, expected):
+    if contract.get("mca_version") == "2.0":
+        return ["MCA v2 contract requires mca_audit.py verify; legacy checker cannot certify it"]
     errors = []
     if not expected or cert.get("candidate_digest") != expected:
         errors.append("certificate candidate does not match independently supplied identity")

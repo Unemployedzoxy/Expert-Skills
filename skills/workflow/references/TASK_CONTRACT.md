@@ -46,6 +46,14 @@
 
 ## Assumptions and unresolved questions
 
+## MCA 2.0 freeze
+- mca_version: 2.0
+- Assurance tier: compact / standard / critical
+- independently frozen contract SHA-256:
+- Every requirement/invariant mapped to a mandatory check:
+- Oracle, expected result, method, negative control or justification for each check:
+- Standard/critical: mandatory AURA and JEA review checks:
+
 ## Required verification
 | Check ID | Requirement covered | Tool/procedure | Required? | Result |
 |---|---|---|---|---|

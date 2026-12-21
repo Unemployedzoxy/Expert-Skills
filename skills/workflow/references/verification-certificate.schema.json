@@ -86,6 +86,75 @@
           },
           "limitations": {
             "type": "string"
+          },
+          "candidate_digest": {
+            "type": "string",
+            "minLength": 1
+          },
+          "contract_digest": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "observed": {
+            "type": "string",
+            "minLength": 1
+          },
+          "artifact_hashes": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "path",
+                "sha256"
+              ],
+              "properties": {
+                "path": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "sha256": {
+                  "type": "string",
+                  "pattern": "^[0-9a-f]{64}$"
+                }
+              }
+            }
+          },
+          "negative_control": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "result",
+              "artifact_hashes"
+            ],
+            "properties": {
+              "result": {
+                "const": "rejected"
+              },
+              "artifact_hashes": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "path",
+                    "sha256"
+                  ],
+                  "properties": {
+                    "path": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "sha256": {
+                      "type": "string",
+                      "pattern": "^[0-9a-f]{64}$"
+                    }
+                  }
+                }
+              }
+            }
           }
         },
         "additionalProperties": false
@@ -111,6 +180,10 @@
           "items": {
             "type": "string"
           }
+        },
+        "model": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "additionalProperties": false
@@ -264,6 +337,52 @@
         },
         "limitations": {
           "type": "string"
+        }
+      }
+    },
+    "contract_version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "contract_digest": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "aura_record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "candidate_digest",
+        "contract_digest",
+        "result",
+        "unresolved_count",
+        "artifact"
+      ],
+      "properties": {
+        "candidate_digest": {
+          "type": "string",
+          "minLength": 1
+        },
+        "contract_digest": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "result": {
+          "enum": [
+            "pass",
+            "fail",
+            "blocked",
+            "inconclusive",
+            "not-run"
+          ]
+        },
+        "unresolved_count": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "artifact": {
+          "type": "string",
+          "minLength": 1
         }
       }
     }

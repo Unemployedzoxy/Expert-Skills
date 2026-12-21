@@ -71,6 +71,14 @@ For substantial work, freeze one candidate identity and use one versioned contra
 
 Scale as compact, standard or critical using the system playbooks. For substantial work, validate the integrated record with [assurance record schema](references/assurance-record.schema.json).
 
+## MCA 2.0 — strict contract and evidence audit
+
+For new substantial work, use the v2 contract fields and `python scripts/mca_audit.py freeze <contract.json>` before production edits; keep the returned contract digest independently in the task record. Declare assurance tier, stable requirement/invariant IDs, requirement kind (objective or semantic), objective or semantic check method, oracle and expected observation, mandatory mapping and negative-control policy. Every obligation needs a required check. Semantic checks route through `jea-review`; formal claims need a named model, assumptions and proof artifact. Standard/critical work reserves `aura-review` and `jea-review` as mandatory checks.
+
+Before acceptance independently identify the candidate and run `python scripts/mca_audit.py verify <contract.json> <certificate.json> --contract-digest <frozen-digest> --candidate <identity> --root <evidence-root>`. Require exact contract version/digest and candidate binding per observed check, matched result, inspected positive evidence with SHA-256 file hashes, negative control where specified, and no stale/orphan/duplicate checks. Include actual AURA status/unresolved count and JEA artifacts when required. Freeze excludes only post-run check result and candidate_revision. Any semantic contract change requires a new version/digest, review and affected reruns.
+
+The validator checks record integrity, not whether a test really ran, an oracle is correct, a proof is valid or a candidate is safe. Read artifacts and verify actual checks independently. Continue to use comprehensive MCA/AURA/JEA assurance; no script may authorize release, override unresolved evidence or convert accepted-with-risk into verified.
+
 ## AURA adaptive campaign 2.0
 
 1. Freeze candidate/contract and make an uncertainty ledger: invariant, changed boundary, fault hypothesis, impact, exposure, evidence weakness, cost, required flag, oracle, negative control, status and replay pointer. Use ordinal rankings, not fabricated probabilities.
@@ -185,7 +193,7 @@ Run `python scripts/judge.py digest references/jea/default-rubric.json` then `py
 
 ## Evidence utility
 
-Python 3.9+: use `python scripts/check_evidence.py digest --root <project> <explicit-file-paths...>` from the installed skill directory (or use the absolute script path). The digest is SHA-256 of compact UTF-8 JSON containing sorted [normalized POSIX path, SHA-256 of bytes] pairs for the explicitly named candidate files. Include all files affecting the claim, not just one convenient file. For a clean commit use an exact commit SHA as identity instead. Run `python scripts/check_evidence.py check <contract.json> <certificate.json> --candidate <independently-computed-identity>` to check required results and identity consistency. This is not a schema validator or test runner; validate both JSON objects against the bundled schemas using an available JSON Schema validator and inspect the actual artifacts/reviews separately.
+Python 3.9+: use `python scripts/check_evidence.py digest --root <project> <explicit-file-paths...>` from the installed skill directory (or use the absolute script path). The digest is SHA-256 of compact UTF-8 JSON containing sorted [normalized POSIX path, SHA-256 of bytes] pairs for the explicitly named candidate files. Include all files affecting the claim, not just one convenient file. For a clean commit use an exact commit SHA as identity instead. For legacy v1 contracts only, run `python scripts/check_evidence.py check <contract.json> <certificate.json> --candidate <independently-computed-identity>` to check required results and identity consistency. This is not a schema validator or test runner; validate both JSON objects against the bundled schemas using an available JSON Schema validator and inspect the actual artifacts/reviews separately.
 
 ## Completion
 

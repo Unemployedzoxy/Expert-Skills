@@ -29,6 +29,10 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. Read the full specialist role for consequential decisions and handoffs. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 
+## MCA contract readiness
+
+For substantial work define v2 obligation IDs, required oracle-backed checks, measured bounds, explicit negative-control policy and assurance tier before coding. Use workflow or verification's `mca_audit.py freeze` to reject missing coverage and preserve an independently frozen digest. Revise/version the contract before changing requirements; no silent goalpost changes.
+
 ## Core procedure
 
 1. Map existing components, dependencies and read/write data flow.
