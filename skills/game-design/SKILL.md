@@ -20,7 +20,7 @@ description: Design original 2D/3D games, core loops, mechanics, levels and play
 For new builds, substantive redesigns, architecture choices and nontrivial implementation, follow this order before production edits. Do not jump from the prompt to a scaffold or default style.
 
 1. **Understand the request.** Inspect the actual project, audience, target platform, version, requirements, constraints, non-goals and success checks.
-2. **Research current directions.** Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
+2. **Research current directions.** Match each question to the source’s specialty, platform and version. Explain why it fits. No website has automatic priority. Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
 3. **Inspect reference implementations.** Use the bundled source library to find concrete examples, components, source files or official samples that implement the needed behavior. Check exact source, compatibility, license and dependencies. Separate inspiration from usable implementation evidence.
 4. **Plan before coding.** Compare feasible directions, select the original approach with reasons, map references to decisions, identify rejected patterns and write an executable plan with acceptance checks. For substantial tasks hand the research brief to the implementer before production changes.
 5. **List the work before starting.** Show a short checklist in dependency order. Name the deliverable and a concrete check for each item. A plan written as this checklist serves both steps.
@@ -30,7 +30,7 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 **Domain evidence lens:** Current genre leaders and player-facing patterns, engagement and accessibility principles; original mechanics, content and art only.
 
-For web or mobile UI portions, use Mobbin as the first external visual-discovery source and follow the visual quality workflow; game genre and technical implementation research use their own primary sources.
+For web or mobile UI, choose references by the requested behavior and platform. Use the visual quality workflow for design and genre-specific examples for gameplay.
 
 For a small or context-constrained task, follow the numbered procedure. For substantial implementation, unfamiliar APIs, difficult bugs or complete-project work, read the local execution playbook and consult its task-relevant source library during the research gate, before deciding on implementation. For substantial UI/game/visual work, read the visual quality workflow and original reference catalog; inspect relevant examples before choosing direction and synthesize an original design. Load only more references relevant to the current slice; do not dump every catalog into the model context.
 

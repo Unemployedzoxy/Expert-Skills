@@ -219,13 +219,13 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 **Research → Plan → List → Build → Verify.** Before starting, show the work in dependency order with a deliverable and a check for each item. For small tasks, a brief checklist can double as the plan. For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
 
-For new or meaningfully redesigned web and mobile UI, **Mobbin is the first product-flow and visual-pattern evidence source—not the designer and not a component registry**. Inspect actual relevant [website examples](https://mobbin.com/discover/sites/latest) or [mobile flows](https://mobbin.com/discover/apps/ios/latest), then form an original screen and journey brief. After that, use the repository's routed visual, component and motion sources to find exact implementation candidates for identified needs. Official version-matched docs remain primary for technical correctness.
+Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. For example, a request to fix carousel inertia can go directly to a slider example and the project’s input handlers. A checkout redesign may need real purchase flows and accessible form controls. See the [source guide](docs/REFERENCE_SOURCES.md).
 
 The UI source stack is deliberately separated: **Mobbin and real products for flows; HorizonX, Craftwork, 21st.dev, Affect UI and UIArc for visual direction; shadcn/Base UI/Radix and targeted .dev component libraries for implementation; Motion Primitives, Transitions.dev and Bencho for purposeful motion; Libraries.dev and official docs for dependency and technical checks.** Do not mix showcase components before a design system exists, assume every gallery is open source, or let a fashionable effect replace product judgment.
 
 ### Web design and motion examples
 
-After studying the flow in Mobbin, pick a reference that answers a specific question.
+Use the question in the brief to choose an example. The rows have no ranking.
 
 | Source | What to inspect |
 |---|---|
@@ -237,7 +237,7 @@ After studying the flow in Mobbin, pick a reference that answers a specific ques
 
 Record the exact example, the decision it informed and how to test it. Treat previews as inspiration unless reuse rights are confirmed.
 
-The source hierarchy is domain-specific. Backend work starts from official docs, protocol specifications and maintained source; Stack Overflow is only a version-checked diagnostic lead. Native work can use target-specific assembly when a profile or platform boundary proves the need, with declared ISA/ABI, a safe wrapper, reference behavior and measured verification. Mobile work uses Mobbin for flow evidence, official platform guidance for behavior, maintained samples for implementation and physical devices for final interaction evidence. Pinned MIT method references from Emil Kowalski, Jakub Krehel and Matt Pocock strengthen motion, UI critique, research and behavioral testing without copying their skills wholesale.
+Match evidence to the claim. Backend work starts from official docs, protocol specifications and maintained source; Stack Overflow is only a version-checked diagnostic lead. Native work can use target-specific assembly when a profile or platform boundary proves the need, with declared ISA/ABI, a safe wrapper, reference behavior and measured verification. Mobile work can use real products or Mobbin for flow evidence, official platform guidance for behavior, maintained samples for implementation and physical devices for final interaction evidence. Pinned MIT method references from Emil Kowalski, Jakub Krehel and Matt Pocock strengthen motion, UI critique, research and behavioral testing without copying their skills wholesale.
 
 When a user supplies a reference and asks for “something like this,” Expert Skills does not merely imitate the screenshot or mechanically translate files. It inspects the exact implementation and rights, recovers the behavior/rendering contract, maps source primitives to the target stack, chooses licensed reuse vs semantic port vs target-native reimplementation, proves the mechanism in a small slice, applies the requested transformation, and verifies target-native behavior and performance. React Three Fiber, liquid-glass WebGL, ShaderGradient and Liquid Logo are now pinned technique references for this workflow.
 
@@ -338,7 +338,7 @@ Seven independent media specialists cover film direction, AI shot generation, vi
 
 Example prompt:
 
-> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Run the Researcher gate: study current directions and exact reference implementations (Mobbin first for new web/mobile visuals); hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan, list deliverables and checks before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
+> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Run the Researcher gate: study current directions and exact reference implementations selected for the specific task and platform; hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan, list deliverables and checks before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
 
 For UI/game work, examine several relevant real references before design decisions, inspect exact compatible components or engine samples, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
@@ -423,7 +423,7 @@ Every skill is independently installable and carries its own task-relevant refer
 
 Use these guides when you need the full protocol rather than the compact README overview.
 
-- [Research-first delivery](docs/RESEARCH_FIRST.md): five-stage process, Mobbin-first visual discovery, reference implementation review and researcher handoff.
+- [Research-first delivery](docs/RESEARCH_FIRST.md): six steps, task-specific source selection, reference implementation review and researcher handoff.
 - [UX frontend suite](docs/UX_FRONTEND.md): component, research and motion methods; upstream audit.
 - [Image generation](skills/image-generation/SKILL.md): provider-neutral generation/editing workflow, 102 routed sources, plan schema and validator.
 - [Video production suite](docs/VIDEO_PRODUCTION.md): pipeline, installation and eleven source revisions.

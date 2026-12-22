@@ -9,9 +9,9 @@ Complete before production implementation for substantive tasks. Use concise row
 - Researcher execution: actual authorized delegate / sequential specialist pass; scope: read-only.
 
 ## 2. Current directions
-For web or mobile UI start the external visual discovery at Mobbin sites or iOS latest, according to the platform. Inspect relevant actual screens and flows where allowed. Verify platform-specific conventions and compare multiple real projects. For other domains choose current authoritative docs, releases, maintained projects or human-made exemplars. Do not equate trend popularity with suitability.
+Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. Inspect relevant actual screens and flows where allowed. Verify platform-specific conventions and compare multiple real projects. For other domains choose current authoritative docs, releases, maintained projects or human-made exemplars. Do not equate trend popularity with suitability.
 
-| Evidence ID | Exact URL / file / version | Viewed date and publication/update date if known | Observed pattern or fact | What it proves / limitation | Relevance and original adaptation |
+| Evidence ID | Question, source specialty and exact URL / file / version | Viewed date and publication/update date if known | Observed pattern or fact | What it proves / limitation | Relevance and original adaptation |
 |---|---|---|---|---|---|
 | | | | | | |
 

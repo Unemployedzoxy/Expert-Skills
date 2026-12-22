@@ -30,7 +30,7 @@ For new JavaScript browser 3D work create/import a substantive JavaScript scene 
 For new builds, substantive redesigns, architecture choices and nontrivial implementation, follow this order before production edits. Do not jump from the prompt to a scaffold or default style.
 
 1. **Understand the request.** Inspect the actual project, audience, target platform, version, requirements, constraints, non-goals and success checks.
-2. **Research current directions.** Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
+2. **Research current directions.** Match each question to the source’s specialty, platform and version. Explain why it fits. No website has automatic priority. Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
 3. **Inspect reference implementations.** Use the bundled source library to find concrete examples, components, source files or official samples that implement the needed behavior. Check exact source, compatibility, license and dependencies. Separate inspiration from usable implementation evidence.
 4. **Plan before coding.** Compare feasible directions, select the original approach with reasons, map references to decisions, identify rejected patterns and write an executable plan with acceptance checks. For substantial tasks hand the research brief to the implementer before production changes.
 5. **List the work before starting.** Show a short checklist in dependency order. Name the deliverable and a concrete check for each item. A plan written as this checklist serves both steps.
@@ -56,7 +56,7 @@ For a supplied WebGL, Three.js, React Three Fiber, GLSL, Canvas or native-render
 
 ## Actual 3D product rotation
 
-When a brief asks for a rotating product, orbit, 360-degree view or 3D hero, research current product experiences and matching renderer examples before choosing an implementation. Use Mobbin for visual direction when relevant, then inspect actual renderer and animation documentation. A flat image rotated by CSS, a sprite or a prerecorded clip is not genuine geometry; only use one as a clearly identified fallback or when the user explicitly requests it.
+When a brief asks for a rotating product, orbit, 360-degree view or 3D hero, research current product experiences and matching renderer examples before choosing an implementation. Inspect actual renderer and animation documentation. A flat image rotated by CSS, a sprite or a prerecorded clip is not genuine geometry; only use one as a clearly identified fallback or when the user explicitly requests it.
 
 1. Establish the product's silhouette and intended camera path; use an authorized GLB/glTF model or create original geometry (e.g. a cylindrical bottle with Three.js LatheGeometry, separate lid and label). Center the mesh pivot, validate units, normals, materials and model rights.
 2. Use Three.js in framework-neutral projects or React Three Fiber in compatible React projects. Create a perspective camera, scene, realistic lighting/materials, responsive canvas and a named product group. Keep accessible content and controls in HTML.

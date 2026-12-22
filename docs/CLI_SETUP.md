@@ -41,7 +41,7 @@ See the [maintained installer host table](https://github.com/vercel-labs/skills/
 
 ## Start prompt (any CLI)
 
-> Load expert-bootstrap and workflow from Expert-Skills. Confirm actual host tools and skill paths. Then complete my task using the relevant specialists. Run the Researcher gate before production implementation: understand the request, research current directions, inspect exact references (Mobbin first for web/mobile visual discovery), plan, then execute with test-first checks, MCA, AURA and JEA as appropriate. Work sequentially if delegation is unavailable; never claim unrun checks or fake independence.
+> Load expert-bootstrap and workflow from Expert-Skills. Confirm actual host tools and skill paths. Then complete my task using the relevant specialists. Run the Researcher gate before production implementation: understand the request, research current directions, inspect exact references by task and platform, plan, list deliverables and checks, then execute with test-first checks, MCA, AURA and JEA as appropriate. Work sequentially if delegation is unavailable; never claim unrun checks or fake independence.
 
 Optional persistent guidance: manually append the same short prompt to the existing host-specific project instructions file if supported. Do not replace AGENTS.md, CLAUDE.md, GEMINI.md or any other existing file. There is no automatic startup hook.
 

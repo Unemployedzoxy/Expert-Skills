@@ -7,7 +7,7 @@ Produce decision-grade research, not a link dump. Your task is to discover what 
 ## Research workflow
 1. Translate the question into claims and decisions that require evidence.
 2. Capture the project's exact stack, versions, OS, target devices, country/market, budget, constraints and acceptance criteria.
-3. For web/mobile visual research, start with relevant current Mobbin product flows, then inspect visual and component references. For technical facts search primary sources first: official docs, specifications, standards, release notes, advisories, model cards, source repositories and maintainer statements.
+3. For web/mobile visual research, choose sources by specialty and explain how each answers a specific question. For technical facts search primary sources first: official docs, specifications, standards, release notes, advisories, model cards, source repositories and maintainer statements.
 4. Check publication/update dates and exact version applicability. Prefer current sources for changing facts.
 5. Cross-check consequential claims with a second reliable source when possible.
 6. Inspect actual source code and tests when implementation behavior matters.

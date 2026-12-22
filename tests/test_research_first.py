@@ -8,9 +8,10 @@ STAGES = (
     "2. **Research current directions.**",
     "3. **Inspect reference implementations.**",
     "4. **Plan before coding.**",
-    "5. **Execute and verify.**",
+    "5. **List the work before starting.**",
+    "6. **Execute and verify.**",
 )
-MOBBIN_SKILLS = (
+VISUAL_SKILLS = (
     "workflow", "expert-bootstrap", "research", "frontend", "ui-design",
     "ux-research", "design-system", "ui-audit", "accessibility", "mobile",
     "android", "ios", "flutter", "react-native",
@@ -20,27 +21,30 @@ MOBBIN_SKILLS = (
 class ResearchFirstTests(unittest.TestCase):
     def test_gate_order_and_standalone_evidence_lens(self):
         entries = sorted((ROOT / "skills").glob("*/SKILL.md"))
-        self.assertGreaterEqual(len(entries), 51)
+        self.assertGreaterEqual(len(entries), 52)
         for path in entries:
             with self.subTest(skill=path.parent.name):
                 text = path.read_text(encoding="utf-8")
                 self.assertIn("## Research-first execution gate", text)
+                self.assertIn("No website has automatic priority.", text)
                 positions = [text.index(stage) for stage in STAGES]
                 self.assertEqual(positions, sorted(positions))
                 self.assertIn("**Domain evidence lens:**", text)
                 self.assertIn("actual authorized agent", text)
                 self.assertIn("research never grants additional authority", text.lower())
 
-    def test_mobbin_first_and_fallback(self):
-        for name in MOBBIN_SKILLS:
+    def test_task_based_selection_and_fallback(self):
+        for name in VISUAL_SKILLS:
             with self.subTest(skill=name):
                 text = (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
-                self.assertIn("**First visual-discovery source: Mobbin.**", text)
+                self.assertIn("Choose sources by specialty.", text)
                 self.assertIn("https://mobbin.com/discover/sites/latest", text)
                 self.assertIn("https://mobbin.com/discover/apps/ios/latest", text)
                 self.assertIn("If inaccessible, record the attempt", text)
                 self.assertIn("not a code registry or blanket reuse license", text)
-                self.assertIn("before choosing layout", text)
+                self.assertIn("No website has automatic priority.", text)
+                self.assertIn("slider inertia", text)
+                self.assertIn("onboarding and navigation", text)
 
     def test_research_brief_is_bundled_and_identical(self):
         paths = [ROOT / "skills" / skill / "references/RESEARCH_BRIEF.md"
@@ -52,13 +56,13 @@ class ResearchFirstTests(unittest.TestCase):
                        "before production edits", "limited with documented fallback"):
             self.assertIn(marker, text)
 
-    def test_primary_visual_guidance_matches_priority(self):
+    def test_visual_guidance_matches_task(self):
         for name in ("reference-catalog.md", "visual-quality.md"):
             for path in (ROOT / "skills").glob("*/references/" + name):
                 with self.subTest(path=path):
                     text = path.read_text(encoding="utf-8")
-                    self.assertIn("## Required discovery order for new or redesigned interfaces", text)
-                    self.assertIn("start the external visual-discovery pass with Mobbin", text)
+                    self.assertIn("## Choose references by task and platform", text)
+                    self.assertIn("No website has automatic priority.", text)
                     self.assertIn("before coding", text)
 
 

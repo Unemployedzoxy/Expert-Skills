@@ -15,4 +15,4 @@ Run `python scripts/validate_security.py` and `python -m unittest discover -s te
 
 ## Research-first instruction regressions
 
-The root test suite also checks the ordered five-stage gate and per-domain evidence lens in every standalone skill, Mobbin-first routing and fallback in visual skills, and identical bundled researcher briefs. These assertions verify the prompt structure, not real agent behavior. Test actual CLI/model compliance with the evaluation protocol.
+The root tests check the six ordered steps, domain evidence, task-based source selection, fallback guidance and identical bundled researcher briefs. Use the evaluation protocol to check actual model behavior.

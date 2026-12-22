@@ -20,7 +20,7 @@ description: Build mobile applications across platforms, lifecycle, offline data
 For new builds, substantive redesigns, architecture choices and nontrivial implementation, follow this order before production edits. Do not jump from the prompt to a scaffold or default style.
 
 1. **Understand the request.** Inspect the actual project, audience, target platform, version, requirements, constraints, non-goals and success checks.
-2. **Research current directions.** Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
+2. **Research current directions.** Match each question to the source’s specialty, platform and version. Explain why it fits. No website has automatic priority. Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
 3. **Inspect reference implementations.** Use the bundled source library to find concrete examples, components, source files or official samples that implement the needed behavior. Check exact source, compatibility, license and dependencies. Separate inspiration from usable implementation evidence.
 4. **Plan before coding.** Compare feasible directions, select the original approach with reasons, map references to decisions, identify rejected patterns and write an executable plan with acceptance checks. For substantial tasks hand the research brief to the implementer before production changes.
 5. **List the work before starting.** Show a short checklist in dependency order. Name the deliverable and a concrete check for each item. A plan written as this checklist serves both steps.
@@ -30,17 +30,24 @@ The Researcher is a bounded specialist role: delegate the read-only research whe
 
 **Domain evidence lens:** Current real mobile journeys and native platform recommendations, then compatible components and lifecycle implementations.
 
-**First visual-discovery source: Mobbin.** For a new web/app UI or meaningful visual redesign, begin the external discovery pass with [Mobbin sites latest](https://mobbin.com/discover/sites/latest) for websites, [Mobbin iOS latest](https://mobbin.com/discover/apps/ios/latest) for mobile apps, or the relevant available platform/category; [public site exploration](https://mobbin.com/explore/sites) is an alternate entry point. Inspect the relevant real screens and flows before choosing layout, visual language or components. For Android, validate every observed pattern against Android conventions. If inaccessible, record the attempt and use accessible real product sites, recent maintained open-source apps, official platform examples or user-authorized screenshots. Never bypass access controls or assert unseen designs. Mobbin is inspiration, not a code registry or blanket reuse license; reuse only exact code/assets with verified permission. Technical/API truth still comes from version-matched official docs.
+**Match sources to the request.** Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible.
+
+- For onboarding and navigation, compare real products, supplied screens or [Mobbin web](https://mobbin.com/discover/sites/latest) and [iOS flows](https://mobbin.com/discover/apps/ios/latest).
+- For section composition, try [Details](https://www.details.so/inspo). For typography across whole sites, try [MaxiBestOf](https://maxibestof.one/).
+- For slider inertia, inspect [Smooothy](https://smooothy.federic.ooo/). For page transitions, try [Osmo](https://www.osmo.supply/). For GSAP components in React or Vue, try [Annnimate](https://annnimate.com/).
+- For component behavior, inspect compatible implementations and tests. Verify APIs against version-matched documentation and native behavior against platform conventions.
+
+If inaccessible, record the attempt and choose an accessible source with the same specialty. Never bypass access controls or claim unseen evidence. A preview is not a code registry or blanket reuse license. Verify permission before reuse.
 
 ### Route sources by job
 
 Do not treat every reference as the same kind of evidence or let one gallery design the product.
 
-1. **Product flow and UX evidence — Mobbin first.** Use Mobbin to study real journeys, hierarchy, navigation, state coverage, density and platform conventions. Record observed principles; do not trace a screen.
-2. **Visual direction and composition.** Use current real product sites plus sources such as HorizonX, Craftwork, 21st.dev, Affect UI and UIArc to compare typography, spacing, art direction and layout. These are inspiration inputs, not automatic implementation dependencies.
-3. **Component implementation.** After the design brief exists, inspect the exact needed behavior in project/official primitives, then targeted libraries such as shadcn, Base UI, Radix, Dice UI, Kokonut UI, COSS UI, Tailark, React Bits, beUI, Kobra Systems, Skiper UI, Fancy Components, Reacticx and SwiftPieces where the stack fits. Preview the exact item; verify source, license, accessibility, dependencies and maintenance before reuse.
-4. **Motion and special media.** Use Motion Primitives, Transitions.dev, Bencho, Kobra Systems, React Bits, shader references and Sketchfab only for purposeful motion, interaction or 3D needs. Respect reduced motion, performance budgets and asset-specific rights.
-5. **Technical truth and dependency evidence.** Use version-matched official platform/framework documentation for behavior. Libraries.dev and package metadata can help discover or evaluate candidates, but popularity never overrides compatibility or evidence.
+- **Product flow and UX evidence.** Compare real products, supplied screens or Mobbin when the question concerns journeys, hierarchy, navigation or state coverage. Record observed principles and design an original flow.
+- **Visual direction and composition.** Use current real product sites plus sources such as HorizonX, Craftwork, 21st.dev, Affect UI and UIArc to compare typography, spacing, art direction and layout. These are inspiration inputs, not automatic implementation dependencies.
+- **Component implementation.** After the design brief exists, inspect the exact needed behavior in project/official primitives, then targeted libraries such as shadcn, Base UI, Radix, Dice UI, Kokonut UI, COSS UI, Tailark, React Bits, beUI, Kobra Systems, Skiper UI, Fancy Components, Reacticx and SwiftPieces where the stack fits. Preview the exact item; verify source, license, accessibility, dependencies and maintenance before reuse.
+- **Motion and special media.** Use Motion Primitives, Transitions.dev, Bencho, Kobra Systems, React Bits, shader references and Sketchfab only for purposeful motion, interaction or 3D needs. Respect reduced motion, performance budgets and asset-specific rights.
+- **Technical truth and dependency evidence.** Use version-matched official platform/framework documentation for behavior. Libraries.dev and package metadata can help discover or evaluate candidates, but popularity never overrides compatibility or evidence.
 
 Produce three distinct artifacts before implementation: a flow/visual evidence table, one coherent design brief, and a component shortlist mapped to exact UI needs. Reject any candidate that merely looks fashionable, duplicates an existing project primitive, conflicts with the chosen direction or lacks acceptable rights.
 
@@ -52,7 +59,7 @@ For a small or context-constrained task, follow the numbered procedure. For subs
 
 Keep the sources separate by purpose:
 
-- **Mobbin:** first-pass evidence for journeys, hierarchy, navigation, density and state coverage. It does not define platform behavior or grant reuse rights.
+- **Mobbin:** optional evidence for journeys, hierarchy, navigation, density and state coverage. It does not define platform behavior or grant reuse rights.
 - **Official platform guidance and APIs:** source of truth for lifecycle, permissions, accessibility, safe areas, system UI and supported components.
 - **Maintained sample applications and source:** implementation evidence, including failure/loading/offline states.
 - **Emil Kowalski’s and Jakub Krehel’s MIT-licensed skills:** method inspiration for purposeful motion, layout, concise interface writing, evidence-based critique and viewport checks—not components to copy blindly.
