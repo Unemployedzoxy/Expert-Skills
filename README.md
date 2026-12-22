@@ -18,7 +18,7 @@
   <a href="LICENSE"><img alt="License: LGPL-3.0-only" src="https://img.shields.io/badge/license-LGPL--3.0--only-7c8cff?style=flat-square"></a>
   <a href="https://github.com/Unemployedzoxy/Expert-Skills/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/Unemployedzoxy/Expert-Skills?style=flat-square&amp;label=release"></a>
   <img alt="52 skills" src="https://img.shields.io/badge/skills-52-18b6a4?style=flat-square">
-  <img alt="1311 source links" src="https://img.shields.io/badge/source%20links-1311-f3a952?style=flat-square">
+  <img alt="1331 source links" src="https://img.shields.io/badge/source%20links-1331-f3a952?style=flat-square">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 > **Research before scaffolding. Port mechanisms instead of tracing appearances. Treat evidence as a deliverable.**
 
-| **52** portable skills | **1311** source links | **25** installer targets listed | **3** assurance systems |
+| **52** portable skills | **1331** source links | **25** installer targets listed | **3** assurance systems |
 |:---:|:---:|:---:|:---:|
 | Engineering, design, games and media | Pinned, routed and rights-aware | Project, global and multi-client options | MCA · AURA · JEA |
 
@@ -217,11 +217,25 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 ## How every skill works
 
-**Understand → Research current directions → Inspect exact references → Plan → Execute and verify.** For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
+**Research → Plan → List → Build → Verify.** Before starting, show the work in dependency order with a deliverable and a check for each item. For small tasks, a brief checklist can double as the plan. For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
 
 For new or meaningfully redesigned web and mobile UI, **Mobbin is the first product-flow and visual-pattern evidence source—not the designer and not a component registry**. Inspect actual relevant [website examples](https://mobbin.com/discover/sites/latest) or [mobile flows](https://mobbin.com/discover/apps/ios/latest), then form an original screen and journey brief. After that, use the repository's routed visual, component and motion sources to find exact implementation candidates for identified needs. Official version-matched docs remain primary for technical correctness.
 
 The UI source stack is deliberately separated: **Mobbin and real products for flows; HorizonX, Craftwork, 21st.dev, Affect UI and UIArc for visual direction; shadcn/Base UI/Radix and targeted .dev component libraries for implementation; Motion Primitives, Transitions.dev and Bencho for purposeful motion; Libraries.dev and official docs for dependency and technical checks.** Do not mix showcase components before a design system exists, assume every gallery is open source, or let a fashionable effect replace product judgment.
+
+### Web design and motion examples
+
+After studying the flow in Mobbin, pick a reference that answers a specific question.
+
+| Source | What to inspect |
+|---|---|
+| [Details](https://www.details.so/inspo) | Compare how similar sections use spacing and hierarchy to draw attention to the next action. |
+| [MaxiBestOf](https://maxibestof.one/) | Compare typography and page rhythm across sites in the same category. |
+| [Smooothy](https://smooothy.federic.ooo/) | Study slider drag, momentum and snapping. Test keyboard access and touch scrolling. |
+| [Osmo](https://www.osmo.supply/) | Study interaction timing and page transitions. Check access and reuse terms for each resource. |
+| [Annnimate](https://annnimate.com/) | Inspect GSAP patterns for React or Vue. Check lifecycle cleanup and reduced motion. |
+
+Record the exact example, the decision it informed and how to test it. Treat previews as inspiration unless reuse rights are confirmed.
 
 The source hierarchy is domain-specific. Backend work starts from official docs, protocol specifications and maintained source; Stack Overflow is only a version-checked diagnostic lead. Native work can use target-specific assembly when a profile or platform boundary proves the need, with declared ISA/ABI, a safe wrapper, reference behavior and measured verification. Mobile work uses Mobbin for flow evidence, official platform guidance for behavior, maintained samples for implementation and physical devices for final interaction evidence. Pinned MIT method references from Emil Kowalski, Jakub Krehel and Matt Pocock strengthen motion, UI critique, research and behavioral testing without copying their skills wholesale.
 
@@ -324,7 +338,7 @@ Seven independent media specialists cover film direction, AI shot generation, vi
 
 Example prompt:
 
-> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Run the Researcher gate: study current directions and exact reference implementations (Mobbin first for new web/mobile visuals); hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
+> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Run the Researcher gate: study current directions and exact reference implementations (Mobbin first for new web/mobile visuals); hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan, list deliverables and checks before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
 
 For UI/game work, examine several relevant real references before design decisions, inspect exact compatible components or engine samples, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
@@ -346,7 +360,7 @@ All specialist domains carry equal importance when relevant to a task. The Decem
 
 The frontend and graphics specialists distinguish real-time 3D geometry from flat transforms and video; they route product rotation through Three.js or React Three Fiber, with version-appropriate Anime.js or another timeline engine. The frontend reference catalog covers framework-compatible components, motion, charts, grids, drag, forms, date/time, feedback, sliders, maps, scrolling, state, tests and media. Select by need rather than installing every library.
 
-Every skill is independently installable and carries its own task-relevant references. The catalog links to all 52 source files, containing 1311 distinct URL entries counted per skill (822 distinct URL strings across the library). Repeated links across skills are counted once per skill. These counts describe the listed references, not independent source audits or live availability. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
+Every skill is independently installable and carries its own task-relevant references. The catalog links to all 52 source files, containing 1331 distinct URL entries counted per skill (827 distinct URL strings across the library). Repeated links across skills are counted once per skill. These counts describe the listed references, not independent source audits or live availability. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
 
 | Skill | Domain | Sources |
 |---|---|---:|
@@ -355,11 +369,11 @@ Every skill is independently installable and carries its own task-relevant refer
 | [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | [12](skills/delivery-planning/references/sources.md) |
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects, test behavior first, refactor and verify. | [12](skills/test-first/references/sources.md) |
 | [architecture](skills/architecture/SKILL.md) | Design software boundaries, interfaces, data ownership, migration and system architecture. | [14](skills/architecture/references/sources.md) |
-| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | [117](skills/frontend/references/sources.md) |
-| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | [78](skills/ui-design/references/sources.md) |
+| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | [122](skills/frontend/references/sources.md) |
+| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | [83](skills/ui-design/references/sources.md) |
 | [backend](skills/backend/SKILL.md) | Implement APIs, server-side logic, authentication, data consistency and resilient services. | [23](skills/backend/references/sources.md) |
 | [database](skills/database/SKILL.md) | Design schemas, queries, indexes, migrations, backups and persistence. | [16](skills/database/references/sources.md) |
-| [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | [43](skills/mobile/references/sources.md) |
+| [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | [48](skills/mobile/references/sources.md) |
 | [android](skills/android/SKILL.md) | Build native Android Kotlin/Java, Compose, Gradle, lifecycle and platform integrations. | [18](skills/android/references/sources.md) |
 | [ios](skills/ios/SKILL.md) | Build Swift and SwiftUI iOS apps, lifecycle, persistence and platform UI. | [16](skills/ios/references/sources.md) |
 | [flutter](skills/flutter/SKILL.md) | Build Flutter and Dart apps with responsive widgets, state and platform integration. | [18](skills/flutter/references/sources.md) |
@@ -400,7 +414,7 @@ Every skill is independently installable and carries its own task-relevant refer
 | [video-analysis](skills/video-analysis/SKILL.md) | Inspect authorized video recordings with real timestamped visual evidence, frame sampling, scene detection and transcripts; summarize content, compare takes and verify render quality. | [12](skills/video-analysis/references/sources.md) |
 | [audio-captions](skills/audio-captions/SKILL.md) | Transcribe authorized audio/video, align word and phrase captions, edit voice/music levels, produce SRT/VTT subtitles and synchronized accessibility-ready audio deliverables. | [14](skills/audio-captions/references/sources.md) |
 | [ux-research](skills/ux-research/SKILL.md) | Investigate UX problems, compare real web/mobile flows, select research methods and derive evidence-backed original product directions, journeys and usability tests. | [12](skills/ux-research/references/sources.md) |
-| [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | [89](skills/design-system/references/sources.md) |
+| [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | [94](skills/design-system/references/sources.md) |
 | [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | [45](skills/ui-audit/references/sources.md) |
 
 ---

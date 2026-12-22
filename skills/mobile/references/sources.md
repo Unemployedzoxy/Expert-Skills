@@ -46,3 +46,17 @@ For substantial work, use official version-matched documentation first, then con
 | [Emil Kowalski skills — pinned MIT revision](https://github.com/emilkowalski/skills/tree/82d613b20ae1ef6e8c1951232d8f8edabf784f95) | Purposeful animation decisions, real-device mobile validation, native constraints and UI-library selection |
 | [Jakub Krehel skills — pinned MIT revision](https://github.com/jakubkrehel/skills/tree/2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a) | Evidence-based interface review, motion restraint, layout, product writing, accessibility and viewport auditing |
 | [Matt Pocock skills — pinned MIT revision](https://github.com/mattpocock/skills/tree/6634aff3416b6cd9cc6ac825ab68349096ff35eb) | Primary-source research, behavioral tests at public seams and implementation/review discipline |
+
+### Web design and motion examples
+
+After studying the flow in Mobbin, pick a reference that answers a specific question.
+
+| Source | What to inspect |
+|---|---|
+| [Details](https://www.details.so/inspo) | Compare how similar sections use spacing and hierarchy to draw attention to the next action. |
+| [MaxiBestOf](https://maxibestof.one/) | Compare typography and page rhythm across sites in the same category. |
+| [Smooothy](https://smooothy.federic.ooo/) | Study slider drag, momentum and snapping. Test keyboard access and touch scrolling. |
+| [Osmo](https://www.osmo.supply/) | Study interaction timing and page transitions. Check access and reuse terms for each resource. |
+| [Annnimate](https://annnimate.com/) | Inspect GSAP patterns for React or Vue. Check lifecycle cleanup and reduced motion. |
+
+Record the exact example, the decision it informed and how to test it. Treat previews as inspiration unless reuse rights are confirmed.

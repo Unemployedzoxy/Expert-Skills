@@ -31,6 +31,20 @@ Three standalone specialists add research, design system/component discovery and
 
 Public pages are not blanket reuse permission. Some offer both free and premium content; use only explicitly licensed/authorized items, and inspect actual source before any integration. Gallery observations are not implementation, accessibility, user-research or performance evidence. Mobbin discovery links were reachable as page shells on 2026-12-19; actual gallery entries were not inspected. Use accessible alternatives or supplied references when unavailable. Do not bypass paywalls, sign-in requirements or usage restrictions.
 
+### Web design and motion examples
+
+After studying the flow in Mobbin, pick a reference that answers a specific question.
+
+| Source | What to inspect |
+|---|---|
+| [Details](https://www.details.so/inspo) | Compare how similar sections use spacing and hierarchy to draw attention to the next action. |
+| [MaxiBestOf](https://maxibestof.one/) | Compare typography and page rhythm across sites in the same category. |
+| [Smooothy](https://smooothy.federic.ooo/) | Study slider drag, momentum and snapping. Test keyboard access and touch scrolling. |
+| [Osmo](https://www.osmo.supply/) | Study interaction timing and page transitions. Check access and reuse terms for each resource. |
+| [Annnimate](https://annnimate.com/) | Inspect GSAP patterns for React or Vue. Check lifecycle cleanup and reduced motion. |
+
+Record the exact example, the decision it informed and how to test it. Treat previews as inspiration unless reuse rights are confirmed.
+
 ## Integrate with workflow
 
 1. Define task, device, states and acceptance criteria; gather evidence or label assumptions.

@@ -25,13 +25,16 @@ Include the intended JavaScript-driven interaction and motion states in the visu
 
 ## Research-first execution gate
 
+**Research → Plan → List → Build → Verify.** Use this order for every task. For small changes, research the local context and keep the plan and checklist brief. For read-only tasks, apply the checklist to the requested analysis or report without changing the project.
+
 For new builds, substantive redesigns, architecture choices and nontrivial implementation, follow this order before production edits. Do not jump from the prompt to a scaffold or default style.
 
 1. **Understand the request.** Inspect the actual project, audience, target platform, version, requirements, constraints, non-goals and success checks.
 2. **Research current directions.** Have the Researcher inspect relevant recent human-made work, current practices and upstream developments; verify dates and version fit. For consequential decisions, research is a prerequisite, not an optional afterthought. Record actual observations and uncertainty.
 3. **Inspect reference implementations.** Use the bundled source library to find concrete examples, components, source files or official samples that implement the needed behavior. Check exact source, compatibility, license and dependencies. Separate inspiration from usable implementation evidence.
 4. **Plan before coding.** Compare feasible directions, select the original approach with reasons, map references to decisions, identify rejected patterns and write an executable plan with acceptance checks. For substantial tasks hand the research brief to the implementer before production changes.
-5. **Execute and verify.** Build the selected direction, check real output and behavior, compare against the brief, and fix confirmed gaps. Apply MCA, AURA and JEA where relevant; evidence outranks taste or trend.
+5. **List the work before starting.** Show a short checklist in dependency order. Name the deliverable and a concrete check for each item. A plan written as this checklist serves both steps.
+6. **Execute and verify.** Build the selected direction, check real output and behavior, compare against the brief, and fix confirmed gaps. Apply MCA, AURA and JEA where relevant; evidence outranks taste or trend.
 
 The Researcher is a bounded specialist role: delegate the read-only research when an actual authorized agent is available; otherwise execute the same research pass sequentially. Do not invent references, observations, dates, delegation or tests. Do not cut research merely to finish faster. Keep context efficient through focused source selection; a tiny correction, urgent defensive fix or already specified change may use a concise evidence pass without unrelated trend browsing. Respect the host's tool, network and authorization limits; if necessary sources are inaccessible, document attempts and use the best safe fallback before planning. Do not claim fresh trends from stale evidence.
 

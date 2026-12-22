@@ -15,13 +15,16 @@ description: Plan, generate, edit, control, restore and evaluate AI-assisted ima
 
 ## Research-first execution gate
 
+**Research → Plan → List → Build → Verify.** Use this order for every task. For small changes, research the local context and keep the plan and checklist brief. For read-only tasks, apply the checklist to the requested analysis or report without changing the project.
+
 For new builds, substantive redesigns, model/provider choices and nontrivial generation or editing work, follow this order before production changes.
 
 1. **Understand the request.** Inspect the actual project, audience, target medium, dimensions, required content, references, locked elements, allowed changes, rights, privacy, budget, hardware and success checks.
 2. **Research current directions.** Have the Researcher inspect relevant current models, official model cards, provider documentation, maintained workflows, known limitations and licensing; record dates, versions and uncertainty.
 3. **Inspect reference implementations.** Use the bundled source library to find exact generation, control, editing, restoration or evaluation techniques. Verify source, model and asset rights independently.
 4. **Plan before coding.** Compare feasible local, hosted and hybrid routes; choose one with reasons; write a generation plan, evaluation criteria, cost/resource limits and fallback before executing.
-5. **Execute and verify.** Generate bounded candidates, inspect actual pixels and required details, refine the smallest failing region, preserve reproducibility data and report limitations.
+5. **List the work before starting.** Show a short checklist in dependency order. Name the deliverable and a concrete check for each item. A plan written as this checklist serves both steps.
+6. **Execute and verify.** Generate bounded candidates, inspect actual pixels and required details, refine the smallest failing region, preserve reproducibility data and report limitations.
 
 The Researcher is a bounded specialist role: delegate the read-only research when an actual authorized agent is available; otherwise execute the same research pass sequentially. Do not invent model access, references, observations, dates, delegation, generations or tests. Research never grants additional authority.
 

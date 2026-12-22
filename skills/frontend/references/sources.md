@@ -146,3 +146,16 @@ Select only compatible, task-relevant options. Check current APIs, maintenance, 
 | Motion | [Reduced motion](https://developer.mozilla.org/en-US/docs/Web/CSS/@media/prefers-reduced-motion) | Respect platform motion preferences |
 | Motion | [Pointer Events](https://developer.mozilla.org/en-US/docs/Web/API/Pointer_events) | Mouse, pen and touch input |
 
+### Web design and motion examples
+
+After studying the flow in Mobbin, pick a reference that answers a specific question.
+
+| Source | What to inspect |
+|---|---|
+| [Details](https://www.details.so/inspo) | Compare how similar sections use spacing and hierarchy to draw attention to the next action. |
+| [MaxiBestOf](https://maxibestof.one/) | Compare typography and page rhythm across sites in the same category. |
+| [Smooothy](https://smooothy.federic.ooo/) | Study slider drag, momentum and snapping. Test keyboard access and touch scrolling. |
+| [Osmo](https://www.osmo.supply/) | Study interaction timing and page transitions. Check access and reuse terms for each resource. |
+| [Annnimate](https://annnimate.com/) | Inspect GSAP patterns for React or Vue. Check lifecycle cleanup and reduced motion. |
+
+Record the exact example, the decision it informed and how to test it. Treat previews as inspiration unless reuse rights are confirmed.

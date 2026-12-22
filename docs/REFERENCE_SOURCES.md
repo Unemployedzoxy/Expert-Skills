@@ -14,6 +14,20 @@ For substantial new or redesigned work, the Researcher or relevant specialist in
 
 ## UI, component, motion and visual references
 
+### Web design and motion examples
+
+After studying the flow in Mobbin, pick a reference that answers a specific question.
+
+| Source | What to inspect |
+|---|---|
+| [Details](https://www.details.so/inspo) | Compare how similar sections use spacing and hierarchy to draw attention to the next action. |
+| [MaxiBestOf](https://maxibestof.one/) | Compare typography and page rhythm across sites in the same category. |
+| [Smooothy](https://smooothy.federic.ooo/) | Study slider drag, momentum and snapping. Test keyboard access and touch scrolling. |
+| [Osmo](https://www.osmo.supply/) | Study interaction timing and page transitions. Check access and reuse terms for each resource. |
+| [Annnimate](https://annnimate.com/) | Inspect GSAP patterns for React or Vue. Check lifecycle cleanup and reduced motion. |
+
+Record the exact example, the decision it informed and how to test it. Treat previews as inspiration unless reuse rights are confirmed.
+
 Use these sources to discover interface patterns, component implementations, animation ideas, visual treatments, icons, and reusable design approaches. Select only sources relevant to the target framework and platform.
 
 | Source | Suggested research use |

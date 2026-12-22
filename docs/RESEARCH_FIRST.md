@@ -1,12 +1,13 @@
 # Research-first delivery
 
-Expert Skills uses a five-stage order for substantial work across all 51 skills:
+Expert Skills uses **Research → Plan → List → Build → Verify** across all 52 skills. For small tasks, use local evidence and a brief checklist. For substantive work, follow these steps:
 
 1. Understand the request, project, audience, constraints and acceptance criteria.
 2. Research current directions: recent real products, maintained approaches and authoritative technical developments in the specific domain.
 3. Inspect exact reference implementations or components, including versions, code, rights, accessibility, compatibility and failure behavior.
 4. Compare alternatives, synthesize an original direction and create a dependency-ordered implementation plan.
-5. Execute and verify the actual result against the brief, requirements and evidence.
+5. Show an ordered checklist of deliverables and acceptance checks before starting. The plan can serve as the checklist if it includes both.
+6. Execute and verify the actual result against the brief, requirements and evidence.
 
 The Researcher produces a dated [research brief](../skills/research/references/RESEARCH_BRIEF.md) before substantive implementation. If an authorized researcher subagent is actually available, route a read-only packet; otherwise the main agent performs the same role sequentially. Workflow-only installs include the brief. A compact model can complete one evidence row at a time and does not need to read every source.
 
