@@ -35,7 +35,15 @@ Treat “build a website” and “make it better” as requests for current des
 
 ### Source missing product assets
 
-During planning, inventory supplied assets and list missing photos, models, materials and views. Define the subject, dimensions, finish, visible features, required interactions and target device. Decide whether real photography or a 3D mesh fits the job. Respect requests for original modeling or local-only work.
+**Physical product websites default to a real 3D viewer.** A plain request such as “make a website for a water bottle company” triggers this requirement even without the words 3D or animation. Apply it to new showcases centered on a tangible product. Respect explicit 2D, photo-only, no-script and existing design constraints. Planning and review roles pass the requirement to the implementer and check evidence.
+
+1. Before styling the product, secure a matching authorized mesh and prove it loads in a minimal viewer. If the first catalog blocks downloads, try another suitable source. When no suitable asset is obtainable, report the blocker early and continue independent work. Do not mark a 2D fallback complete.
+2. Bind drag, touch and keyboard controls to the loaded model or camera. CSS rotateY on HTML, animated shadows, a particle canvas, a poster or a model link alone cannot pass. Verify depth with distinct front, side and rear views. For a symmetric product inspect real mesh data and the camera or object transforms.
+3. Reopen the shipped build from a clean extraction. Record the exact model path or authorized URL, bytes, loaded mesh count, renderer and observed views. Check that removing the model triggers the fallback and restoring it restores the viewer. Confirm the actual product mesh is visible, not merely present in the archive. If evidence is missing, report “3D unverified” or “3D blocked” and identify the remaining work.
+
+For a packaged self-contained GLB, run the [packaging check](scripts/check-product.mjs) with `node <skill-dir>/scripts/check-product.mjs <dist-dir> <relative-path.glb>`. It checks scene-linked mesh structure for common float-position GLBs up to 256 MiB. It cannot establish product identity, rights or rendering. For compressed, external, embedded or other formats, verify through the real loader and document equivalent evidence.
+
+During planning, inventory supplied assets and list missing photos, models, materials and views. Define the subject, dimensions, finish, visible features, required interactions and target device. Plan photography as supporting content or a load-failure fallback for 3D showcases. Respect requests for original modeling or local-only work.
 
 During research, search before modeling. For a missing 3D product, use the [model sourcing guide](references/sources.md#downloadable-3d-models) to inspect specific downloadable listings on Sketchfab or other suitable libraries. Compare multiple candidates when available. Check exact product fit, usage rights and mobile cost before committing to a design. Never present a generic substitute as an actual brand's product.
 

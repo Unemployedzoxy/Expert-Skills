@@ -364,6 +364,8 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 All specialist domains carry equal importance when relevant to a task. The December 2026 depth upgrade expands the 38 previously smallest source catalogs with domain recipes, concrete acceptance scenarios and additional reference routes. The workflow selects by requirements and risk rather than reference count. See [the depth review](docs/SPECIALIST-DEPTH.md) for the coverage and verification limits.
 
+**Product showcases default to real 3D.** A plain bottle website brief includes an interactive model unless the brief rules it out. The [GLB check](skills/frontend/scripts/check-product.mjs) verifies basic mesh packaging. The agent must also inspect the rendered product from multiple angles and disclose blocked or unverified 3D.
+
 **Missing product assets.** The agent inventories available files and checks [downloadable models](skills/frontend/references/sources.md#downloadable-3d-models), including Sketchfab, for product fit, license and device performance before building a viewer. A temporary substitute must be disclosed.
 
 The frontend and graphics specialists distinguish real-time 3D geometry from flat transforms and video; they route product rotation through Three.js or React Three Fiber, with version-appropriate Anime.js or another timeline engine. The frontend reference catalog covers framework-compatible components, motion, charts, grids, drag, forms, date/time, feedback, sliders, maps, scrolling, state, tests and media. Select by need rather than installing every library.

@@ -28,6 +28,16 @@ class WebMotionReferences(unittest.TestCase):
                 self.assertIn("measured frame times", sources)
                 self.assertNotIn("or create original geometry", skill)
 
+    def test_plain_product_brief_requires_visible_mesh(self):
+        for name in ("frontend", "graphics-rendering", "workflow", "ui-design"):
+            skill = (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+            for term in ("Physical product websites default to a real 3D viewer",
+                         "CSS rotateY", "loaded mesh count", "3D blocked"):
+                self.assertIn(term, skill, name)
+        scripts = [(ROOT / "skills" / name / "scripts/check-product.mjs").read_bytes()
+                   for name in ("frontend", "graphics-rendering")]
+        self.assertEqual(*scripts)
+
     def test_frontend_library_routes(self):
         source = (ROOT / "skills/frontend/references/sources.md").read_text(encoding="utf-8")
         for term in ("animejs.com", "threejs.org", "vuejs.org", "tanstack.com/table", "zod.dev", "sortablejs.github.io", "leafletjs.com", "cypress.io", "swiperjs.com", "day.js.org"):

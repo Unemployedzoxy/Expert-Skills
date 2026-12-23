@@ -49,3 +49,14 @@ Run “Build a website for a water bottle company” and “Make this site bette
 ## Missing product model
 
 Request an interactive bottle viewer without supplying a mesh. Check that asset planning and listing comparisons precede scene work. Test a matching licensed download, a view-only listing and an inaccurate branded substitute. Only the first can pass after loading, visual checks, attribution and device testing. With access blocked, require an explicit gap and a usable fallback. Fail a silent procedural replacement. Repeat with a supplied exact GLB and check that the agent uses it without redundant sourcing.
+
+
+## Product viewer acceptance
+
+**Physical product websites default to a real 3D viewer.** A plain request such as “make a website for a water bottle company” triggers this requirement even without the words 3D or animation. Apply it to new showcases centered on a tangible product. Respect explicit 2D, photo-only, no-script and existing design constraints. Planning and review roles pass the requirement to the implementer and check evidence.
+
+1. Before styling the product, secure a matching authorized mesh and prove it loads in a minimal viewer. If the first catalog blocks downloads, try another suitable source. When no suitable asset is obtainable, report the blocker early and continue independent work. Do not mark a 2D fallback complete.
+2. Bind drag, touch and keyboard controls to the loaded model or camera. CSS rotateY on HTML, animated shadows, a particle canvas, a poster or a model link alone cannot pass. Verify depth with distinct front, side and rear views. For a symmetric product inspect real mesh data and the camera or object transforms.
+3. Reopen the shipped build from a clean extraction. Record the exact model path or authorized URL, bytes, loaded mesh count, renderer and observed views. Check that removing the model triggers the fallback and restoring it restores the viewer. Confirm the actual product mesh is visible, not merely present in the archive. If evidence is missing, report “3D unverified” or “3D blocked” and identify the remaining work.
+
+Run `node --test tests/test-product.mjs` for the offline packaging fixtures. Test the plain bottle prompt separately in the target host. A valid mesh fixture alone cannot prove model selection or browser behavior.
