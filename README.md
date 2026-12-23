@@ -217,6 +217,8 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 ## How every skill works
 
+**For new websites and substantial redesigns**, compare three layouts using real content before choosing components. Explain how they differ without styling, check for overlap with available previous work, and review the first interaction on desktop and mobile. See the [worked example](docs/RESEARCH_FIRST.md#example-of-a-meaningful-comparison). This applies when the brief leaves room for design choices.
+
 **Research → Plan → List → Build → Verify.** Before starting, show the work in dependency order with a deliverable and a check for each item. For small tasks, a brief checklist can double as the plan. For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
 
 Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. For example, a request to fix carousel inertia can go directly to a slider example and the project’s input handlers. A checkout redesign may need real purchase flows and accessible form controls. See the [source guide](docs/REFERENCE_SOURCES.md).

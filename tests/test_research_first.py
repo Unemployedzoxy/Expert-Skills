@@ -46,6 +46,18 @@ class ResearchFirstTests(unittest.TestCase):
                 self.assertIn("slider inertia", text)
                 self.assertIn("onboarding and navigation", text)
 
+    def test_website_design_comparison(self):
+        for name in VISUAL_SKILLS:
+            with self.subTest(skill=name):
+                text = (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+                stages = ("Start from the content.", "Compare three structural directions.",
+                          "Check for repetition.", "Review the first working slice.")
+                positions = [text.index(stage) for stage in stages]
+                self.assertEqual(positions, sorted(positions))
+                for marker in ("Each pair must differ", "If prior work is unavailable",
+                               "desktop and mobile widths", "unverified"):
+                    self.assertIn(marker, text)
+
     def test_research_brief_is_bundled_and_identical(self):
         paths = [ROOT / "skills" / skill / "references/RESEARCH_BRIEF.md"
                  for skill in ("research", "workflow")]
