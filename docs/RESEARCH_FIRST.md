@@ -17,6 +17,7 @@ For a bottle store, plan to help a visitor choose a size and inspect the lid bef
 
 | Open question | Where to look | What could change |
 |---|---|---|
+| Is the actual model available? | Supplied files, authorized manufacturer assets and downloadable catalogs such as Sketchfab | Verify the lid, finish, usage rights and device cost before scene design. Flag any missing exact product. |
 | How can a visitor judge capacity? | Real product pages and comparison tools | Side-by-side silhouettes or a labeled size selector |
 | Does dragging help inspection? | Slider demos and accessible interaction patterns | A draggable detail gallery or direct labeled views |
 | Can a low-end phone handle rotation? | Renderer documentation and measured device tests | A live model or a lightweight set of product photos |

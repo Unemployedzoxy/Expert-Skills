@@ -66,7 +66,7 @@ Select only compatible, task-relevant options. Check current APIs, maintenance, 
 | 3D | [Anime.js Three.js adapter](https://animejs.com/documentation/adapters/threejs-adapter/) | Version-gated 3D transforms and material tweening |
 | 3D | [Anime.js scroll](https://animejs.com/documentation/events/onscroll) | Scroll-linked animation and synchronization |
 | 3D | [Three.js GLTFLoader](https://threejs.org/docs/pages/GLTFLoader.html) | Load actual licensed geometry, materials and animations |
-| 3D | [Three.js LatheGeometry](https://threejs.org/docs/pages/LatheGeometry.html) | Original rotationally symmetric bottle geometry |
+| 3D | [Three.js LatheGeometry](https://threejs.org/docs/pages/LatheGeometry.html) | Explicitly requested custom surfaces of revolution |
 | 3D | [Three.js disposal](https://threejs.org/manual/pages/how-to-dispose-of-objects.html) | Release GPU resources on teardown |
 | 3D | [React Three Fiber](https://r3f.docs.pmnd.rs/) | React scene lifecycle, frame loop and renderer integration |
 | 3D | [glTF specification](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html) | Portable asset contract |
@@ -102,3 +102,11 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+### Downloadable 3D models
+
+[Sketchfab free 3D models](https://sketchfab.com/features/free-3d-models) is a discovery option for existing meshes, materials and textured objects. Search by product type, construction, finish and distinctive detail. For example, search for an insulated steel bottle with a loop cap, then compare its actual side profile, lid and base with the brief. For a real product, check manufacturer or client files for identity and accuracy. For a fictional brand, look for suitable unbranded assets.
+
+- **Inspect the listing.** Record title, creator, direct model page, download status, available formats, license link and intended use. Check commercial use, modification, distribution in the deliverable, texture rights and visible marks. Exclude incompatible or unclear candidates. Provide required attribution with the result and carry notices into the handoff.
+- **Obtain and inspect.** Use permitted download routes only. Respect sign-in, payment and access limits. Check the actual archive, avoid executing bundled code and confirm textures and external dependencies resolve. Prefer GLB or glTF for web use when available. Verify units, orientation, origin, normals, material slots and separate moving parts.
+- **Prove fit.** Compare transfer size, triangle count, texture memory and measured frame times with the target budget. Optimize only as permitted. Inspect front, side and rear at desktop and phone sizes. Test loading, rotation, lighting and recovery if loading fails. Distinguish a listing reviewed, a file acquired and a model tested.

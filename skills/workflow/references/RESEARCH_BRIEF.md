@@ -14,7 +14,11 @@ Before external search, show a short provisional plan based on the request and l
 - Research questions and material uncertain choices:
 - Researcher execution: actual authorized delegate / sequential specialist pass; scope: read-only.
 
+- Missing product assets and specifications, if relevant. Identify existing files and which views or parts must be sourced.
+
 ## 2. Current directions
+
+For each missing product asset, compare candidate URLs, creators, rights, accuracy and device cost. Record the selected file, actual download and render status, credit location and any blocker.
 
 For website builds and redesigns, record category, trend and technique searches. Use the table below for three distinct projects and an implementation reference where accessible. Separate dated evidence from inference and note access gaps. Identify the design decision each example changed.
 Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. Inspect relevant actual screens and flows where allowed. Verify platform-specific conventions and compare multiple real projects. For other domains choose current authoritative docs, releases, maintained projects or human-made exemplars. Do not equate trend popularity with suitability.

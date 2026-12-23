@@ -23,6 +23,14 @@ Treat “build a website” and “make it better” as requests for current des
 4. **Design the interaction.** Compare candidates inside the layout options. Consider a draggable carousel for browsing variants, a pixel or dot-matrix reveal for a change of state, animated typography for an editorial sequence, or an interactive 3D view for inspecting form. Invent alternatives around the actual content. Pick one distinctive interaction and supporting feedback for the main action. Record trigger, visible response, touch and keyboard equivalents and reduced-motion behavior. Avoid repeating the same effect across unrelated projects.
 5. **Build and test it now.** On new interactive sites default to a loaded external `.js` module or the project's existing equivalent. A menu toggle alone does not satisfy a product experience. Connect the interaction to real content and state. For a carousel, test next, previous, direct selection and boundary behavior. Keep important content reachable without motion. Test the main action in a browser at desktop and phone widths, inspect focus, scroll, motion and load cost, then fix and retest weak spots before delivery. Report what ran and what remains unverified. Respect static-only, no-script and narrow maintenance requests.
 
+### Source missing product assets
+
+During planning, inventory supplied assets and list missing photos, models, materials and views. Define the subject, dimensions, finish, visible features, required interactions and target device. Decide whether real photography or a 3D mesh fits the job. Respect requests for original modeling or local-only work.
+
+During research, search before modeling. For a missing 3D product, use the [model sourcing guide](references/sources.md#downloadable-3d-models) to inspect specific downloadable listings on Sketchfab or other suitable libraries. Compare multiple candidates when available. Check exact product fit, usage rights and mobile cost before committing to a design. Never present a generic substitute as an actual brand's product.
+
+When authorized, obtain the chosen asset through its official download, inspect it and integrate it with the project. Record creator, item URL, license, modifications and required credits. A preview alone is not a usable file. Verify the rendered asset and interactions. Do not silently replace a missing model with primitives, CSS or a generated lookalike. If blocked, continue independent work with a clearly marked temporary fallback, report the missing asset and request the specific file or access needed. Keep requested 3D work open until verified.
+
 ## Plan-first execution gate
 
 **Plan → Research → Refine and list → Build → Verify.** Use this order for every task. For small changes, research the local context and keep the plan and checklist brief. For read-only tasks, apply the checklist to the requested analysis or report without changing the project.

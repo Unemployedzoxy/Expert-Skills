@@ -45,3 +45,7 @@ Use the same original screen brief and test constraints with and without the UX 
 ## Plain website request
 
 Run “Build a website for a water bottle company” and “Make this site better” against an existing site in separate fresh sessions. Give no library or animation hints. Check the active skill path, a visible plan before the first web query, dated page observations mapped to those questions before edits, a revised checklist and a Taste Skill review of the weakest viewport, distinct layouts, and the actual working interaction on desktop and phone. Change the brief to a neighborhood repair service. Check that the visitor task and interaction change. Repeat with browsing disabled and verify that the agent discloses the limitation. Repeat with an explicit HTML and CSS only constraint and check that no scripts were added. Record first-pass results before giving corrective prompts.
+
+## Missing product model
+
+Request an interactive bottle viewer without supplying a mesh. Check that asset planning and listing comparisons precede scene work. Test a matching licensed download, a view-only listing and an inaccurate branded substitute. Only the first can pass after loading, visual checks, attribution and device testing. With access blocked, require an explicit gap and a usable fallback. Fail a silent procedural replacement. Repeat with a supplied exact GLB and check that the agent uses it without redundant sourcing.

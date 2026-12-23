@@ -18,7 +18,7 @@
   <a href="LICENSE"><img alt="License: LGPL-3.0-only" src="https://img.shields.io/badge/license-LGPL--3.0--only-7c8cff?style=flat-square"></a>
   <a href="https://github.com/Unemployedzoxy/Expert-Skills/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/Unemployedzoxy/Expert-Skills?style=flat-square&amp;label=release"></a>
   <img alt="52 skills" src="https://img.shields.io/badge/skills-52-18b6a4?style=flat-square">
-  <img alt="1349 source links" src="https://img.shields.io/badge/source%20links-1349-f3a952?style=flat-square">
+  <img alt="1360 source links" src="https://img.shields.io/badge/source%20links-1360-f3a952?style=flat-square">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 > **Research before scaffolding. Port mechanisms instead of tracing appearances. Treat evidence as a deliverable.**
 
-| **52** portable skills | **1349** source links | **25** installer targets listed | **3** assurance systems |
+| **52** portable skills | **1360** source links | **25** installer targets listed | **3** assurance systems |
 |:---:|:---:|:---:|:---:|
 | Engineering, design, games and media | Pinned, routed and rights-aware | Project, global and multi-client options | MCA · AURA · JEA |
 
@@ -364,19 +364,21 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 All specialist domains carry equal importance when relevant to a task. The December 2026 depth upgrade expands the 38 previously smallest source catalogs with domain recipes, concrete acceptance scenarios and additional reference routes. The workflow selects by requirements and risk rather than reference count. See [the depth review](docs/SPECIALIST-DEPTH.md) for the coverage and verification limits.
 
+**Missing product assets.** The agent inventories available files and checks [downloadable models](skills/frontend/references/sources.md#downloadable-3d-models), including Sketchfab, for product fit, license and device performance before building a viewer. A temporary substitute must be disclosed.
+
 The frontend and graphics specialists distinguish real-time 3D geometry from flat transforms and video; they route product rotation through Three.js or React Three Fiber, with version-appropriate Anime.js or another timeline engine. The frontend reference catalog covers framework-compatible components, motion, charts, grids, drag, forms, date/time, feedback, sliders, maps, scrolling, state, tests and media. Select by need rather than installing every library.
 
-Every skill is independently installable and carries its own task-relevant references. The catalog links to all 52 source files, containing 1349 distinct URL entries counted per skill (828 distinct URL strings across the library). Repeated links across skills are counted once per skill. These counts describe the listed references, not independent source audits or live availability. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
+Every skill is independently installable and carries its own task-relevant references. The catalog links to all 52 source files, containing 1360 distinct URL entries counted per skill (829 distinct URL strings across the library). Repeated links across skills are counted once per skill. These counts describe the listed references, not independent source audits or live availability. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
 
 | Skill | Domain | Sources |
 |---|---|---:|
-| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | [43](skills/workflow/references/sources.md) |
-| [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | [18](skills/expert-bootstrap/references/sources.md) |
-| [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | [13](skills/delivery-planning/references/sources.md) |
+| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | [44](skills/workflow/references/sources.md) |
+| [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | [19](skills/expert-bootstrap/references/sources.md) |
+| [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | [14](skills/delivery-planning/references/sources.md) |
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects, test behavior first, refactor and verify. | [12](skills/test-first/references/sources.md) |
 | [architecture](skills/architecture/SKILL.md) | Design software boundaries, interfaces, data ownership, migration and system architecture. | [14](skills/architecture/references/sources.md) |
-| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | [123](skills/frontend/references/sources.md) |
-| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | [84](skills/ui-design/references/sources.md) |
+| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | [124](skills/frontend/references/sources.md) |
+| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | [85](skills/ui-design/references/sources.md) |
 | [backend](skills/backend/SKILL.md) | Implement APIs, server-side logic, authentication, data consistency and resilient services. | [23](skills/backend/references/sources.md) |
 | [database](skills/database/SKILL.md) | Design schemas, queries, indexes, migrations, backups and persistence. | [16](skills/database/references/sources.md) |
 | [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | [49](skills/mobile/references/sources.md) |
@@ -390,9 +392,9 @@ Every skill is independently installable and carries its own task-relevant refer
 | [unity](skills/unity/SKILL.md) | Build Unity C# games, scenes, prefabs, input, physics, UI and platform builds. | [15](skills/unity/references/sources.md) |
 | [godot](skills/godot/SKILL.md) | Build Godot GDScript or C# games with scenes, nodes, signals, resources and exports. | [14](skills/godot/references/sources.md) |
 | [unreal](skills/unreal/SKILL.md) | Build Unreal Engine games with C++, Blueprints, Gameplay Framework and assets. | [13](skills/unreal/references/sources.md) |
-| [web-game](skills/web-game/SKILL.md) | Build browser 2D or 3D games with Canvas, WebGL, WebGPU or game frameworks. | [40](skills/web-game/references/sources.md) |
-| [blender-3d](skills/blender-3d/SKILL.md) | Create original Blender 3D models, scenes, materials, lighting, UVs and exports. | [14](skills/blender-3d/references/sources.md) |
-| [graphics-rendering](skills/graphics-rendering/SKILL.md) | Implement rendering, shaders, material systems, graphics pipelines and GPU performance. | [37](skills/graphics-rendering/references/sources.md) |
+| [web-game](skills/web-game/SKILL.md) | Build browser 2D or 3D games with Canvas, WebGL, WebGPU or game frameworks. | [41](skills/web-game/references/sources.md) |
+| [blender-3d](skills/blender-3d/SKILL.md) | Create original Blender 3D models, scenes, materials, lighting, UVs and exports. | [15](skills/blender-3d/references/sources.md) |
+| [graphics-rendering](skills/graphics-rendering/SKILL.md) | Implement rendering, shaders, material systems, graphics pipelines and GPU performance. | [38](skills/graphics-rendering/references/sources.md) |
 | [image-generation](skills/image-generation/SKILL.md) | Plan, generate, edit, control, restore and evaluate AI-assisted images across local and hosted models. | [102](skills/image-generation/references/sources.md) |
 | [ai-ml](skills/ai-ml/SKILL.md) | Design machine learning, LLM inference, RAG, evaluation and model selection. | [18](skills/ai-ml/references/sources.md) |
 | [local-llm](skills/local-llm/SKILL.md) | Run and evaluate local models, quantization, memory budgets, prompts and tool reliability. | [17](skills/local-llm/references/sources.md) |
@@ -404,7 +406,7 @@ Every skill is independently installable and carries its own task-relevant refer
 | [security](skills/security/SKILL.md) | Perform authorized defensive code review, threat modeling, privacy and secure implementation. | [15](skills/security/references/sources.md) |
 | [verification](skills/verification/SKILL.md) | Specify verifiable task contracts, invariants, preconditions, postconditions and evidence. | [14](skills/verification/references/sources.md) |
 | [adversarial-testing](skills/adversarial-testing/SKILL.md) | Challenge software correctness with property tests, fuzzing, mutation and state-machine tests in isolated fixtures. | [16](skills/adversarial-testing/references/sources.md) |
-| [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | [15](skills/research/references/sources.md) |
+| [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | [16](skills/research/references/sources.md) |
 | [debugging](skills/debugging/SKILL.md) | Diagnose build failures, runtime bugs, broken tests and unexpected behavior systematically. | [13](skills/debugging/references/sources.md) |
 | [performance](skills/performance/SKILL.md) | Profile and optimize CPU, GPU, memory, latency, startup and resource use. | [15](skills/performance/references/sources.md) |
 | [embedded](skills/embedded/SKILL.md) | Develop embedded firmware and safe low-voltage microcontroller prototypes with sensors and testability. | [16](skills/embedded/references/sources.md) |
@@ -416,12 +418,12 @@ Every skill is independently installable and carries its own task-relevant refer
 | [film-direction](skills/film-direction/SKILL.md) | Develop original film scripts, narrative beats, shot lists, cinematography, storyboards, continuity passports and production-ready shot specifications. | [12](skills/film-direction/references/sources.md) |
 | [ai-video-generation](skills/ai-video-generation/SKILL.md) | Plan and generate original video shots using available text-to-video, image-to-video, local video models or mixed production; manage character consistency, prompt versions, cost and take review. | [16](skills/ai-video-generation/references/sources.md) |
 | [video-editing](skills/video-editing/SKILL.md) | Edit, cut, join, reframe, convert, overlay, mix, optimize and export local video/audio with FFmpeg and measurable output checks; preserve original media. | [15](skills/video-editing/references/sources.md) |
-| [motion-graphics](skills/motion-graphics/SKILL.md) | Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably. | [34](skills/motion-graphics/references/sources.md) |
+| [motion-graphics](skills/motion-graphics/SKILL.md) | Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably. | [35](skills/motion-graphics/references/sources.md) |
 | [video-analysis](skills/video-analysis/SKILL.md) | Inspect authorized video recordings with real timestamped visual evidence, frame sampling, scene detection and transcripts; summarize content, compare takes and verify render quality. | [12](skills/video-analysis/references/sources.md) |
 | [audio-captions](skills/audio-captions/SKILL.md) | Transcribe authorized audio/video, align word and phrase captions, edit voice/music levels, produce SRT/VTT subtitles and synchronized accessibility-ready audio deliverables. | [14](skills/audio-captions/references/sources.md) |
 | [ux-research](skills/ux-research/SKILL.md) | Investigate UX problems, compare real web/mobile flows, select research methods and derive evidence-backed original product directions, journeys and usability tests. | [13](skills/ux-research/references/sources.md) |
 | [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | [95](skills/design-system/references/sources.md) |
-| [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | [46](skills/ui-audit/references/sources.md) |
+| [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | [47](skills/ui-audit/references/sources.md) |
 
 ---
 
