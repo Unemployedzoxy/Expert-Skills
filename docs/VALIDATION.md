@@ -13,6 +13,6 @@ Run `python -m unittest discover -s skills/video-production/tests -v` for the pr
 
 Run `python scripts/validate_security.py` and `python -m unittest discover -s tests -v`. These offline checks cover the known domain typo, malformed/reference URLs and required trust-boundary statements in standalone skills and reference catalogues. They do not detect all prompt injection or test real agent compliance. GitHub Actions runs them together with structural validation; consult [SECURITY.md](../SECURITY.md) for manual review and independent scanner guidance.
 
-## Research-first instruction regressions
+## Plan-first instruction regressions
 
 The root tests check the six ordered steps, domain evidence, task-based source selection, fallback guidance and identical bundled researcher briefs. Use the evaluation protocol to check actual model behavior.

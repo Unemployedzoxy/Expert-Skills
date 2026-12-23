@@ -9,7 +9,7 @@
 > Skills and setup instructions may change. If something breaks, open an issue with your coding agent, its version, the skill name, and steps to reproduce the problem. Remove secrets and private project details before posting.
 
 <p align="center">
-  <strong>Research-first engineering playbooks for AI coding agents.</strong><br>
+  <strong>Plan-first engineering playbooks for AI coding agents.</strong><br>
   Inspect real references. Adapt them to the target stack. Build with specialists. Verify the result.
 </p>
 
@@ -18,7 +18,7 @@
   <a href="LICENSE"><img alt="License: LGPL-3.0-only" src="https://img.shields.io/badge/license-LGPL--3.0--only-7c8cff?style=flat-square"></a>
   <a href="https://github.com/Unemployedzoxy/Expert-Skills/releases"><img alt="Releases" src="https://img.shields.io/github/v/release/Unemployedzoxy/Expert-Skills?style=flat-square&amp;label=release"></a>
   <img alt="52 skills" src="https://img.shields.io/badge/skills-52-18b6a4?style=flat-square">
-  <img alt="1331 source links" src="https://img.shields.io/badge/source%20links-1331-f3a952?style=flat-square">
+  <img alt="1349 source links" src="https://img.shields.io/badge/source%20links-1349-f3a952?style=flat-square">
 </p>
 
 <p align="center">
@@ -34,7 +34,7 @@
 
 > **Research before scaffolding. Port mechanisms instead of tracing appearances. Treat evidence as a deliverable.**
 
-| **52** portable skills | **1331** source links | **25** installer targets listed | **3** assurance systems |
+| **52** portable skills | **1349** source links | **25** installer targets listed | **3** assurance systems |
 |:---:|:---:|:---:|:---:|
 | Engineering, design, games and media | Pinned, routed and rights-aware | Project, global and multi-client options | MCA · AURA · JEA |
 
@@ -217,11 +217,13 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 ## How every skill works
 
+For interface work, the bundled [Taste Skill review](skills/frontend/SKILL.md#taste-skill-review) adapts [Leonxlnx’s design guidance](https://github.com/leonxlnx/taste-skill) for visual hierarchy, concise copy, purposeful interaction and responsive review. It runs as instructions within existing skills and needs no additional installation.
+
 **A plain website request includes design research and JavaScript interaction.** The [frontend skill](skills/frontend/SKILL.md#first-pass-for-website-work) checks recent work in the relevant category, shows which examples informed the design and tests a content-specific interaction on desktop and mobile. No follow-up prompt for animation is needed. If results seem unchanged, check the loaded skill path for an older copy with a similar name.
 
 **For new websites and substantial redesigns**, compare three layouts using real content before choosing components. Explain how they differ without styling, check for overlap with available previous work, and review the first interaction on desktop and mobile. See the [worked example](docs/RESEARCH_FIRST.md#example-of-a-meaningful-comparison). This applies when the brief leaves room for design choices.
 
-**Research → Plan → List → Build → Verify.** Before starting, show the work in dependency order with a deliverable and a check for each item. For small tasks, a brief checklist can double as the plan. For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
+**Plan → Research → Refine and list → Build → Verify.** Before external search, show a short provisional plan based on the request and local context. State the outcome, steps, success checks and unresolved questions. Match each question to a source specialty and say what decision the answer could change. Keep choices open. Proceed without waiting for approval unless required. After research, update the checklist with sources, decisions and checks. For small tasks, a brief checklist can double as the plan. For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.
 
 Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. For example, a request to fix carousel inertia can go directly to a slider example and the project’s input handlers. A checkout redesign may need real purchase flows and accessible form controls. See the [source guide](docs/REFERENCE_SOURCES.md).
 
@@ -245,7 +247,7 @@ Match evidence to the claim. Backend work starts from official docs, protocol sp
 
 When a user supplies a reference and asks for “something like this,” Expert Skills does not merely imitate the screenshot or mechanically translate files. It inspects the exact implementation and rights, recovers the behavior/rendering contract, maps source primitives to the target stack, chooses licensed reuse vs semantic port vs target-native reimplementation, proves the mechanism in a small slice, applies the requested transformation, and verifies target-native behavior and performance. React Three Fiber, liquid-glass WebGL, ShaderGradient and Liquid Logo are now pinned technique references for this workflow.
 
-The same five stages guide games, systems, backend, AI, media and other disciplines using their appropriate current-source evidence. Small bounded fixes use a concise relevant evidence pass; no unrelated trend search is required. See the [research-first guide](docs/RESEARCH_FIRST.md) and [research brief template](skills/research/references/RESEARCH_BRIEF.md). This is a prompt-level gate, not an automatic enforcement plugin.
+The same five stages guide games, systems, backend, AI, media and other disciplines using their appropriate current-source evidence. Small bounded fixes use a concise relevant evidence pass; no unrelated trend search is required. See the [plan-first guide](docs/RESEARCH_FIRST.md) and [research brief template](skills/research/references/RESEARCH_BRIEF.md). This is a prompt-level gate, not an automatic enforcement plugin.
 
 ## Security and external references
 
@@ -342,7 +344,7 @@ Seven independent media specialists cover film direction, AI shot generation, vi
 
 Example prompt:
 
-> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Run the Researcher gate: study current directions and exact reference implementations selected for the specific task and platform; hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan, list deliverables and checks before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
+> Load expert-bootstrap if available, then use the workflow skill and relevant installed specialists to implement this complete project. Inspect our environment and existing files. Show a provisional plan and map open questions to relevant source types before browsing. Run the Researcher gate: study current directions and exact reference implementations selected for the specific task and platform; hand over a dated brief with alternatives, rights and evidence. Create a task contract and dependency-ordered plan, list deliverables and checks before production edits, use meaningful test-first checks where practical, build a real vertical slice, complete the requested features, integrate them, and run real checks. Fix confirmed issues and report exact evidence and blockers. If the host supports authorized delegation, assign non-overlapping work and independently review integration; otherwise work sequentially. Apply JEA to the final candidate and material design/architecture alternatives; fix or investigate evidence-backed failures and unresolved disagreements.
 
 For UI/game work, examine several relevant real references before design decisions, inspect exact compatible components or engine samples, make an original composition, implement real interactions and test rendered designs. Avoid generic template aesthetics, placeholders, copied commercial assets and false claims of completion.
 
@@ -364,33 +366,33 @@ All specialist domains carry equal importance when relevant to a task. The Decem
 
 The frontend and graphics specialists distinguish real-time 3D geometry from flat transforms and video; they route product rotation through Three.js or React Three Fiber, with version-appropriate Anime.js or another timeline engine. The frontend reference catalog covers framework-compatible components, motion, charts, grids, drag, forms, date/time, feedback, sliders, maps, scrolling, state, tests and media. Select by need rather than installing every library.
 
-Every skill is independently installable and carries its own task-relevant references. The catalog links to all 52 source files, containing 1331 distinct URL entries counted per skill (827 distinct URL strings across the library). Repeated links across skills are counted once per skill. These counts describe the listed references, not independent source audits or live availability. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
+Every skill is independently installable and carries its own task-relevant references. The catalog links to all 52 source files, containing 1349 distinct URL entries counted per skill (828 distinct URL strings across the library). Repeated links across skills are counted once per skill. These counts describe the listed references, not independent source audits or live availability. Start with `workflow` for complete projects or choose only the specialists needed for a bounded task.
 
 | Skill | Domain | Sources |
 |---|---|---:|
-| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | [42](skills/workflow/references/sources.md) |
-| [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | [17](skills/expert-bootstrap/references/sources.md) |
-| [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | [12](skills/delivery-planning/references/sources.md) |
+| [workflow](skills/workflow/SKILL.md) | Coordinate an engineering task, select specialist skills, plan changes and verify results. | [43](skills/workflow/references/sources.md) |
+| [expert-bootstrap](skills/expert-bootstrap/SKILL.md) | Discover host skills and permissions; select execution mode and fallback. | [18](skills/expert-bootstrap/references/sources.md) |
+| [delivery-planning](skills/delivery-planning/SKILL.md) | Plan executable slices, dependencies, write ownership and integration. | [13](skills/delivery-planning/references/sources.md) |
 | [test-first](skills/test-first/SKILL.md) | Reproduce defects, test behavior first, refactor and verify. | [12](skills/test-first/references/sources.md) |
 | [architecture](skills/architecture/SKILL.md) | Design software boundaries, interfaces, data ownership, migration and system architecture. | [14](skills/architecture/references/sources.md) |
-| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | [122](skills/frontend/references/sources.md) |
-| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | [83](skills/ui-design/references/sources.md) |
+| [frontend](skills/frontend/SKILL.md) | Build responsive accessible web UI, components, state, interaction and visual polish. | [123](skills/frontend/references/sources.md) |
+| [ui-design](skills/ui-design/SKILL.md) | Create original UX, visual systems, interaction patterns and reference-driven interfaces. | [84](skills/ui-design/references/sources.md) |
 | [backend](skills/backend/SKILL.md) | Implement APIs, server-side logic, authentication, data consistency and resilient services. | [23](skills/backend/references/sources.md) |
 | [database](skills/database/SKILL.md) | Design schemas, queries, indexes, migrations, backups and persistence. | [16](skills/database/references/sources.md) |
-| [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | [48](skills/mobile/references/sources.md) |
-| [android](skills/android/SKILL.md) | Build native Android Kotlin/Java, Compose, Gradle, lifecycle and platform integrations. | [18](skills/android/references/sources.md) |
-| [ios](skills/ios/SKILL.md) | Build Swift and SwiftUI iOS apps, lifecycle, persistence and platform UI. | [16](skills/ios/references/sources.md) |
-| [flutter](skills/flutter/SKILL.md) | Build Flutter and Dart apps with responsive widgets, state and platform integration. | [18](skills/flutter/references/sources.md) |
-| [react-native](skills/react-native/SKILL.md) | Build React Native or Expo apps, navigation, native modules and device UI. | [15](skills/react-native/references/sources.md) |
+| [mobile](skills/mobile/SKILL.md) | Build mobile applications across platforms, lifecycle, offline data, permissions and accessibility. | [49](skills/mobile/references/sources.md) |
+| [android](skills/android/SKILL.md) | Build native Android Kotlin/Java, Compose, Gradle, lifecycle and platform integrations. | [19](skills/android/references/sources.md) |
+| [ios](skills/ios/SKILL.md) | Build Swift and SwiftUI iOS apps, lifecycle, persistence and platform UI. | [17](skills/ios/references/sources.md) |
+| [flutter](skills/flutter/SKILL.md) | Build Flutter and Dart apps with responsive widgets, state and platform integration. | [19](skills/flutter/references/sources.md) |
+| [react-native](skills/react-native/SKILL.md) | Build React Native or Expo apps, navigation, native modules and device UI. | [16](skills/react-native/references/sources.md) |
 | [game-design](skills/game-design/SKILL.md) | Design original 2D/3D games, core loops, mechanics, levels and player progression. | [13](skills/game-design/references/sources.md) |
 | [mobile-game](skills/mobile-game/SKILL.md) | Develop original Android or iOS casual games, touch controls, scalable puzzles and saved progression. | [18](skills/mobile-game/references/sources.md) |
 | [roblox](skills/roblox/SKILL.md) | Build original Roblox experiences using Luau, Studio, server/client replication, UI and persistence. | [18](skills/roblox/references/sources.md) |
 | [unity](skills/unity/SKILL.md) | Build Unity C# games, scenes, prefabs, input, physics, UI and platform builds. | [15](skills/unity/references/sources.md) |
 | [godot](skills/godot/SKILL.md) | Build Godot GDScript or C# games with scenes, nodes, signals, resources and exports. | [14](skills/godot/references/sources.md) |
 | [unreal](skills/unreal/SKILL.md) | Build Unreal Engine games with C++, Blueprints, Gameplay Framework and assets. | [13](skills/unreal/references/sources.md) |
-| [web-game](skills/web-game/SKILL.md) | Build browser 2D or 3D games with Canvas, WebGL, WebGPU or game frameworks. | [39](skills/web-game/references/sources.md) |
+| [web-game](skills/web-game/SKILL.md) | Build browser 2D or 3D games with Canvas, WebGL, WebGPU or game frameworks. | [40](skills/web-game/references/sources.md) |
 | [blender-3d](skills/blender-3d/SKILL.md) | Create original Blender 3D models, scenes, materials, lighting, UVs and exports. | [14](skills/blender-3d/references/sources.md) |
-| [graphics-rendering](skills/graphics-rendering/SKILL.md) | Implement rendering, shaders, material systems, graphics pipelines and GPU performance. | [36](skills/graphics-rendering/references/sources.md) |
+| [graphics-rendering](skills/graphics-rendering/SKILL.md) | Implement rendering, shaders, material systems, graphics pipelines and GPU performance. | [37](skills/graphics-rendering/references/sources.md) |
 | [image-generation](skills/image-generation/SKILL.md) | Plan, generate, edit, control, restore and evaluate AI-assisted images across local and hosted models. | [102](skills/image-generation/references/sources.md) |
 | [ai-ml](skills/ai-ml/SKILL.md) | Design machine learning, LLM inference, RAG, evaluation and model selection. | [18](skills/ai-ml/references/sources.md) |
 | [local-llm](skills/local-llm/SKILL.md) | Run and evaluate local models, quantization, memory budgets, prompts and tool reliability. | [17](skills/local-llm/references/sources.md) |
@@ -402,11 +404,11 @@ Every skill is independently installable and carries its own task-relevant refer
 | [security](skills/security/SKILL.md) | Perform authorized defensive code review, threat modeling, privacy and secure implementation. | [15](skills/security/references/sources.md) |
 | [verification](skills/verification/SKILL.md) | Specify verifiable task contracts, invariants, preconditions, postconditions and evidence. | [14](skills/verification/references/sources.md) |
 | [adversarial-testing](skills/adversarial-testing/SKILL.md) | Challenge software correctness with property tests, fuzzing, mutation and state-machine tests in isolated fixtures. | [16](skills/adversarial-testing/references/sources.md) |
-| [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | [14](skills/research/references/sources.md) |
+| [research](skills/research/SKILL.md) | Research current technical docs, implementation references, dependencies and evidence-backed decisions. | [15](skills/research/references/sources.md) |
 | [debugging](skills/debugging/SKILL.md) | Diagnose build failures, runtime bugs, broken tests and unexpected behavior systematically. | [13](skills/debugging/references/sources.md) |
 | [performance](skills/performance/SKILL.md) | Profile and optimize CPU, GPU, memory, latency, startup and resource use. | [15](skills/performance/references/sources.md) |
 | [embedded](skills/embedded/SKILL.md) | Develop embedded firmware and safe low-voltage microcontroller prototypes with sensors and testability. | [16](skills/embedded/references/sources.md) |
-| [accessibility](skills/accessibility/SKILL.md) | Audit and implement accessible web, mobile and game interfaces for diverse users. | [53](skills/accessibility/references/sources.md) |
+| [accessibility](skills/accessibility/SKILL.md) | Audit and implement accessible web, mobile and game interfaces for diverse users. | [54](skills/accessibility/references/sources.md) |
 | [data-engineering](skills/data-engineering/SKILL.md) | Build reliable data pipelines, parsing, validation, ETL and reproducible datasets. | [17](skills/data-engineering/references/sources.md) |
 | [judgment](skills/judgment/SKILL.md) | Judge candidates and alternatives with atomic rubrics, evidence, bias checks and deterministic routing. | [14](skills/judgment/references/sources.md) |
 | [technical-writing](skills/technical-writing/SKILL.md) | Write useful README files, API guides, architecture records and troubleshooting documentation. | [13](skills/technical-writing/references/sources.md) |
@@ -414,12 +416,12 @@ Every skill is independently installable and carries its own task-relevant refer
 | [film-direction](skills/film-direction/SKILL.md) | Develop original film scripts, narrative beats, shot lists, cinematography, storyboards, continuity passports and production-ready shot specifications. | [12](skills/film-direction/references/sources.md) |
 | [ai-video-generation](skills/ai-video-generation/SKILL.md) | Plan and generate original video shots using available text-to-video, image-to-video, local video models or mixed production; manage character consistency, prompt versions, cost and take review. | [16](skills/ai-video-generation/references/sources.md) |
 | [video-editing](skills/video-editing/SKILL.md) | Edit, cut, join, reframe, convert, overlay, mix, optimize and export local video/audio with FFmpeg and measurable output checks; preserve original media. | [15](skills/video-editing/references/sources.md) |
-| [motion-graphics](skills/motion-graphics/SKILL.md) | Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably. | [33](skills/motion-graphics/references/sources.md) |
+| [motion-graphics](skills/motion-graphics/SKILL.md) | Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably. | [34](skills/motion-graphics/references/sources.md) |
 | [video-analysis](skills/video-analysis/SKILL.md) | Inspect authorized video recordings with real timestamped visual evidence, frame sampling, scene detection and transcripts; summarize content, compare takes and verify render quality. | [12](skills/video-analysis/references/sources.md) |
 | [audio-captions](skills/audio-captions/SKILL.md) | Transcribe authorized audio/video, align word and phrase captions, edit voice/music levels, produce SRT/VTT subtitles and synchronized accessibility-ready audio deliverables. | [14](skills/audio-captions/references/sources.md) |
-| [ux-research](skills/ux-research/SKILL.md) | Investigate UX problems, compare real web/mobile flows, select research methods and derive evidence-backed original product directions, journeys and usability tests. | [12](skills/ux-research/references/sources.md) |
-| [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | [94](skills/design-system/references/sources.md) |
-| [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | [45](skills/ui-audit/references/sources.md) |
+| [ux-research](skills/ux-research/SKILL.md) | Investigate UX problems, compare real web/mobile flows, select research methods and derive evidence-backed original product directions, journeys and usability tests. | [13](skills/ux-research/references/sources.md) |
+| [design-system](skills/design-system/SKILL.md) | Discover compatible UI components, build semantic token systems, audit shadcn and Tailwind composition, and select original motion and native/web patterns. | [95](skills/design-system/references/sources.md) |
+| [ui-audit](skills/ui-audit/SKILL.md) | Review and improve real web, native and game interfaces for usability, visual craft, accessibility, component consistency, motion and evidence-backed task completion. | [46](skills/ui-audit/references/sources.md) |
 
 ---
 
@@ -427,7 +429,7 @@ Every skill is independently installable and carries its own task-relevant refer
 
 Use these guides when you need the full protocol rather than the compact README overview.
 
-- [Research-first delivery](docs/RESEARCH_FIRST.md): six steps, task-specific source selection, reference implementation review and researcher handoff.
+- [Plan-first delivery](docs/RESEARCH_FIRST.md): six steps, task-specific source selection, reference implementation review and researcher handoff.
 - [UX frontend suite](docs/UX_FRONTEND.md): component, research and motion methods; upstream audit.
 - [Image generation](skills/image-generation/SKILL.md): provider-neutral generation/editing workflow, 102 routed sources, plan schema and validator.
 - [Video production suite](docs/VIDEO_PRODUCTION.md): pipeline, installation and eleven source revisions.

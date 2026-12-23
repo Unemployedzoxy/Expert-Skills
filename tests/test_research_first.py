@@ -4,10 +4,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STAGES = (
-    "1. **Understand the request.**",
+    "1. **Plan before searching.**",
     "2. **Research current directions.**",
     "3. **Inspect reference implementations.**",
-    "4. **Plan before coding.**",
+    "4. **Refine the plan.**",
     "5. **List the work before starting.**",
     "6. **Execute and verify.**",
 )
@@ -25,8 +25,9 @@ class ResearchFirstTests(unittest.TestCase):
         for path in entries:
             with self.subTest(skill=path.parent.name):
                 text = path.read_text(encoding="utf-8")
-                self.assertIn("## Research-first execution gate", text)
+                self.assertIn("## Plan-first execution gate", text)
                 self.assertIn("No website has automatic priority.", text)
+                self.assertIn("Before external search, show a short provisional plan", text)
                 positions = [text.index(stage) for stage in STAGES]
                 self.assertEqual(positions, sorted(positions))
                 self.assertIn("**Domain evidence lens:**", text)
@@ -45,6 +46,18 @@ class ResearchFirstTests(unittest.TestCase):
                 self.assertIn("No website has automatic priority.", text)
                 self.assertIn("slider inertia", text)
                 self.assertIn("onboarding and navigation", text)
+
+    def test_taste_guidance_is_bundled(self):
+        for name in VISUAL_SKILLS:
+            with self.subTest(skill=name):
+                folder = ROOT / "skills" / name
+                entry = (folder / "SKILL.md").read_text(encoding="utf-8")
+                sources = (folder / "references/sources.md").read_text(encoding="utf-8")
+                self.assertIn("### Taste Skill review", entry)
+                self.assertIn("weakest viewport", entry)
+                self.assertIn("### Taste Skill", sources)
+                self.assertIn("leonxlnx/taste-skill/blob/", sources)
+                self.assertIn("Copyright (c) 2026 Leonxlnx", sources)
 
     def test_website_design_comparison(self):
         for name in VISUAL_SKILLS:

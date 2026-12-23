@@ -2,7 +2,7 @@
 
 ## Choosing a source for each question
 
-Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. Check exact examples, compatibility and permissions. If access is blocked, use an accessible equivalent and record the limitation. See [research-first delivery](RESEARCH_FIRST.md).
+Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. Check exact examples, compatibility and permissions. If access is blocked, use an accessible equivalent and record the limitation. See [plan-first delivery](RESEARCH_FIRST.md).
 
 Three standalone specialists add research, design system/component discovery and evidence-based audit. The main workflow, frontend, UI design, mobile, native platform, accessibility, QA and research entrypoints directly carry adapted procedures. The UI catalogs bundled with all visual specialists include the new reference families.
 
@@ -70,7 +70,38 @@ For mobile select the appropriate native specialist. The reference list does not
 
 Treat “build a website” and “make it better” as requests for current design research and polished interaction by default. Do this on the first pass without waiting for the user to name JavaScript, a library, motion or a component. Apply within the requested scope. Preserve explicit constraints, approved designs and existing stacks. For research, planning or audit roles, hand off or evaluate the same criteria without taking over implementation.
 
-1. **Investigate at task time.** After the initial content sketch and before choosing a layout, use available authorized web tools for separate searches on the product category, current visual directions and interaction techniques. Inspect at least three relevant live examples from distinct projects plus one implementation source when accessible. Seek recent work from the past six months, widen the window if necessary and include a contrasting approach. Follow links beyond search snippets and gallery indexes. If the results repeat one template, change the query or source type. No site has priority.
-2. **Show what changed.** In a compact research note before coding, give exact links, access dates, publication dates when known and a concrete observation per example. Distinguish behavior you tested from what an author described. Call something a trend only when independent examples support it. Name one idea to adapt and one to reject with reasons tied to this brief. If access is limited, identify the gap and use local evidence without claiming live research.
-3. **Design the interaction.** Compare candidates inside the layout options. Consider a draggable carousel for browsing variants, a pixel or dot-matrix reveal for a change of state, animated typography for an editorial sequence, or an interactive 3D view for inspecting form. Invent alternatives around the actual content. Pick one distinctive interaction and supporting feedback for the main action. Record trigger, visible response, touch and keyboard equivalents and reduced-motion behavior. Avoid repeating the same effect across unrelated projects.
-4. **Build and test it now.** On new interactive sites default to a loaded external `.js` module or the project's existing equivalent. A menu toggle alone does not satisfy a product experience. Connect the interaction to real content and state. For a carousel, test next, previous, direct selection and boundary behavior. Keep important content reachable without motion. Test the main action in a browser at desktop and phone widths, inspect focus, scroll, motion and load cost, then fix and retest weak spots before delivery. Report what ran and what remains unverified. Respect static-only, no-script and narrow maintenance requests.
+1. **Plan the search.** Show the visitor goal, opening idea, main action, needed components and checks. Pair each unknown with a question and a type of site to inspect. This is the provisional plan for the whole task.
+2. **Investigate at task time.** Search multiple relevant websites against those questions. After the initial content sketch and before choosing a layout, use available authorized web tools for separate searches on the product category, current visual directions and interaction techniques. Inspect at least three relevant live examples from distinct projects plus one implementation source when accessible. Seek recent work from the past six months, widen the window if necessary and include a contrasting approach. Follow links beyond search snippets and gallery indexes. If the results repeat one template, change the query or source type. No site has priority.
+3. **Show what changed.** Refine the provisional plan and list the chosen ideas, sources and checks before implementation. In a compact research note before coding, give exact links, access dates, publication dates when known and a concrete observation per example. Distinguish behavior you tested from what an author described. Call something a trend only when independent examples support it. Name one idea to adapt and one to reject with reasons tied to this brief. If access is limited, identify the gap and use local evidence without claiming live research.
+4. **Design the interaction.** Compare candidates inside the layout options. Consider a draggable carousel for browsing variants, a pixel or dot-matrix reveal for a change of state, animated typography for an editorial sequence, or an interactive 3D view for inspecting form. Invent alternatives around the actual content. Pick one distinctive interaction and supporting feedback for the main action. Record trigger, visible response, touch and keyboard equivalents and reduced-motion behavior. Avoid repeating the same effect across unrelated projects.
+5. **Build and test it now.** On new interactive sites default to a loaded external `.js` module or the project's existing equivalent. A menu toggle alone does not satisfy a product experience. Connect the interaction to real content and state. For a carousel, test next, previous, direct selection and boundary behavior. Keep important content reachable without motion. Test the main action in a browser at desktop and phone widths, inspect focus, scroll, motion and load cost, then fix and retest weak spots before delivery. Report what ran and what remains unverified. Respect static-only, no-script and narrow maintenance requests.
+
+### Taste Skill
+
+[Leonxlnx / Taste Skill 2.6](https://github.com/leonxlnx/taste-skill/blob/bada7b70eb0c0f0d59ebfeac5c3022d54646b0eb/skills/taste-skill/SKILL.md) informs art direction, interface writing and responsive critique. Use it when the design feels interchangeable or the primary action gets lost. Ask which asset or task deserves emphasis, what can be removed and where the mobile composition breaks. Judge the result against the brief. No fixed section count, style preset, external hook or script is required.
+
+Adapted guidance, with the upstream notice below.
+
+```text
+MIT License
+
+Copyright (c) 2026 Leonxlnx
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```
