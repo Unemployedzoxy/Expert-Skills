@@ -1,6 +1,6 @@
 ---
 name: frontend
-description: Build responsive accessible web UI, components, state, interaction, visual polish and real-time 3D product rotation with compatible rendering and animation libraries.
+description: Build or improve websites, landing pages and responsive web UI, including plain website requests. Research current design trends and implement accessible JavaScript interactions, motion and real-time 3D where appropriate.
 ---
 
 # frontend
@@ -22,6 +22,17 @@ For a new website or browser UI implementation with no explicit alternative stac
 - Require a real browser check that the script loads (no module/network/runtime errors), its event or animation logic runs, requested interactions visibly respond, reduced motion and keyboard/touch behavior work when applicable, and listeners/animations are cleaned up. Report unavailable checks as unverified.
 
 Example for a framework-free interactive page: `index.html` loads `main.js` with `<script type="module" src="./main.js"></script>`; `main.js` imports feature modules such as `product-scene.js` or `scroll-motion.js` when warranted. Serve through the project's dev server and verify the rendered result, not just the presence of the file.
+
+## First pass for website work
+
+When multiple frontend or workflow skills are present, check the active path and source through available discovery tools. For Expert-Skills tasks, verify the loaded copy contains “First pass for website work”. Report an older or ambiguous copy and explicitly route to the intended installed version when possible. Never assume folder precedence or change global installations automatically.
+
+Treat “build a website” and “make it better” as requests for current design research and polished interaction by default. Do this on the first pass without waiting for the user to name JavaScript, a library, motion or a component. Apply within the requested scope. Preserve explicit constraints, approved designs and existing stacks. For research, planning or audit roles, hand off or evaluate the same criteria without taking over implementation.
+
+1. **Investigate at task time.** After the initial content sketch and before choosing a layout, use available authorized web tools for separate searches on the product category, current visual directions and interaction techniques. Inspect at least three relevant live examples from distinct projects plus one implementation source when accessible. Seek recent work from the past six months, widen the window if necessary and include a contrasting approach. Follow links beyond search snippets and gallery indexes. If the results repeat one template, change the query or source type. No site has priority.
+2. **Show what changed.** In a compact research note before coding, give exact links, access dates, publication dates when known and a concrete observation per example. Distinguish behavior you tested from what an author described. Call something a trend only when independent examples support it. Name one idea to adapt and one to reject with reasons tied to this brief. If access is limited, identify the gap and use local evidence without claiming live research.
+3. **Design the interaction.** Compare candidates inside the layout options. Consider a draggable carousel for browsing variants, a pixel or dot-matrix reveal for a change of state, animated typography for an editorial sequence, or an interactive 3D view for inspecting form. Invent alternatives around the actual content. Pick one distinctive interaction and supporting feedback for the main action. Record trigger, visible response, touch and keyboard equivalents and reduced-motion behavior. Avoid repeating the same effect across unrelated projects.
+4. **Build and test it now.** On new interactive sites default to a loaded external `.js` module or the project's existing equivalent. A menu toggle alone does not satisfy a product experience. Connect the interaction to real content and state. For a carousel, test next, previous, direct selection and boundary behavior. Keep important content reachable without motion. Test the main action in a browser at desktop and phone widths, inspect focus, scroll, motion and load cost, then fix and retest weak spots before delivery. Report what ran and what remains unverified. Respect static-only, no-script and narrow maintenance requests.
 
 ## Research-first execution gate
 

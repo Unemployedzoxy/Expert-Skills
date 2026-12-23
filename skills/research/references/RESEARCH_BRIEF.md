@@ -9,6 +9,8 @@ Complete before production implementation for substantive tasks. Use concise row
 - Researcher execution: actual authorized delegate / sequential specialist pass; scope: read-only.
 
 ## 2. Current directions
+
+For website builds and redesigns, record category, trend and technique searches. Use the table below for three distinct projects and an implementation reference where accessible. Separate dated evidence from inference and note access gaps. Identify the design decision each example changed.
 Choose sources by specialty. No website has automatic priority. Break the request into questions and consult only sources that can answer them. For each choice, state what you need to learn, why the source fits the platform and task, and which decision the evidence supports. Skip unrelated sites. When a user supplies a reference, inspect it for the requested qualities where accessible. Inspect relevant actual screens and flows where allowed. Verify platform-specific conventions and compare multiple real projects. For other domains choose current authoritative docs, releases, maintained projects or human-made exemplars. Do not equate trend popularity with suitability.
 
 | Evidence ID | Question, source specialty and exact URL / file / version | Viewed date and publication/update date if known | Observed pattern or fact | What it proves / limitation | Relevance and original adaptation |
@@ -41,4 +43,6 @@ For open-ended website work, include these notes before choosing a direction.
 - Gate: select a direction and record a plan before production edits. Record who owns the implementation. Revisit research on a consequential change of direction; do not restart completed research without reason.
 
 ## 5. Execution and review
+
+For interactive websites, record the chosen interaction, user goal, loaded JS entry point or equivalent, trigger and state change, supporting feedback, desktop and mobile results, keyboard and reduced-motion checks, defects and retests.
 For websites, compare the first rendered interaction on mobile and desktop with the chosen outline and available prior designs. Record revisions and unverified checks. Implement the remaining plan. Compare the actual candidate against the brief, not an imagined screenshot. Record each reference-backed decision implemented, changed or rejected; actual checks and artifacts; evidence gaps and residual risk. Use MCA, AURA and JEA when meaningful. In a general-purpose CLI, this is instruction-level guidance and not a runtime enforcement hook.

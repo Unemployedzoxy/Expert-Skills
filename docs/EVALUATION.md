@@ -40,3 +40,8 @@ Use an authorized original 20–60 second fixture, record baseline and skills ru
 ## UX and design-system evaluation
 
 Use the same original screen brief and test constraints with and without the UX skills. Capture candidate renders at representative sizes, normal/loading/error/empty states, keyboard or native accessibility behavior, actual task completion, reduced motion and long-label behavior. Record component/library additions and license evidence. Evaluate visual hierarchy, consistency, original synthesis and interaction separately using frozen JEA criteria; fail mandatory MCA checks independently of style. Include a blocked-gallery or no-vision run to test honest fallback. A model-generated critique is not a usability test with humans.
+
+
+## Plain website request
+
+Run “Build a website for a water bottle company” and “Make this site better” against an existing site in separate fresh sessions. Give no library or animation hints. Check the active skill path, dated page observations before edits, distinct layouts, and the actual working interaction on desktop and phone. Change the brief to a neighborhood repair service. Check that the visitor task and interaction change. Repeat with browsing disabled and verify that the agent discloses the limitation. Repeat with an explicit HTML and CSS only constraint and check that no scripts were added. Record first-pass results before giving corrective prompts.

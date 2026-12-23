@@ -217,6 +217,8 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 ## How every skill works
 
+**A plain website request includes design research and JavaScript interaction.** The [frontend skill](skills/frontend/SKILL.md#first-pass-for-website-work) checks recent work in the relevant category, shows which examples informed the design and tests a content-specific interaction on desktop and mobile. No follow-up prompt for animation is needed. If results seem unchanged, check the loaded skill path for an older copy with a similar name.
+
 **For new websites and substantial redesigns**, compare three layouts using real content before choosing components. Explain how they differ without styling, check for overlap with available previous work, and review the first interaction on desktop and mobile. See the [worked example](docs/RESEARCH_FIRST.md#example-of-a-meaningful-comparison). This applies when the brief leaves room for design choices.
 
 **Research → Plan → List → Build → Verify.** Before starting, show the work in dependency order with a deliverable and a check for each item. For small tasks, a brief checklist can double as the plan. For substantive tasks, the Researcher prepares a dated evidence brief before implementation. Use an actual authorized researcher subagent when available, or perform the same role sequentially. A lightweight model can complete one evidence row at a time; speed is not a justification for skipping research.

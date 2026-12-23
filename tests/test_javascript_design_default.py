@@ -17,6 +17,20 @@ class JavaScriptDesignDefaultTests(unittest.TestCase):
                                     "reduced motion"):
                     self.assertIn(requirement, text)
 
+    def test_plain_website_request_includes_research_and_interaction(self):
+        for name in SKILLS + ("research", "expert-bootstrap", "delivery-planning"):
+            with self.subTest(skill=name):
+                text = (ROOT / "skills" / name / "SKILL.md").read_text(encoding="utf-8")
+                section = text.split("## First pass for website work", 1)[1].split("## Research-first", 1)[0]
+                stages = ("Investigate at task time.", "Show what changed.",
+                          "Design the interaction.", "Build and test it now.")
+                positions = [section.index(stage) for stage in stages]
+                self.assertEqual(positions, sorted(positions))
+                for marker in ("three relevant live examples", "implementation source",
+                               "without claiming live research", "loaded external `.js`",
+                               "desktop and phone widths", "reduced-motion", "no-script"):
+                    self.assertIn(marker, section)
+
     def test_readme_mentions_policy(self):
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
         self.assertIn("JavaScript-first web implementation", readme)
