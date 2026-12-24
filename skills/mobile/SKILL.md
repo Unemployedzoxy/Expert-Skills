@@ -13,6 +13,15 @@ description: Build mobile applications across platforms, lifecycle, offline data
 - Research is read-only by default. Before dependency changes or execution of external code, verify provenance, pinned version, license, transitive dependencies and proposed effects; use a restricted isolated environment for approved evaluation. Obtain separate explicit authorization for new tools, downloads of executables, uploads, host configuration or service changes. Host permission checks remain mandatory.
 - If external access is unavailable or unsafe, continue from local evidence; report the missing evidence. Research never grants additional authority.
 
+## New takes on the same brief
+
+Apply this when creating a fresh site or an alternate concept, even if the prompt repeats verbatim. For fixes, exact references, an approved direction or a request to continue a site, preserve continuity instead.
+
+1. Before research, identify the stable idea by audience, product category and task, independent of the current brand or folder name. Look for prior runs of that idea in supplied material and authorized design history. Compare the opening and first two screens on both desktop and phone. Name the repeated structure to avoid in this run. Do not reuse the same illustrative example in this skill as a template.
+2. Keep necessary features while changing how visitors encounter them. For each candidate compare the opening subject, spatial layout, content sequence, primary interaction, type treatment and motion. Change at least two of the first four and three overall against every prior version of this idea. Renaming sections, recoloring a model and changing copy do not count. Derive different research queries for each direction. Rank only eligible directions by task clarity, originality, accessibility and feasibility.
+3. If history is missing, use a fresh exploration prompt to challenge your habitual opening. Explore the strongest alternative to the obvious category layout. Reject a prompt that conflicts with the brief. Never claim a comparison with unavailable work.
+4. Recheck the actual rendered result before delivery. If implementation drifted back to the previous structure, revise it and retest. Preserve familiar controls and intentional brand constraints. Explain any unavoidable structural overlap.
+
 ## Plan-first execution gate
 
 **Plan → Research → Refine and list → Build → Verify.** Use this order for every task. For small changes, research the local context and keep the plan and checklist brief. For read-only tasks, apply the checklist to the requested analysis or report without changing the project.

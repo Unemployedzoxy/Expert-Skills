@@ -4,6 +4,8 @@ Complete before production implementation for substantive tasks. Use concise row
 
 ## 1. Provisional plan before external research
 
+For an alternate website, record the stable idea key, prior versions available, repeated structure to avoid and proposed differences in the first two screens.
+
 Before external search, show a short provisional plan based on the request and local context. State the outcome, steps, success checks and unresolved questions. Match each question to a source specialty and say what decision the answer could change. Keep choices open. Proceed without waiting for approval unless required.
 
 - Proposed steps and sequence:

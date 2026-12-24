@@ -217,6 +217,8 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 ## How every skill works
 
+**Fresh takes on the same idea.** For new concepts, the [design history tool](skills/frontend/references/design-history.md) compares six traits with previous versions of that idea. It rejects cosmetic variations and preserves existing designs for maintenance tasks. Separate projects need a shared, authorized history file or supplied prior work for reliable comparison.
+
 For interface work, the bundled [Taste Skill review](skills/frontend/SKILL.md#taste-skill-review) adapts [Leonxlnx’s design guidance](https://github.com/leonxlnx/taste-skill) for visual hierarchy, concise copy, purposeful interaction and responsive review. It runs as instructions within existing skills and needs no additional installation.
 
 **A plain website request includes design research and JavaScript interaction.** The [frontend skill](skills/frontend/SKILL.md#first-pass-for-website-work) checks recent work in the relevant category, shows which examples informed the design and tests a content-specific interaction on desktop and mobile. No follow-up prompt for animation is needed. If results seem unchanged, check the loaded skill path for an older copy with a similar name.

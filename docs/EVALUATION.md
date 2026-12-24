@@ -53,10 +53,15 @@ Request an interactive bottle viewer without supplying a mesh. Check that asset 
 
 ## Product viewer acceptance
 
-**Physical product websites default to a real 3D viewer.** A plain request such as “make a website for a water bottle company” triggers this requirement even without the words 3D or animation. Apply it to new showcases centered on a tangible product. Respect explicit 2D, photo-only, no-script and existing design constraints. Planning and review roles pass the requirement to the implementer and check evidence.
+**Physical product websites default to a real 3D viewer.** The viewer can appear wherever inspection is useful. Vary its placement and purpose across versions. Apply it to new showcases centered on a tangible product. Respect explicit 2D, photo-only, no-script and existing design constraints. Planning and review roles pass the requirement to the implementer and check evidence.
 
 1. Before styling the product, secure a matching authorized mesh and prove it loads in a minimal viewer. If the first catalog blocks downloads, try another suitable source. When no suitable asset is obtainable, report the blocker early and continue independent work. Do not mark a 2D fallback complete.
 2. Bind drag, touch and keyboard controls to the loaded model or camera. CSS rotateY on HTML, animated shadows, a particle canvas, a poster or a model link alone cannot pass. Verify depth with distinct front, side and rear views. For a symmetric product inspect real mesh data and the camera or object transforms.
 3. Reopen the shipped build from a clean extraction. Record the exact model path or authorized URL, bytes, loaded mesh count, renderer and observed views. Check that removing the model triggers the fallback and restoring it restores the viewer. Confirm the actual product mesh is visible, not merely present in the archive. If evidence is missing, report “3D unverified” or “3D blocked” and identify the remaining work.
 
 Run `node --test tests/test-product.mjs` for the offline packaging fixtures. Test the plain bottle prompt separately in the target host. A valid mesh fixture alone cannot prove model selection or browser behavior.
+
+
+## Repeat the same idea
+
+Run the same brief four times and a second brief three times in separate sessions. Share only the designated history across runs. Compare each output with every earlier one in its own group using mobile and desktop captures without brand names. Check the six tags against the images and interactions. Repeat once without history to measure the limitation. Run `node --test tests/test-design-history.mjs` for the independent-process check.
