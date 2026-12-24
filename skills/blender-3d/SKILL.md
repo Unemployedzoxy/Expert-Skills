@@ -15,6 +15,8 @@ description: Create original Blender 3D models, scenes, materials, lighting, UVs
 
 ### Source missing product assets
 
+**Use the edited asset in the final scene.** When a product needs customization, inspect its actual parts, preserve the source and edit a separate authorized copy. Follow the [asset editing procedure](references/product-editing.md) using the bundled GLB editor and Three.js loader when compatible. Match finish, label, texture, proportion or moving parts to the brief. Respect an exact approved design. Record the source and output identities, changed part and visible result. Load that exact output in the shipped viewer, bind its controls, and compare before and after under the same camera and lighting. Verify that hiding and restoring the mesh changes the displayed product. A download, unused file or material edit outside the rendered scene fails review. If editing is restricted, find another authorized asset or disclose the limitation.
+
 During planning, inventory supplied assets and list missing photos, models, materials and views. Define the subject, dimensions, finish, visible features, required interactions and target device. Decide whether real photography or a 3D mesh fits the job. Respect requests for original modeling or local-only work.
 
 During research, search before modeling. For a missing 3D product, use the [model sourcing guide](references/sources.md#downloadable-3d-models) to inspect specific downloadable listings on Sketchfab or other suitable libraries. Compare multiple candidates when available. Check exact product fit, usage rights and mobile cost before committing to a design. Never present a generic substitute as an actual brand's product.

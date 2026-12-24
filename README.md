@@ -364,6 +364,8 @@ Every skill owns its required local resources. No plugin, permission grant, runt
 
 All specialist domains carry equal importance when relevant to a task. The December 2026 depth upgrade expands the 38 previously smallest source catalogs with domain recipes, concrete acceptance scenarios and additional reference routes. The workflow selects by requirements and risk rather than reference count. See [the depth review](docs/SPECIALIST-DEPTH.md) for the coverage and verification limits.
 
+**Editing product assets.** The [GLB editor and Three.js integration guide](skills/frontend/references/product-editing.md) covers selecting a part, changing its finish on a copy and verifying that the shipped viewer draws the edited material. For labels, geometry and UV work use the authoring workflow in the guide. Run `node --test tests/test-product.mjs` with Node 20+ to check the tools offline.
+
 **Product showcases default to real 3D.** A plain bottle website brief includes an interactive model unless the brief rules it out. The [GLB check](skills/frontend/scripts/check-product.mjs) verifies basic mesh packaging. The agent must also inspect the rendered product from multiple angles and disclose blocked or unverified 3D.
 
 **Missing product assets.** The agent inventories available files and checks [downloadable models](skills/frontend/references/sources.md#downloadable-3d-models), including Sketchfab, for product fit, license and device performance before building a viewer. A temporary substitute must be disclosed.

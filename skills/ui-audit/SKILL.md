@@ -35,6 +35,8 @@ Treat “build a website” and “make it better” as requests for current des
 
 ### Source missing product assets
 
+**Use the edited asset in the final scene.** When a product needs customization, inspect its actual parts, preserve the source and edit a separate authorized copy. Route editing to the frontend or graphics-rendering specialist when available. Match finish, label, texture, proportion or moving parts to the brief. Respect an exact approved design. Record the source and output identities, changed part and visible result. Load that exact output in the shipped viewer, bind its controls, and compare before and after under the same camera and lighting. Verify that hiding and restoring the mesh changes the displayed product. A download, unused file or material edit outside the rendered scene fails review. If editing is restricted, find another authorized asset or disclose the limitation.
+
 **Physical product websites default to a real 3D viewer.** A plain request such as “make a website for a water bottle company” triggers this requirement even without the words 3D or animation. Apply it to new showcases centered on a tangible product. Respect explicit 2D, photo-only, no-script and existing design constraints. Planning and review roles pass the requirement to the implementer and check evidence.
 
 1. Before styling the product, secure a matching authorized mesh and prove it loads in a minimal viewer. If the first catalog blocks downloads, try another suitable source. When no suitable asset is obtainable, report the blocker early and continue independent work. Do not mark a 2D fallback complete.
