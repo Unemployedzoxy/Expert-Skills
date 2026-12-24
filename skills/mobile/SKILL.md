@@ -15,6 +15,16 @@ description: Build mobile applications across platforms, lifecycle, offline data
 
 ## New takes on the same brief
 
+### Choose a direction on the user's behalf
+
+For an open-ended website, take responsibility for the creative decisions. Infer the audience, main visitor action, brand character and constraints from the brief and project. Make reversible choices about layout, typography, palette, assets and motion yourself. Give a concise reason for the winner and proceed to build without asking the user to pick from a menu. Ask only for consequential missing facts or required authorization. Respect an explicit request to explore options or follow a supplied design.
+
+During planning, identify useful material and gaps. During research, search by the needs of each concept across suitable sources. Distinguish available and permitted files from links, demos and inspiration. Explore six compact ideas, including one drawn from a different field and one built around the strongest actual asset. Treat missing materials as sourcing tasks. Then develop the strongest three structurally different proposals. Invent a new approach when the library does not fit.
+
+Eliminate repetitions and infeasible designs. Compare survivors on how easily the visitor can complete the task, fit to real content, visual identity, mobile usability and performance. When close, prototype the riskier interaction before deciding. Use the strongest compatible assets together, remove decorative clutter and verify the selected assets are actually visible and useful in the shipped result.
+
+### Compare previous builds
+
 Apply this when creating a fresh site or an alternate concept, even if the prompt repeats verbatim. For fixes, exact references, an approved direction or a request to continue a site, preserve continuity instead.
 
 1. Before research, identify the stable idea by audience, product category and task, independent of the current brand or folder name. Look for prior runs of that idea in supplied material and authorized design history. Compare the opening and first two screens on both desktop and phone. Name the repeated structure to avoid in this run. Do not reuse the same illustrative example in this skill as a template.

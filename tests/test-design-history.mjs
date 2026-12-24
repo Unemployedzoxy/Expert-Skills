@@ -23,5 +23,24 @@ test('same brief across independent processes',t=>{
   assert.equal(run('check',first).status,2)
   assert.equal(run('check',{idea:'bottle'}).status,1)
   assert.equal(readFileSync(join(dir,'history.jsonl'),'utf8').trim().split(/\n+/).length,2)
+  const brief={idea:'bottle',goals:['choose','inspect'],assets:['model','photo']}
+  const choices=JSON.parse(run('ideas',brief).stdout)
+  assert.equal(choices.historyRows,2)
+  assert.equal(choices.directions.length,6)
+  assert.ok(choices.directions[0].ready)
+  assert.ok(choices.directions.every(d=>d.distance>=2))
+  assert.ok(choices.directions.every(d=>d.ready===brief.assets.includes(d.needs)))
+  assert.ok(choices.directions.every(d=>d.shape.opening!=='size-guide'))
+  assert.equal(run('ideas',{...brief,goals:['bogus']}).status,1)
+  const all=new Set()
+  for (const goal of ['choose','inspect','learn','explore','act','trust']) {
+    const rows=JSON.parse(run('ideas',{idea:'new-site',goals:[goal],assets:[]}).stdout).directions
+    assert.equal(rows.length,6)
+    for(const row of rows) {
+      assert.equal(row.ready,false)
+      all.add(row.shape.opening)
+    }
+  }
+  assert.equal(all.size,36)
   assert.ok(JSON.parse(run('seed',first).stdout).question)
 })

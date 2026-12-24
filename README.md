@@ -217,6 +217,8 @@ See [origins and adaptation](docs/ORIGINS.md) for provenance and [video producti
 
 ## How every skill works
 
+**Creative decisions by default.** On open-ended website requests the agent infers the visitor goal, checks available assets and chooses a direction. The [ideas command](skills/frontend/references/design-history.md#generate-options-for-the-brief) offers 36 starting points across six goals. The agent can invent more and should explain its choice briefly before building.
+
 **Fresh takes on the same idea.** For new concepts, the [design history tool](skills/frontend/references/design-history.md) compares six traits with previous versions of that idea. It rejects cosmetic variations and preserves existing designs for maintenance tasks. Separate projects need a shared, authorized history file or supplied prior work for reliable comparison.
 
 For interface work, the bundled [Taste Skill review](skills/frontend/SKILL.md#taste-skill-review) adapts [Leonxlnx’s design guidance](https://github.com/leonxlnx/taste-skill) for visual hierarchy, concise copy, purposeful interaction and responsive review. It runs as instructions within existing skills and needs no additional installation.
