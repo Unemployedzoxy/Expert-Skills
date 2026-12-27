@@ -344,6 +344,15 @@ Seven independent media specialists cover film direction, AI shot generation, vi
 
 ---
 
+## Multiagent Workflow (MAW)
+
+Use the [MAW coordinator and desktop guide](skills/workflow/scripts/maw-desktop.md) to plan dependencies, assign non-overlapping work and check evidence for the current revision. The optional Vercel Labs agent-desktop v1.4.1 adapter supports native UI verification. Host agents perform the work. The planner also runs sequentially without desktop access.
+
+```sh
+node skills/workflow/scripts/maw.mjs plan skills/workflow/scripts/maw-example.json --parallel
+node skills/workflow/scripts/maw.mjs status
+```
+
 ## Start a project
 
 Example prompt:

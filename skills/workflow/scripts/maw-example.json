@@ -1,0 +1,109 @@
+{
+  "candidate": "demo-r1",
+  "tasks": [
+    {
+      "id": "plan",
+      "owner": "orchestrator",
+      "after": [],
+      "locks": [],
+      "check": "Confirm scope and observable success"
+    },
+    {
+      "id": "research",
+      "owner": "researcher",
+      "after": [
+        "plan"
+      ],
+      "locks": [],
+      "check": "Resolve pending questions"
+    },
+    {
+      "id": "contract",
+      "owner": "architect",
+      "after": [
+        "research"
+      ],
+      "locks": [
+        "api"
+      ],
+      "check": "Freeze interfaces and checks"
+    },
+    {
+      "id": "ui",
+      "owner": "frontend",
+      "after": [
+        "contract"
+      ],
+      "locks": [
+        "ui"
+      ],
+      "check": "Implement view"
+    },
+    {
+      "id": "service",
+      "owner": "backend",
+      "after": [
+        "contract"
+      ],
+      "locks": [
+        "api"
+      ],
+      "check": "Implement service"
+    },
+    {
+      "id": "integrate",
+      "owner": "orchestrator",
+      "after": [
+        "ui",
+        "service"
+      ],
+      "locks": [
+        "ui",
+        "api"
+      ],
+      "check": "Build and run deterministic checks"
+    },
+    {
+      "id": "desktop",
+      "owner": "qa",
+      "after": [
+        "integrate"
+      ],
+      "locks": [
+        "desktop"
+      ],
+      "check": "Verify target window state after approved action"
+    },
+    {
+      "id": "challenge",
+      "owner": "adversarial-tester",
+      "after": [
+        "integrate"
+      ],
+      "locks": [
+        "fixture"
+      ],
+      "check": "Exercise failure path offline"
+    },
+    {
+      "id": "review",
+      "owner": "code-reviewer",
+      "after": [
+        "desktop",
+        "challenge"
+      ],
+      "locks": [],
+      "check": "Inspect integrated diff and independent evidence"
+    },
+    {
+      "id": "verify",
+      "owner": "verification-engineer",
+      "after": [
+        "review"
+      ],
+      "locks": [],
+      "check": "Reconcile scope and evidence"
+    }
+  ],
+  "results": []
+}
