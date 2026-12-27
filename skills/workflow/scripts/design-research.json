@@ -1,0 +1,126 @@
+{
+  "candidate": "replace-with-audit-id",
+  "tasks": [
+    {
+      "id": "routes",
+      "owner": "ux-research",
+      "after": [],
+      "locks": [
+        "browser"
+      ],
+      "check": "Map representative entry points, page types and paths through the main task. Flag dead ends and record the sampling boundary."
+    },
+    {
+      "id": "tokens",
+      "owner": "design-system",
+      "after": [],
+      "locks": [
+        "browser"
+      ],
+      "check": "Measure computed type, line height, spacing and color on real elements. Separate declared fonts from confirmed loaded fonts."
+    },
+    {
+      "id": "identity",
+      "owner": "ui-design",
+      "after": [],
+      "locks": [
+        "browser"
+      ],
+      "check": "Identify the visual focal point, imagery, writing and rhythm. Explain the effect and mark subjective interpretations."
+    },
+    {
+      "id": "technology",
+      "owner": "frontend",
+      "after": [],
+      "locks": [
+        "browser"
+      ],
+      "check": "Identify observable rendering and loading behavior. Mark framework or library guesses as uncertain."
+    },
+    {
+      "id": "access",
+      "owner": "accessibility",
+      "after": [],
+      "locks": [
+        "browser"
+      ],
+      "check": "Check landmarks, labels, keyboard traversal, focus, contrast and reduced motion. Document the tested scope and any blockers."
+    },
+    {
+      "id": "layout",
+      "owner": "frontend",
+      "after": [
+        "routes"
+      ],
+      "locks": [
+        "browser"
+      ],
+      "check": "Compare shared navigation, grids, widths, gaps and sticky elements by page type. Record viewport and units."
+    },
+    {
+      "id": "controls",
+      "owner": "design-system",
+      "after": [
+        "routes"
+      ],
+      "locks": [
+        "browser"
+      ],
+      "check": "Inspect representative controls and their reachable states. Pair each safe action with its observed result and recovery."
+    },
+    {
+      "id": "templates",
+      "owner": "ui-design",
+      "after": [
+        "routes"
+      ],
+      "locks": [
+        "browser"
+      ],
+      "check": "Compare information order, recurring blocks and meaningful exceptions across page types."
+    },
+    {
+      "id": "feedback",
+      "owner": "ux-research",
+      "after": [
+        "routes"
+      ],
+      "locks": [
+        "browser"
+      ],
+      "check": "Trace disclosure, motion, loading, feedback and return navigation. Record observed triggers separately from inferred timing."
+    },
+    {
+      "id": "responsive",
+      "owner": "ui-audit",
+      "after": [
+        "layout"
+      ],
+      "locks": [
+        "browser"
+      ],
+      "check": "Repeat the task at phone and desktop widths. Compare order, navigation, overflow, touch targets and media crops with the layout findings."
+    },
+    {
+      "id": "synthesis",
+      "owner": "workflow",
+      "after": [
+        "routes",
+        "tokens",
+        "identity",
+        "technology",
+        "access",
+        "layout",
+        "controls",
+        "templates",
+        "feedback",
+        "responsive"
+      ],
+      "locks": [
+        "report"
+      ],
+      "check": "Reconcile contradictions, link observations to decisions and publish one scoped report with open questions."
+    }
+  ],
+  "results": []
+}

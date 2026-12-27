@@ -20,6 +20,8 @@ Before external search, show a short provisional plan based on the request and l
 
 ## 2. Current directions
 
+For website work use the [design research procedure](design-research.md). Add viewport, page state and inspection method to each observation. Link measured findings to build decisions and acceptance checks. Keep estimates separate from verified behavior.
+
 For each missing product asset, compare candidate URLs, creators, rights, accuracy and device cost. Record the selected file, actual download and render status, credit location and any blocker.
 
 For website builds and redesigns, record category, trend and technique searches. Use the table below for three distinct projects and an implementation reference where accessible. Separate dated evidence from inference and note access gaps. Identify the design decision each example changed.

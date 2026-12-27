@@ -35,3 +35,5 @@ For multiagent work, use one lead and the same contract across roles. Plan and r
 When native UI verification is needed, assign one QA owner with the desktop lock. Use agent-desktop 1.4.1 only within the authorized scope. Check version, accessibility and state privacy before use. Use a private session, target one window, observe, perform one approved action and observe again. Never share refs, raw snapshots or desktop secrets. Stop on ambiguity or permission failure. Report sanitized before/after evidence bound to the candidate or mark the check blocked.
 
 See [the coordinator guide](../scripts/maw-desktop.md).
+
+For full website audits, follow the [MAW design research handoff](design-research.md#maw-design-research). Use a single lead for the final report.

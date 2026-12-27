@@ -46,6 +46,12 @@ Use the [design history tool](references/design-history.md) to check proposals a
 
 ## First pass for website work
 
+### Research the design in use
+
+After the provisional plan, follow the [design research procedure](references/design-research.md) for website references, builds and audits. Inspect representative pages beyond the opening, observe safe interactions and compare desktop and mobile behavior. Connect each important observation to a design decision and a test. Use the relevant areas for a build or all ten for a full audit. Distinguish measurements, interpretation and unverified claims. Synthesize one report for a research request. For a build, use the findings to refine the plan and continue without waiting for the user to choose a style.
+
+### First build
+
 When multiple frontend or workflow skills are present, check the active path and source through available discovery tools. For Expert-Skills tasks, verify the loaded copy contains “First pass for website work”. Report an older or ambiguous copy and explicitly route to the intended installed version when possible. Never assume folder precedence or change global installations automatically.
 
 Treat “build a website” and “make it better” as requests for current design research and polished interaction by default. Do this on the first pass without waiting for the user to name JavaScript, a library, motion or a component. Apply within the requested scope. Preserve explicit constraints, approved designs and existing stacks. For research, planning or audit roles, hand off or evaluate the same criteria without taking over implementation.

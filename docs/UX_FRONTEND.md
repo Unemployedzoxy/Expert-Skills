@@ -105,3 +105,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 ```
+
+## Design research
+
+The [design research guide](../skills/workflow/references/design-research.md) uses a three-pass audit and one integrated report inspired by [hamelsmu/design-research at e4b1d22](https://github.com/hamelsmu/design-research/blob/e4b1d225945b691469d885c7a287cdbcc44dd55b/skills/design-research/SKILL.md). Expert-Skills supports selective research during builds, a full audit on request and sequential execution without Claude-specific browser tooling.
