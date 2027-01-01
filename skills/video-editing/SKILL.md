@@ -64,6 +64,8 @@ ffmpeg -n -i "input.mp4" -ss 2 -t 5 -map 0:v:0 -map "0:a:0?" -c:v libx264 -crf 2
 ```
 Use a fresh output and a safe argument array for programmatic execution; adapt actual paths, properties and checks. Do not use a universal H.264 command to silently discard HDR, transparency or required streams. Audio-only input requires an appropriate audio path. Unknown encoders, unsupported formats or invalid rate conversion need investigation, not guessed flags.
 
+For a HyperFrames master preserve the reviewed composition, verify source fps and audio presence before editing, then probe the finished file against the revised delivery spec. Inspect changed cuts and audio sync after encoding.
+
 ## Edit source recordings into short-form clips
 
 Inspired by vargHQ's editing guide: inspect transcript and footage together; select self-contained intervals with meaningful context, cut only actual dead space, preserve natural breath and dialogue edges, reframe around the real subject with safe areas, and re-align captions. For each clip record source in/out and output in/out; split cues when material is removed. Export separate master and target-specific versions, never modify the recording in place.

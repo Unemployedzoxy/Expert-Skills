@@ -55,6 +55,8 @@ Use a scene breakdown with narrative purpose, actors/props, location, continuity
 
 Do not write lens numbers as measured facts for generated images. Use focal-length language as an aesthetic target only if the selected tool understands it. Split actions that cannot reasonably fit within the model's clip length. For exact typography, leave frame space for post-production.
 
+For HyperFrames handoff, map shot IDs to local assets, first and exclusive end frames, title holds and transition handles. Supply the fps and final visible frame to the motion designer. Compare the rendered cuts against this list.
+
 ## Asset continuity register
 
 Inspired by film-studio-skills' asset passports and Open Film Skills' asset/staging contracts, keep one record per character, place or prop:

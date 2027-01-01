@@ -340,6 +340,8 @@ The standalone [image-generation skill](skills/image-generation/SKILL.md) routes
 
 ## Video production suite
 
+[HyperFrames production guide](skills/video-production/HYPERFRAMES.md) · [MAW video plan](skills/workflow/scripts/video-example.json). Includes an offline timing checker and optional ffprobe export checks. Remotion and FFmpeg remain available.
+
 Seven independent media specialists cover film direction, AI shot generation, video editing, motion graphics, footage analysis and timed captions, coordinated by video-production. Each primary `SKILL.md` now directly contains the adapted production recipes, shot and asset records, measured edit decisions, frame-driven composition, timestamped video analysis, caption retiming and sound review. They remain usable without opening upstream repositories. They incorporate ideas from OpenVideo, Remotion skills, FFmpeg skills, WhisperX transcription, film-studio-skills and other user-supplied repositories. Local editing and verification do not require API keys; generative video requires an actual compatible model or service. No media provider, dependency installation or paid generation is implied.
 
 [Video production guide, upstream audit and usage](docs/VIDEO_PRODUCTION.md).

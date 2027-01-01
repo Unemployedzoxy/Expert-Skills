@@ -1,6 +1,6 @@
 ---
 name: video-production
-description: Coordinate original video generation, filmmaking, editing, motion graphics, transcription and final media verification; route full productions from brief through master export.
+description: Coordinate original video generation, filmmaking, editing, HyperFrames motion graphics, transcription and final media verification; route full productions from brief through master export.
 ---
 
 # video-production
@@ -37,6 +37,10 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 3. Route appropriate generation/editing/motion/audio specialists; render a small real preview before expensive work.
 4. Assemble original assets on a measured timeline; review real output and fix failures.
 5. Verify media structure and decoding, inspect actual visuals/audio, apply MCA/AURA/JEA where appropriate, and deliver editable source plus master.
+
+## Choose the renderer
+
+Use [HyperFrames production and review](HYPERFRAMES.md) for HTML timelines, kinetic text or editable browser scenes. Follow its asset, preview and master checks using the bundled `scripts/hyperframes_check.py`. Keep Remotion for React compositions, Blender for 3D and FFmpeg for direct media edits. Match the existing project and deliverable.
 
 ## Production recipes — choose before drafting
 

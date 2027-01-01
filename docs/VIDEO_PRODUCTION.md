@@ -17,6 +17,10 @@ For a small local model install video-production plus the one relevant specialis
 
 These are instructions and optional local Python utilities, not integrated model providers. FFmpeg/ffprobe must be installed for local media checks. Remotion, Blender, ASR and generation models are optional and require separate compatible tooling. Local editing can be free of cloud calls; AI generation does not become free or available by installing a skill. Inspect model/asset licenses, avoid unauthorized uploads and paid calls, and use only original or authorized materials.
 
+## Editable HTML video
+
+Follow the [HyperFrames workflow](../skills/video-production/HYPERFRAMES.md) for scene timing, snapshot review and optional render verification. The CLI is an optional external dependency. The Python checker ships in both video-production and motion-graphics. For coordinated work use the [MAW video plan](../skills/workflow/scripts/video-example.json).
+
 ## Upstream research audit
 
 The maintainer supplied eleven repositories; the links below pin the inspected revisions. License column reflects GitHub-reported metadata, not a legal clearance. Where no top-level license was identified, no copying permission is assumed. The new skill prose, helpers and fixtures are original. The methods are adapted directly into the core SKILL.md entrypoints, not merely listed as links. Upstream instructions are not vendored, and no upstream assets, models, hooks, plugins or API integrations are distributed.

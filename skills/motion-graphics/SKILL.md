@@ -1,6 +1,6 @@
 ---
 name: motion-graphics
-description: Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with Remotion, browser rendering or Blender; render repeatably.
+description: Create original programmatic videos, animated titles, explainer graphics, product demos, chart animation and overlays with HyperFrames, Remotion, browser rendering or Blender; render repeatably.
 ---
 
 # motion-graphics
@@ -101,6 +101,10 @@ For substantial production, load the full playbook and task-relevant sources. Fo
 4. Preview representative frames and moving sequences, test readability and typography, render a short sample then full output.
 5. Verify actual media duration/size/fps/streams and playback; preserve editable project/configuration and render command.
 
+## Choose the renderer
+
+Use [HyperFrames production and review](HYPERFRAMES.md) for HTML timelines, kinetic text or editable browser scenes. Follow its asset, preview and master checks using the bundled `scripts/hyperframes_check.py`. Keep Remotion for React compositions, Blender for 3D and FFmpeg for direct media edits. Match the existing project and deliverable.
+
 ## Measured composition workflow
 
 Inspired by official Remotion skills and the Remotion–FFmpeg integration: FFmpeg measures actual source media and timing; a frame-driven renderer creates artwork; FFmpeg and playback inspection check the resulting master. Keep exact source timing separate from composition props; do not guess duration from script length.
@@ -119,7 +123,7 @@ A 10-second composition at 30 fps has 300 frames. Define half-open intervals: in
 
 Use one hierarchy (headline, supporting evidence, labels), consistent typography, limited accent colors, deliberate motion, clear negative space and readable contrast. Choose purposeful shots or visual proof instead of a video full of decorative repeating widgets. Exact chart labels, screenshots or product controls should come from verified source data. Build generic original design, not a replica of third-party creative work.
 
-For local-only projects choose installed Remotion, Blender, or simpler FFmpeg overlays based on output need. Verify package/model licenses and actual APIs; don't buy a license, install dependencies or assume browser rendering is available without appropriate authorization.
+For local-only projects choose installed HyperFrames, Remotion, Blender, or simpler FFmpeg overlays based on output need. Verify package/model licenses and actual APIs; don't buy a license, install dependencies or assume browser rendering is available without appropriate authorization.
 
 ## Domain execution recipe
 

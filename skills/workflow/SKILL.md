@@ -5,6 +5,14 @@ description: Coordinate Multiagent Workflow (MAW), schedule specialist tasks, pl
 
 # workflow
 
+## Video production handoffs
+
+For a complete video, copy video-example.json beside a working plan and run `node maw.mjs plan video-example.json --parallel` from the coordinator directory. Use the working copy for updates. Only dispatch ready tasks when delegation is available and authorized. Otherwise perform the stages sequentially. Planning alone does not render media or launch agents.
+
+The orchestrator directs the brief. Research and visual exploration can proceed together. The designer integrates verified assets before preview. Choose HyperFrames for editable HTML motion, Remotion for React compositions or FFmpeg for direct edits. After render, QA measures the file and a reviewer checks playback. Use the [HyperFrames checks](https://github.com/Unemployedzoxy/Expert-Skills/blob/main/skills/video-production/HYPERFRAMES.md) when applicable.
+
+Append results with id, candidate, status and evidence pointing to actual artifacts. Only mark passed after checking the task. Change candidate on revision and revalidate evidence. JEA requires both measured and visual checks on the same master. Trim export tasks for preview-only work.
+
 ## MAW and native desktop checks
 
 For multiagent work, use one lead and the same contract across roles. Plan and research, freeze interfaces, assign disjoint owners, integrate, test, challenge, review and retest. Dispatch only ready tasks. If the host cannot delegate, label the run sequential. Never claim independent approval from a single session.

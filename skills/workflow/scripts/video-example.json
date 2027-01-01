@@ -1,0 +1,88 @@
+{
+  "candidate": "video-r1",
+  "tasks": [
+    {
+      "id": "brief",
+      "owner": "orchestrator",
+      "after": [],
+      "locks": [
+        "spec"
+      ],
+      "check": "Director records audience, deliverable, dimensions, fps, duration, sound and review criteria."
+    },
+    {
+      "id": "assets",
+      "owner": "researcher",
+      "after": [
+        "brief"
+      ],
+      "locks": [
+        "assets"
+      ],
+      "check": "Verify local media, usage rights, source durations and provenance."
+    },
+    {
+      "id": "boards",
+      "owner": "frontend",
+      "after": [
+        "brief"
+      ],
+      "locks": [
+        "boards"
+      ],
+      "check": "Compare three visual directions and identify key frames and transitions."
+    },
+    {
+      "id": "compose",
+      "owner": "frontend",
+      "after": [
+        "assets",
+        "boards"
+      ],
+      "locks": [
+        "composition"
+      ],
+      "check": "Select renderer, integrate real assets, check timing and inspect preview frames."
+    },
+    {
+      "id": "render",
+      "owner": "orchestrator",
+      "after": [
+        "compose"
+      ],
+      "locks": [
+        "master"
+      ],
+      "check": "Render approved revision to a fresh path. Preserve sources and capture settings."
+    },
+    {
+      "id": "probe",
+      "owner": "qa",
+      "after": [
+        "render"
+      ],
+      "locks": [],
+      "check": "Compare decoded frames, dimensions, duration and audio with the brief."
+    },
+    {
+      "id": "review",
+      "owner": "reviewer",
+      "after": [
+        "render"
+      ],
+      "locks": [],
+      "check": "Inspect cuts, titles, continuity and playback independently."
+    },
+    {
+      "id": "accept",
+      "owner": "orchestrator",
+      "after": [
+        "probe",
+        "review"
+      ],
+      "locks": [],
+      "check": "JEA reconciles measured and visual evidence for this exact revision."
+    }
+  ],
+  "results": []
+}
